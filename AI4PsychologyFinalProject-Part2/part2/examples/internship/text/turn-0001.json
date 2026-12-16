@@ -1,0 +1,79 @@
+{
+  "known": [
+    {
+      "id": "turn-0001/known/1",
+      "kind": "fact",
+      "text": "本人最近天天做实习笔试题，下周有三场笔试。",
+      "refs": [
+        "turn-0001-s01"
+      ]
+    },
+    {
+      "id": "turn-0001/known/2",
+      "kind": "fact",
+      "text": "和本人一起投简历的室友昨天签约了。",
+      "refs": [
+        "turn-0001-s02"
+      ]
+    },
+    {
+      "id": "turn-0001/known/3",
+      "kind": "fact",
+      "text": "本人还有一套题没刷完。",
+      "refs": [
+        "turn-0001-s03"
+      ]
+    }
+  ],
+  "focus": {
+    "text": "本人正在准备下周的三场实习笔试，还有一套题没刷完。",
+    "refs": [
+      "turn-0001-s01",
+      "turn-0001-s03"
+    ]
+  },
+  "observations": [
+    {
+      "segment_id": "turn-0001-s01",
+      "current": true,
+      "text": "我最近天天做实习笔试题，下周有三场。",
+      "time_ms": [
+        2000,
+        5400
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s02",
+      "current": true,
+      "text": "跟我一起投简历的室友昨天签约了。",
+      "time_ms": [
+        6900,
+        10300
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s03",
+      "current": true,
+      "text": "我还有一套题没刷完。",
+      "time_ms": [
+        10300,
+        13700
+      ],
+      "cues": [],
+      "reported_feelings": []
+    }
+  ],
+  "hypotheses": [],
+  "direction": {
+    "mode": "explore",
+    "text": "了解本人如何看待下周的三场笔试及目前的准备情况。",
+    "refs": [
+      "turn-0001-s01",
+      "turn-0001-s03"
+    ]
+  }
+}

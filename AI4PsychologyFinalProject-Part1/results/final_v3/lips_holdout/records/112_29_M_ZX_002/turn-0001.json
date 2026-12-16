@@ -1,0 +1,784 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/112_29_M_ZX_002.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      240,
+      1400
+    ],
+    [
+      1560,
+      2060
+    ],
+    [
+      2600,
+      3140
+    ],
+    [
+      3180,
+      3280
+    ],
+    [
+      3400,
+      4540
+    ],
+    [
+      4600,
+      4640
+    ],
+    [
+      4800,
+      6640
+    ],
+    [
+      6720,
+      6780
+    ],
+    [
+      6920,
+      8820
+    ],
+    [
+      9680,
+      10980
+    ],
+    [
+      11020,
+      11700
+    ],
+    [
+      11960,
+      12160
+    ],
+    [
+      12280,
+      12820
+    ],
+    [
+      12860,
+      13860
+    ]
+  ],
+  "decision_ms": 14016,
+  "speech_end_vad_ms": 13860,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 2124,
+        "end_ms": 2604,
+        "duration_ms": 480
+      },
+      {
+        "start_ms": 8876,
+        "end_ms": 9676,
+        "duration_ms": 800
+      },
+      {
+        "start_ms": 11756,
+        "end_ms": 12012,
+        "duration_ms": 256
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 14016000,
+    "speech_intervals_ms": [
+      [
+        268,
+        1452
+      ],
+      [
+        1580,
+        2124
+      ],
+      [
+        2604,
+        3308
+      ],
+      [
+        3404,
+        4716
+      ],
+      [
+        4812,
+        6828
+      ],
+      [
+        6924,
+        8876
+      ],
+      [
+        9676,
+        11756
+      ],
+      [
+        12012,
+        12108
+      ],
+      [
+        12268,
+        13900
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 240,
+        "end_ms": 1340,
+        "rms_dbfs": -12.62,
+        "k_weighted_dbfs": -14.26,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2600,
+        "end_ms": 4520,
+        "rms_dbfs": -16.76,
+        "k_weighted_dbfs": -17.85,
+        "compared_to_ms": [
+          240,
+          1340
+        ],
+        "change_db": -3.59,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 4800,
+        "end_ms": 6620,
+        "rms_dbfs": -15.67,
+        "k_weighted_dbfs": -17.02,
+        "compared_to_ms": [
+          2600,
+          4520
+        ],
+        "change_db": 0.83,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 6920,
+        "end_ms": 8800,
+        "rms_dbfs": -19.01,
+        "k_weighted_dbfs": -19.91,
+        "compared_to_ms": [
+          4800,
+          6620
+        ],
+        "change_db": -2.89,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 9680,
+        "end_ms": 11680,
+        "rms_dbfs": -16.29,
+        "k_weighted_dbfs": -17.76,
+        "compared_to_ms": [
+          6920,
+          8800
+        ],
+        "change_db": 2.15,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s05"
+        ]
+      },
+      {
+        "start_ms": 12280,
+        "end_ms": 13840,
+        "rms_dbfs": -18.79,
+        "k_weighted_dbfs": -18.94,
+        "compared_to_ms": [
+          9680,
+          11680
+        ],
+        "change_db": -1.17,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s06"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 14016000,
+    "alignment_audio_through_us": 14016000,
+    "vision_through_us": 13933334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 3.170617428639117,
+  "clauses": [
+    {
+      "text": "尊敬的各位来宾，",
+      "start_ms": 250,
+      "end_ms": 1490,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.4758,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 119
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -14.26,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          240,
+          1340
+        ],
+        "overlap_ms": 1090,
+        "overlap_ratio": 0.88,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1240,
+        "chars_per_sec": 5.65,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.95
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 12,
+        "usable_frames": 12,
+        "ambiguous_frames": 0,
+        "coverage": 0.92,
+        "baseline_pitch_deg": 3.23,
+        "peak_pitch_delta_deg": 1.1,
+        "peak_gaze_down_delta": 0.29,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "大家好，",
+      "start_ms": 1490,
+      "end_ms": 2124,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 1.0013,
+        "change_pct": -32.1,
+        "trend": "quieter",
+        "voiced_frames": 55
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": null,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": null,
+        "overlap_ms": 0,
+        "overlap_ratio": 0.0,
+        "source": "unavailable"
+      },
+      "prosody": {
+        "char_count": 3,
+        "duration_ms": 634,
+        "chars_per_sec": 4.73,
+        "baseline_chars_per_sec": 5.65,
+        "rate_change_pct": -16.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.86
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 7,
+        "usable_frames": 7,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 3.12,
+        "peak_pitch_delta_deg": 1.0,
+        "peak_gaze_down_delta": 0.074,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "今天我们相聚在这里，",
+      "start_ms": 2604,
+      "end_ms": 4750,
+      "pause_before_ms": 480,
+      "pause_before": {
+        "start_ms": 2124,
+        "end_ms": 2604
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.7724,
+        "change_pct": -22.9,
+        "trend": "similar",
+        "voiced_frames": 201
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.85,
+        "change_db": -3.59,
+        "trend": "quieter",
+        "compared_to_ms": [
+          240,
+          1340
+        ],
+        "window_ms": [
+          2600,
+          4520
+        ],
+        "overlap_ms": 1916,
+        "overlap_ratio": 0.89,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 9,
+        "duration_ms": 2146,
+        "chars_per_sec": 4.19,
+        "baseline_chars_per_sec": 5.19,
+        "rate_change_pct": -19.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.94
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 21,
+        "usable_frames": 19,
+        "ambiguous_frames": 2,
+        "coverage": 0.86,
+        "baseline_pitch_deg": 3.15,
+        "peak_pitch_delta_deg": 1.4,
+        "peak_gaze_down_delta": 0.398,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause",
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "quieter"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              2124,
+              2604
+            ],
+            "detail": "句前停顿 480 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              2600,
+              4520
+            ],
+            "detail": "相对前窗音量变轻（-3.59 dB）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "共同探讨一个令人兴奋且充满无限可能的话题，",
+      "start_ms": 4750,
+      "end_ms": 8876,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.7823,
+        "change_pct": 1.3,
+        "trend": "similar",
+        "voiced_frames": 396
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.91,
+        "change_db": -2.89,
+        "trend": "quieter",
+        "compared_to_ms": [
+          4800,
+          6620
+        ],
+        "window_ms": [
+          6920,
+          8800
+        ],
+        "overlap_ms": 1880,
+        "overlap_ratio": 0.46,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 20,
+        "duration_ms": 4126,
+        "chars_per_sec": 4.85,
+        "baseline_chars_per_sec": 4.73,
+        "rate_change_pct": 2.5,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 41,
+        "usable_frames": 38,
+        "ambiguous_frames": 3,
+        "coverage": 0.9,
+        "baseline_pitch_deg": 2.97,
+        "peak_pitch_delta_deg": 3.1,
+        "peak_gaze_down_delta": 0.385,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "quieter"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              6920,
+              8800
+            ],
+            "detail": "相对前窗音量变轻（-2.89 dB）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "咖啡行业的创新与变革，",
+      "start_ms": 9676,
+      "end_ms": 11756,
+      "pause_before_ms": 800,
+      "pause_before": {
+        "start_ms": 8876,
+        "end_ms": 9676
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 0.8504,
+        "change_pct": 8.7,
+        "trend": "similar",
+        "voiced_frames": 208
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.76,
+        "change_db": 2.15,
+        "trend": "similar",
+        "compared_to_ms": [
+          6920,
+          8800
+        ],
+        "window_ms": [
+          9680,
+          11680
+        ],
+        "overlap_ms": 2000,
+        "overlap_ratio": 0.96,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 10,
+        "duration_ms": 2080,
+        "chars_per_sec": 4.81,
+        "baseline_chars_per_sec": 4.79,
+        "rate_change_pct": 0.4,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 21,
+        "usable_frames": 19,
+        "ambiguous_frames": 2,
+        "coverage": 0.9,
+        "baseline_pitch_deg": 2.69,
+        "peak_pitch_delta_deg": 1.9,
+        "peak_gaze_down_delta": 0.316,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s05",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              8876,
+              9676
+            ],
+            "detail": "句前停顿 800 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "探索咖啡的未来。",
+      "start_ms": 12190,
+      "end_ms": 13815,
+      "pause_before_ms": 256,
+      "pause_before": {
+        "start_ms": 11756,
+        "end_ms": 12012
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s06",
+      "loudness": {
+        "egemaps_loudness_median": 0.8202,
+        "change_pct": -3.5,
+        "trend": "similar",
+        "voiced_frames": 155
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.94,
+        "change_db": -1.17,
+        "trend": "similar",
+        "compared_to_ms": [
+          9680,
+          11680
+        ],
+        "window_ms": [
+          12280,
+          13840
+        ],
+        "overlap_ms": 1535,
+        "overlap_ratio": 0.94,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1625,
+        "chars_per_sec": 4.31,
+        "baseline_chars_per_sec": 4.81,
+        "rate_change_pct": -10.4,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.95
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 17,
+        "usable_frames": 17,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 2.9,
+        "peak_pitch_delta_deg": 4.5,
+        "peak_gaze_down_delta": 0.11,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s06",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              11756,
+              12012
+            ],
+            "detail": "句前停顿 256 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s03",
+      "turn-0001-s04",
+      "turn-0001-s05",
+      "turn-0001-s06"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          2604,
+          4750
+        ],
+        "text": "今天我们相聚在这里，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“今天我们相聚在这里，”）：句前停顿 480 ms；相对前窗音量变轻（-3.59 dB）"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          4750,
+          8876
+        ],
+        "text": "共同探讨一个令人兴奋且充满无限可能的话题，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“共同探讨一个令人兴奋且充满无限可能的话题，”）：相对前窗音量变轻（-2.89 dB）"
+      },
+      {
+        "segment_id": "turn-0001-s05",
+        "time_range_ms": [
+          9676,
+          11756
+        ],
+        "text": "咖啡行业的创新与变革，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s05（“咖啡行业的创新与变革，”）：句前停顿 800 ms"
+      },
+      {
+        "segment_id": "turn-0001-s06",
+        "time_range_ms": [
+          12190,
+          13815
+        ],
+        "text": "探索咖啡的未来。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s06（“探索咖啡的未来。”）：句前停顿 256 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 6,
+      "clauses_with_nonverbal_cues": 4,
+      "nonverbal_coverage_ratio": 0.67,
+      "verifiable_cue_count": 5,
+      "cues_by_dimension": {
+        "pause": 3,
+        "loudness": 2,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

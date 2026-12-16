@@ -1,0 +1,400 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/131_29_F_LY_075.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      0,
+      3180
+    ],
+    [
+      3300,
+      3480
+    ],
+    [
+      3560,
+      5440
+    ],
+    [
+      5540,
+      6620
+    ],
+    [
+      6680,
+      6960
+    ],
+    [
+      7180,
+      10140
+    ]
+  ],
+  "decision_ms": 10432,
+  "speech_end_vad_ms": 10140,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 3328,
+        "end_ms": 3552,
+        "duration_ms": 224
+      },
+      {
+        "start_ms": 6912,
+        "end_ms": 7168,
+        "duration_ms": 256
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 10304000,
+    "speech_intervals_ms": [
+      [
+        128,
+        3328
+      ],
+      [
+        3552,
+        5472
+      ],
+      [
+        5568,
+        6912
+      ],
+      [
+        7168,
+        10208
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 760,
+        "end_ms": 3160,
+        "rms_dbfs": -13.78,
+        "k_weighted_dbfs": -15.98,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3560,
+        "end_ms": 5240,
+        "rms_dbfs": -15.72,
+        "k_weighted_dbfs": -16.39,
+        "compared_to_ms": [
+          760,
+          3160
+        ],
+        "change_db": -0.41,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 5580,
+        "end_ms": 6580,
+        "rms_dbfs": -14.21,
+        "k_weighted_dbfs": -15.24,
+        "compared_to_ms": [
+          3560,
+          5240
+        ],
+        "change_db": 1.15,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 7180,
+        "end_ms": 10100,
+        "rms_dbfs": -14.81,
+        "k_weighted_dbfs": -16.42,
+        "compared_to_ms": [
+          5580,
+          6580
+        ],
+        "change_db": -1.18,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02",
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 10432000,
+    "alignment_audio_through_us": 10304000,
+    "vision_through_us": 10266667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 11.535639938518782,
+  "clauses": [
+    {
+      "text": "鸡鸣寺是一座历史悠久的佛教寺庙，",
+      "start_ms": 50,
+      "end_ms": 3328,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.9258,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 320
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.98,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          760,
+          3160
+        ],
+        "overlap_ms": 2400,
+        "overlap_ratio": 0.73,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 15,
+        "duration_ms": 3278,
+        "chars_per_sec": 4.58,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 33,
+        "usable_frames": 33,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 9.9,
+        "peak_pitch_delta_deg": 2.7,
+        "peak_gaze_down_delta": 0.313,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "位于南京市玄武区鸡庐山东路以下，",
+      "start_ms": 3552,
+      "end_ms": 7550,
+      "pause_before_ms": 224,
+      "pause_before": {
+        "start_ms": 3328,
+        "end_ms": 3552
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.8814,
+        "change_pct": -4.8,
+        "trend": "similar",
+        "voiced_frames": 365
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.39,
+        "change_db": -0.41,
+        "trend": "similar",
+        "compared_to_ms": [
+          760,
+          3160
+        ],
+        "window_ms": [
+          3560,
+          5240
+        ],
+        "overlap_ms": 1680,
+        "overlap_ratio": 0.42,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 15,
+        "duration_ms": 3998,
+        "chars_per_sec": 3.75,
+        "baseline_chars_per_sec": 4.58,
+        "rate_change_pct": -18.1,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.91
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 40,
+        "usable_frames": 40,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 11.62,
+        "peak_pitch_delta_deg": 0.8,
+        "peak_gaze_down_delta": 0.03,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              3328,
+              3552
+            ],
+            "detail": "句前停顿 224 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "是关于南京鸡鸣寺的详细介绍。",
+      "start_ms": 7550,
+      "end_ms": 10135,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.9768,
+        "change_pct": 10.8,
+        "trend": "similar",
+        "voiced_frames": 259
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.42,
+        "change_db": -1.18,
+        "trend": "similar",
+        "compared_to_ms": [
+          5580,
+          6580
+        ],
+        "window_ms": [
+          7180,
+          10100
+        ],
+        "overlap_ms": 2550,
+        "overlap_ratio": 0.99,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2585,
+        "chars_per_sec": 5.03,
+        "baseline_chars_per_sec": 4.17,
+        "rate_change_pct": 20.6,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 26,
+        "usable_frames": 26,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 11.48,
+        "peak_pitch_delta_deg": 3.1,
+        "peak_gaze_down_delta": 0.268,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3552,
+          7550
+        ],
+        "text": "位于南京市玄武区鸡庐山东路以下，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“位于南京市玄武区鸡庐山东路以下，”）：句前停顿 224 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.33,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

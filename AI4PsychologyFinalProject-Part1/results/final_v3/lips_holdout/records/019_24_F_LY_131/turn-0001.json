@@ -1,0 +1,574 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/019_24_F_LY_131.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      140,
+      820
+    ],
+    [
+      1040,
+      1780
+    ],
+    [
+      2080,
+      3720
+    ],
+    [
+      3820,
+      3840
+    ],
+    [
+      3860,
+      4440
+    ],
+    [
+      4460,
+      4960
+    ],
+    [
+      5020,
+      5500
+    ],
+    [
+      5580,
+      5820
+    ],
+    [
+      5860,
+      6640
+    ],
+    [
+      6680,
+      6840
+    ],
+    [
+      6980,
+      8020
+    ],
+    [
+      8100,
+      8840
+    ],
+    [
+      9200,
+      11780
+    ]
+  ],
+  "decision_ms": 11968,
+  "speech_end_vad_ms": 11780,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 1832,
+        "end_ms": 2120,
+        "duration_ms": 288
+      },
+      {
+        "start_ms": 8904,
+        "end_ms": 9224,
+        "duration_ms": 320
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 11968000,
+    "speech_intervals_ms": [
+      [
+        200,
+        904
+      ],
+      [
+        1032,
+        1832
+      ],
+      [
+        2120,
+        6888
+      ],
+      [
+        6984,
+        8904
+      ],
+      [
+        9224,
+        11848
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 140,
+        "end_ms": 760,
+        "rms_dbfs": -16.87,
+        "k_weighted_dbfs": -16.77,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 1040,
+        "end_ms": 1760,
+        "rms_dbfs": -15.56,
+        "k_weighted_dbfs": -16.12,
+        "compared_to_ms": [
+          140,
+          760
+        ],
+        "change_db": 0.65,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2100,
+        "end_ms": 6620,
+        "rms_dbfs": -24.6,
+        "k_weighted_dbfs": -24.39,
+        "compared_to_ms": [
+          1040,
+          1760
+        ],
+        "change_db": -8.27,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02",
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 6980,
+        "end_ms": 8820,
+        "rms_dbfs": -23.25,
+        "k_weighted_dbfs": -24.58,
+        "compared_to_ms": [
+          2100,
+          6620
+        ],
+        "change_db": -0.19,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 9200,
+        "end_ms": 11740,
+        "rms_dbfs": -23.69,
+        "k_weighted_dbfs": -23.53,
+        "compared_to_ms": [
+          6980,
+          8820
+        ],
+        "change_db": 1.05,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 11968000,
+    "alignment_audio_through_us": 11968000,
+    "vision_through_us": 11800000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 6.395269435535712,
+  "clauses": [
+    {
+      "text": "再者呢活动多样展示了西湖旅游线路，",
+      "start_ms": 190,
+      "end_ms": 3790,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.7913,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 318
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -24.39,
+        "change_db": -8.27,
+        "trend": "quieter",
+        "compared_to_ms": [
+          1040,
+          1760
+        ],
+        "window_ms": [
+          2100,
+          6620
+        ],
+        "overlap_ms": 1690,
+        "overlap_ratio": 0.47,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 16,
+        "duration_ms": 3600,
+        "chars_per_sec": 4.44,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.88
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 36,
+        "usable_frames": 36,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 4.22,
+        "peak_pitch_delta_deg": 1.8,
+        "peak_gaze_down_delta": 0.472,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "quieter"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s01",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              2100,
+              6620
+            ],
+            "detail": "相对前窗音量变轻（-8.27 dB）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "不仅仅局限于观光，",
+      "start_ms": 3790,
+      "end_ms": 5570,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.3862,
+        "change_pct": -51.2,
+        "trend": "quieter",
+        "voiced_frames": 179
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -24.39,
+        "change_db": -8.27,
+        "trend": "quieter",
+        "compared_to_ms": [
+          1040,
+          1760
+        ],
+        "window_ms": [
+          2100,
+          6620
+        ],
+        "overlap_ms": 1780,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 8,
+        "duration_ms": 1780,
+        "chars_per_sec": 4.49,
+        "baseline_chars_per_sec": 4.44,
+        "rate_change_pct": 1.1,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 18,
+        "usable_frames": 18,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 3.91,
+        "peak_pitch_delta_deg": 1.6,
+        "peak_gaze_down_delta": 0.464,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "quieter"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              2100,
+              6620
+            ],
+            "detail": "相对前窗音量变轻（-8.27 dB）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "还包括各种文化活动和互动体验，",
+      "start_ms": 5570,
+      "end_ms": 8904,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.4939,
+        "change_pct": 27.9,
+        "trend": "louder",
+        "voiced_frames": 323
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -24.58,
+        "change_db": -0.19,
+        "trend": "similar",
+        "compared_to_ms": [
+          2100,
+          6620
+        ],
+        "window_ms": [
+          6980,
+          8820
+        ],
+        "overlap_ms": 1840,
+        "overlap_ratio": 0.55,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 14,
+        "duration_ms": 3334,
+        "chars_per_sec": 4.2,
+        "baseline_chars_per_sec": 4.46,
+        "rate_change_pct": -5.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 34,
+        "usable_frames": 34,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 3.83,
+        "peak_pitch_delta_deg": 3.8,
+        "peak_gaze_down_delta": 0.473,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "还增加了旅游的趣味性和参与度。",
+      "start_ms": 9224,
+      "end_ms": 11795,
+      "pause_before_ms": 320,
+      "pause_before": {
+        "start_ms": 8904,
+        "end_ms": 9224
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.5517,
+        "change_pct": 11.7,
+        "trend": "similar",
+        "voiced_frames": 257
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -23.53,
+        "change_db": 1.05,
+        "trend": "similar",
+        "compared_to_ms": [
+          6980,
+          8820
+        ],
+        "window_ms": [
+          9200,
+          11740
+        ],
+        "overlap_ms": 2516,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 14,
+        "duration_ms": 2571,
+        "chars_per_sec": 5.45,
+        "baseline_chars_per_sec": 4.44,
+        "rate_change_pct": 22.7,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 25,
+        "usable_frames": 25,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": 5.38,
+        "peak_pitch_delta_deg": 5.0,
+        "peak_gaze_down_delta": 0.416,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              8904,
+              9224
+            ],
+            "detail": "句前停顿 320 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s01",
+      "turn-0001-s02",
+      "turn-0001-s04"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s01",
+        "time_range_ms": [
+          190,
+          3790
+        ],
+        "text": "再者呢活动多样展示了西湖旅游线路，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s01（“再者呢活动多样展示了西湖旅游线路，”）：相对前窗音量变轻（-8.27 dB）"
+      },
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3790,
+          5570
+        ],
+        "text": "不仅仅局限于观光，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“不仅仅局限于观光，”）：相对前窗音量变轻（-8.27 dB）"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          9224,
+          11795
+        ],
+        "text": "还增加了旅游的趣味性和参与度。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“还增加了旅游的趣味性和参与度。”）：句前停顿 320 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 3,
+      "nonverbal_coverage_ratio": 0.75,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 2,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

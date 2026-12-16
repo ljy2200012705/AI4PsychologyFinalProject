@@ -1,0 +1,68 @@
+{
+  "known": [
+    {
+      "id": "turn-0001/known/1",
+      "kind": "fact",
+      "text": "本人母亲住院两周了。",
+      "refs": [
+        "turn-0001-s01"
+      ]
+    },
+    {
+      "id": "turn-0001/known/2",
+      "kind": "fact",
+      "text": "本人夜里总醒。",
+      "refs": [
+        "turn-0001-s02"
+      ]
+    },
+    {
+      "id": "turn-0001/known/3",
+      "kind": "need",
+      "text": "本人想找个人说说。",
+      "refs": [
+        "turn-0001-s02"
+      ]
+    }
+  ],
+  "focus": {
+    "text": "母亲住院期间本人夜里总醒，想找个人说说。",
+    "refs": [
+      "turn-0001-s01",
+      "turn-0001-s02"
+    ]
+  },
+  "observations": [
+    {
+      "segment_id": "turn-0001-s01",
+      "current": true,
+      "text": "我妈住院两周了。",
+      "time_ms": [
+        0,
+        3200
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s02",
+      "current": true,
+      "text": "我夜里总醒，想找个人说说。",
+      "time_ms": [
+        3200,
+        6400
+      ],
+      "cues": [],
+      "reported_feelings": []
+    }
+  ],
+  "hypotheses": [],
+  "direction": {
+    "mode": "support",
+    "text": "为本人谈及母亲住院期间的经历和夜里总醒的感受留出空间。",
+    "refs": [
+      "turn-0001-s01",
+      "turn-0001-s02"
+    ]
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/041_28_F_RWLS_147.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      320,
+      3860
+    ],
+    [
+      4460,
+      6020
+    ],
+    [
+      6100,
+      7160
+    ],
+    [
+      7400,
+      10060
+    ],
+    [
+      10840,
+      11460
+    ],
+    [
+      11560,
+      12420
+    ]
+  ],
+  "decision_ms": 12736,
+  "speech_end_vad_ms": 12420,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 3932,
+        "end_ms": 4476,
+        "duration_ms": 544
+      },
+      {
+        "start_ms": 10140,
+        "end_ms": 10844,
+        "duration_ms": 704
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 12608000,
+    "speech_intervals_ms": [
+      [
+        380,
+        3932
+      ],
+      [
+        4476,
+        7228
+      ],
+      [
+        7388,
+        10140
+      ],
+      [
+        10844,
+        11516
+      ],
+      [
+        11548,
+        12476
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 320,
+        "end_ms": 3860,
+        "rms_dbfs": -20.52,
+        "k_weighted_dbfs": -20.58,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 4480,
+        "end_ms": 7100,
+        "rms_dbfs": -22.48,
+        "k_weighted_dbfs": -20.7,
+        "compared_to_ms": [
+          320,
+          3860
+        ],
+        "change_db": -0.12,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 7420,
+        "end_ms": 10040,
+        "rms_dbfs": -22.13,
+        "k_weighted_dbfs": -20.38,
+        "compared_to_ms": [
+          4480,
+          7100
+        ],
+        "change_db": 0.32,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 10840,
+        "end_ms": 12380,
+        "rms_dbfs": -19.75,
+        "k_weighted_dbfs": -19.83,
+        "compared_to_ms": [
+          7420,
+          10040
+        ],
+        "change_db": 0.55,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 12736000,
+    "alignment_audio_through_us": 12608000,
+    "vision_through_us": 12600000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -4.304250890267683,
+  "clauses": [
+    {
+      "text": "陈仁平是南宁足球界最受欢迎的球员之一。",
+      "start_ms": 350,
+      "end_ms": 3932,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.7939,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 356
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.58,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          320,
+          3860
+        ],
+        "overlap_ms": 3510,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 18,
+        "duration_ms": 3582,
+        "chars_per_sec": 5.03,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.99
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 36,
+        "usable_frames": 36,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -3.82,
+        "peak_pitch_delta_deg": 1.8,
+        "peak_gaze_down_delta": 0.415,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "他精湛的足球技术和反应敏捷，",
+      "start_ms": 4476,
+      "end_ms": 7390,
+      "pause_before_ms": 544,
+      "pause_before": {
+        "start_ms": 3932,
+        "end_ms": 4476
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.6583,
+        "change_pct": -17.1,
+        "trend": "similar",
+        "voiced_frames": 275
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.7,
+        "change_db": -0.12,
+        "trend": "similar",
+        "compared_to_ms": [
+          320,
+          3860
+        ],
+        "window_ms": [
+          4480,
+          7100
+        ],
+        "overlap_ms": 2620,
+        "overlap_ratio": 0.9,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2914,
+        "chars_per_sec": 4.46,
+        "baseline_chars_per_sec": 5.03,
+        "rate_change_pct": -11.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.95
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 29,
+        "usable_frames": 29,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -5.17,
+        "peak_pitch_delta_deg": 2.5,
+        "peak_gaze_down_delta": 0.351,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              3932,
+              4476
+            ],
+            "detail": "句前停顿 544 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "使他深受本地足球爱好者的喜爱，",
+      "start_ms": 7390,
+      "end_ms": 10140,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.708,
+        "change_pct": 7.5,
+        "trend": "similar",
+        "voiced_frames": 275
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.38,
+        "change_db": 0.32,
+        "trend": "similar",
+        "compared_to_ms": [
+          4480,
+          7100
+        ],
+        "window_ms": [
+          7420,
+          10040
+        ],
+        "overlap_ms": 2620,
+        "overlap_ratio": 0.95,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 14,
+        "duration_ms": 2750,
+        "chars_per_sec": 5.09,
+        "baseline_chars_per_sec": 4.75,
+        "rate_change_pct": 7.2,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 28,
+        "usable_frames": 28,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -5.17,
+        "peak_pitch_delta_deg": 4.8,
+        "peak_gaze_down_delta": 0.312,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "被誉为足球圣手。",
+      "start_ms": 10844,
+      "end_ms": 12395,
+      "pause_before_ms": 704,
+      "pause_before": {
+        "start_ms": 10140,
+        "end_ms": 10844
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.7748,
+        "change_pct": 9.4,
+        "trend": "similar",
+        "voiced_frames": 152
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.83,
+        "change_db": 0.55,
+        "trend": "similar",
+        "compared_to_ms": [
+          7420,
+          10040
+        ],
+        "window_ms": [
+          10840,
+          12380
+        ],
+        "overlap_ms": 1536,
+        "overlap_ratio": 0.99,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1551,
+        "chars_per_sec": 4.51,
+        "baseline_chars_per_sec": 5.03,
+        "rate_change_pct": -10.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 15,
+        "usable_frames": 15,
+        "ambiguous_frames": 0,
+        "coverage": 0.94,
+        "baseline_pitch_deg": -4.52,
+        "peak_pitch_delta_deg": 3.6,
+        "peak_gaze_down_delta": 0.359,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              10140,
+              10844
+            ],
+            "detail": "句前停顿 704 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s04"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          4476,
+          7390
+        ],
+        "text": "他精湛的足球技术和反应敏捷，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“他精湛的足球技术和反应敏捷，”）：句前停顿 544 ms"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          10844,
+          12395
+        ],
+        "text": "被誉为足球圣手。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“被誉为足球圣手。”）：句前停顿 704 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

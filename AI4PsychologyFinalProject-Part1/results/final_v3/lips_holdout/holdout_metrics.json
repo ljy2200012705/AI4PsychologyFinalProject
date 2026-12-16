@@ -1,0 +1,27 @@
+{
+  "dataset": "Chinese-LiPS speaker-disjoint blind holdout (15 unseen speakers, 60 real videos)",
+  "videos": 60,
+  "turns": 60,
+  "handoff_contract_passed_turns": 60,
+  "handoff_contract_pass_rate": 1.0,
+  "blind_vision_specificity": {
+    "usable_video_clauses": 255,
+    "down_triggered_clauses": 0,
+    "clause_specificity": 1.0,
+    "down_triggered_videos": 0,
+    "video_specificity": 1.0
+  },
+  "information_gain_over_text_only": {
+    "total_clauses": 255,
+    "clauses_with_nonverbal_cues": 124,
+    "nonverbal_coverage_ratio": 0.4863,
+    "verifiable_cue_count": 145,
+    "avg_cues_per_video": 2.42,
+    "multimodal_clusters": 6,
+    "cues_by_dimension": {
+      "prosody": 29,
+      "pause": 95,
+      "loudness": 21
+    }
+  }
+}

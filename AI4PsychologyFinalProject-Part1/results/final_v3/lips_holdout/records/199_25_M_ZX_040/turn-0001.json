@@ -1,0 +1,501 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/199_25_M_ZX_040.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      280,
+      720
+    ],
+    [
+      760,
+      3780
+    ],
+    [
+      4060,
+      4120
+    ],
+    [
+      4240,
+      5640
+    ],
+    [
+      6040,
+      8200
+    ],
+    [
+      8260,
+      8480
+    ],
+    [
+      8500,
+      8720
+    ],
+    [
+      8740,
+      9260
+    ]
+  ],
+  "decision_ms": 9536,
+  "speech_end_vad_ms": 9260,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 3828,
+        "end_ms": 4244,
+        "duration_ms": 416
+      },
+      {
+        "start_ms": 5684,
+        "end_ms": 6036,
+        "duration_ms": 352
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 9472000,
+    "speech_intervals_ms": [
+      [
+        308,
+        724
+      ],
+      [
+        756,
+        3828
+      ],
+      [
+        4244,
+        5684
+      ],
+      [
+        6036,
+        9300
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 280,
+        "end_ms": 3760,
+        "rms_dbfs": -16.19,
+        "k_weighted_dbfs": -17.36,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 4260,
+        "end_ms": 5600,
+        "rms_dbfs": -13.81,
+        "k_weighted_dbfs": -15.84,
+        "compared_to_ms": [
+          280,
+          3760
+        ],
+        "change_db": 1.52,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 6040,
+        "end_ms": 9220,
+        "rms_dbfs": -16.9,
+        "k_weighted_dbfs": -18.73,
+        "compared_to_ms": [
+          4260,
+          5600
+        ],
+        "change_db": -2.89,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 9536000,
+    "alignment_audio_through_us": 9472000,
+    "vision_through_us": 9400000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -3.977556402887834,
+  "clauses": [
+    {
+      "text": "例如，",
+      "start_ms": 310,
+      "end_ms": 770,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.0807,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 43
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.36,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          280,
+          3760
+        ],
+        "overlap_ms": 460,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 2,
+        "duration_ms": 460,
+        "chars_per_sec": 4.35,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.93
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 4,
+        "usable_frames": 4,
+        "ambiguous_frames": 0,
+        "coverage": 0.8,
+        "baseline_pitch_deg": -4.33,
+        "peak_pitch_delta_deg": -0.5,
+        "peak_gaze_down_delta": -0.065,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "坐北朝南的房屋布局能够充分利用阳光",
+      "start_ms": 770,
+      "end_ms": 3828,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.8564,
+        "change_pct": -20.8,
+        "trend": "similar",
+        "voiced_frames": 306
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.36,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          280,
+          3760
+        ],
+        "overlap_ms": 2990,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 17,
+        "duration_ms": 3058,
+        "chars_per_sec": 5.56,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 31,
+        "usable_frames": 31,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -4.94,
+        "peak_pitch_delta_deg": 2.1,
+        "peak_gaze_down_delta": 0.137,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "符合自然光照规律。",
+      "start_ms": 4244,
+      "end_ms": 5684,
+      "pause_before_ms": 416,
+      "pause_before": {
+        "start_ms": 3828,
+        "end_ms": 4244
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.9725,
+        "change_pct": 13.6,
+        "trend": "similar",
+        "voiced_frames": 144
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.84,
+        "change_db": 1.52,
+        "trend": "similar",
+        "compared_to_ms": [
+          280,
+          3760
+        ],
+        "window_ms": [
+          4260,
+          5600
+        ],
+        "overlap_ms": 1340,
+        "overlap_ratio": 0.93,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 8,
+        "duration_ms": 1440,
+        "chars_per_sec": 5.56,
+        "baseline_chars_per_sec": 5.56,
+        "rate_change_pct": 0.0,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 14,
+        "usable_frames": 14,
+        "ambiguous_frames": 0,
+        "coverage": 0.93,
+        "baseline_pitch_deg": -5.2,
+        "peak_pitch_delta_deg": 1.9,
+        "peak_gaze_down_delta": 0.093,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              3828,
+              4244
+            ],
+            "detail": "句前停顿 416 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "这在现代建筑艺术设计上被广泛采纳。",
+      "start_ms": 6036,
+      "end_ms": 9265,
+      "pause_before_ms": 352,
+      "pause_before": {
+        "start_ms": 5684,
+        "end_ms": 6036
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.8335,
+        "change_pct": -14.3,
+        "trend": "similar",
+        "voiced_frames": 323
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.73,
+        "change_db": -2.89,
+        "trend": "quieter",
+        "compared_to_ms": [
+          4260,
+          5600
+        ],
+        "window_ms": [
+          6040,
+          9220
+        ],
+        "overlap_ms": 3180,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 16,
+        "duration_ms": 3229,
+        "chars_per_sec": 4.96,
+        "baseline_chars_per_sec": 5.56,
+        "rate_change_pct": -10.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 32,
+        "usable_frames": 32,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -5.01,
+        "peak_pitch_delta_deg": 3.1,
+        "peak_gaze_down_delta": 0.189,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause",
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "quieter"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              5684,
+              6036
+            ],
+            "detail": "句前停顿 352 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              6040,
+              9220
+            ],
+            "detail": "相对前窗音量变轻（-2.89 dB）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s03",
+      "turn-0001-s04"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          4244,
+          5684
+        ],
+        "text": "符合自然光照规律。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“符合自然光照规律。”）：句前停顿 416 ms"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          6036,
+          9265
+        ],
+        "text": "这在现代建筑艺术设计上被广泛采纳。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“这在现代建筑艺术设计上被广泛采纳。”）：句前停顿 352 ms；相对前窗音量变轻（-2.89 dB）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 1,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

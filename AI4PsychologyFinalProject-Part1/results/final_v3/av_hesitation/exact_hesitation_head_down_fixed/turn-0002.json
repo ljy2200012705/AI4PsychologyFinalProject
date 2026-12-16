@@ -1,0 +1,429 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0002",
+  "media": "../exact1800_head_down.mp4",
+  "trigger": "silence",
+  "vad_intervals_ms": [
+    [
+      5840,
+      6000
+    ],
+    [
+      6220,
+      7980
+    ],
+    [
+      8360,
+      8920
+    ]
+  ],
+  "decision_ms": 10667,
+  "speech_end_vad_ms": 8920,
+  "endpoint": {
+    "policy": "fixed",
+    "state": "fixed_silence_end",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 7948,
+        "end_ms": 8364,
+        "duration_ms": 416
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 9088000,
+    "speech_intervals_ms": [
+      [
+        6220,
+        7948
+      ],
+      [
+        8364,
+        8876
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 6220,
+        "end_ms": 6940,
+        "rms_dbfs": -21.29,
+        "k_weighted_dbfs": -23.76,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0002-s01",
+          "turn-0002-s02"
+        ]
+      },
+      {
+        "start_ms": 7220,
+        "end_ms": 7840,
+        "rms_dbfs": -18.69,
+        "k_weighted_dbfs": -20.95,
+        "compared_to_ms": [
+          6220,
+          6940
+        ],
+        "change_db": 2.81,
+        "trend": "louder",
+        "segment_ids": [
+          "turn-0002-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 10666667,
+    "alignment_audio_through_us": 9088000,
+    "vision_through_us": 10666667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 8.496425555467782,
+  "clauses": [
+    {
+      "text": "嗯，",
+      "start_ms": 6190,
+      "end_ms": 6390,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0002-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.721,
+        "change_pct": 63.5,
+        "trend": "louder",
+        "voiced_frames": 17
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -23.76,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          6220,
+          6940
+        ],
+        "overlap_ms": 170,
+        "overlap_ratio": 0.85,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 1,
+        "duration_ms": 200,
+        "chars_per_sec": 5.0,
+        "baseline_chars_per_sec": 5.41,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.85
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 2,
+        "usable_frames": 2,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 7.73,
+        "peak_pitch_delta_deg": 3.2,
+        "peak_gaze_down_delta": -0.117,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "好的好的，",
+      "start_ms": 6390,
+      "end_ms": 7150,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0002-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.6393,
+        "change_pct": -11.3,
+        "trend": "similar",
+        "voiced_frames": 76
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -23.76,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          6220,
+          6940
+        ],
+        "overlap_ms": 550,
+        "overlap_ratio": 0.72,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 760,
+        "chars_per_sec": 5.26,
+        "baseline_chars_per_sec": 5.41,
+        "rate_change_pct": -2.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 8,
+        "usable_frames": 8,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 8.11,
+        "peak_pitch_delta_deg": 10.2,
+        "peak_gaze_down_delta": 0.211,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "我叫成毛，",
+      "start_ms": 7150,
+      "end_ms": 7948,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0002-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.7199,
+        "change_pct": 12.6,
+        "trend": "similar",
+        "voiced_frames": 80
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.95,
+        "change_db": 2.81,
+        "trend": "louder",
+        "compared_to_ms": [
+          6220,
+          6940
+        ],
+        "window_ms": [
+          7220,
+          7840
+        ],
+        "overlap_ms": 620,
+        "overlap_ratio": 0.78,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 798,
+        "chars_per_sec": 5.01,
+        "baseline_chars_per_sec": 5.33,
+        "rate_change_pct": -6.0,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 8,
+        "usable_frames": 8,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 8.5,
+        "peak_pitch_delta_deg": 15.6,
+        "peak_gaze_down_delta": 0.332,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_louder"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0002-s03",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_louder",
+            "time_range_ms": [
+              7220,
+              7840
+            ],
+            "detail": "相对前窗音量变响（+2.81 dB）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "谢谢你。",
+      "start_ms": 8364,
+      "end_ms": 8885,
+      "pause_before_ms": 416,
+      "pause_before": {
+        "start_ms": 7948,
+        "end_ms": 8364
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0002-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.4379,
+        "change_pct": -39.2,
+        "trend": "quieter",
+        "voiced_frames": 51
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": null,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": null,
+        "overlap_ms": 0,
+        "overlap_ratio": 0.0,
+        "source": "unavailable"
+      },
+      "prosody": {
+        "char_count": 3,
+        "duration_ms": 521,
+        "chars_per_sec": 5.76,
+        "baseline_chars_per_sec": 5.26,
+        "rate_change_pct": 9.5,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 5,
+        "usable_frames": 4,
+        "ambiguous_frames": 0,
+        "coverage": 0.67,
+        "baseline_pitch_deg": 8.21,
+        "peak_pitch_delta_deg": 23.8,
+        "peak_gaze_down_delta": 0.259,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0002-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              7948,
+              8364
+            ],
+            "detail": "句前停顿 416 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0002",
+    "endpoint_state": "fixed_silence_end",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0002-s03",
+      "turn-0002-s04"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0002-s03",
+        "time_range_ms": [
+          7150,
+          7948
+        ],
+        "text": "我叫成毛，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0002-s03（“我叫成毛，”）：相对前窗音量变响（+2.81 dB）"
+      },
+      {
+        "segment_id": "turn-0002-s04",
+        "time_range_ms": [
+          8364,
+          8885
+        ],
+        "text": "谢谢你。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0002-s04（“谢谢你。”）：句前停顿 416 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 1,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

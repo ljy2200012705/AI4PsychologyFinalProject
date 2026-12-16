@@ -1,0 +1,346 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../data/chsims/media/aqgy5_0004_00014.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      260,
+      720
+    ],
+    [
+      780,
+      3360
+    ],
+    [
+      3740,
+      3900
+    ],
+    [
+      4000,
+      4940
+    ]
+  ],
+  "decision_ms": 4960,
+  "speech_end_vad_ms": 4940,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 3392,
+        "end_ms": 3744,
+        "duration_ms": 352
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 4945875,
+    "speech_intervals_ms": [
+      [
+        288,
+        3392
+      ],
+      [
+        3744,
+        4928
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 840,
+        "end_ms": 3240,
+        "rms_dbfs": -22.54,
+        "k_weighted_dbfs": -23.06,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 3740,
+        "end_ms": 4940,
+        "rms_dbfs": -22.14,
+        "k_weighted_dbfs": -22.43,
+        "compared_to_ms": [
+          840,
+          3240
+        ],
+        "change_db": 0.63,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 4960000,
+    "alignment_audio_through_us": 4945875,
+    "vision_through_us": 4960000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -1.8656531106132437,
+  "clauses": [
+    {
+      "text": "对不起嘛，",
+      "start_ms": 270,
+      "end_ms": 1210,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.378,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 92
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -23.06,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          840,
+          3240
+        ],
+        "overlap_ms": 370,
+        "overlap_ratio": 0.39,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 940,
+        "chars_per_sec": 4.26,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 10,
+        "usable_frames": 10,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 9.23,
+        "peak_pitch_delta_deg": 12.0,
+        "peak_gaze_down_delta": 0.026,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "我真的不是故意的，",
+      "start_ms": 1210,
+      "end_ms": 3392,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.6103,
+        "change_pct": 61.5,
+        "trend": "louder",
+        "voiced_frames": 219
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -23.06,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          840,
+          3240
+        ],
+        "overlap_ms": 2030,
+        "overlap_ratio": 0.93,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 8,
+        "duration_ms": 2182,
+        "chars_per_sec": 3.67,
+        "baseline_chars_per_sec": 4.26,
+        "rate_change_pct": -13.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 21,
+        "usable_frames": 14,
+        "ambiguous_frames": 0,
+        "coverage": 0.64,
+        "baseline_pitch_deg": 4.99,
+        "peak_pitch_delta_deg": 1.5,
+        "peak_gaze_down_delta": 0.328,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "你不要这样。",
+      "start_ms": 3744,
+      "end_ms": 4805,
+      "pause_before_ms": 352,
+      "pause_before": {
+        "start_ms": 3392,
+        "end_ms": 3744
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 1.1036,
+        "change_pct": 80.8,
+        "trend": "louder",
+        "voiced_frames": 106
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -22.43,
+        "change_db": 0.63,
+        "trend": "similar",
+        "compared_to_ms": [
+          840,
+          3240
+        ],
+        "window_ms": [
+          3740,
+          4940
+        ],
+        "overlap_ms": 1061,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 5,
+        "duration_ms": 1061,
+        "chars_per_sec": 4.71,
+        "baseline_chars_per_sec": 3.96,
+        "rate_change_pct": 18.9,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 11,
+        "usable_frames": 9,
+        "ambiguous_frames": 0,
+        "coverage": 0.82,
+        "baseline_pitch_deg": -1.32,
+        "peak_pitch_delta_deg": 0.6,
+        "peak_gaze_down_delta": 0.17,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              3392,
+              3744
+            ],
+            "detail": "句前停顿 352 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          3744,
+          4805
+        ],
+        "text": "你不要这样。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“你不要这样。”）：句前停顿 352 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.33,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

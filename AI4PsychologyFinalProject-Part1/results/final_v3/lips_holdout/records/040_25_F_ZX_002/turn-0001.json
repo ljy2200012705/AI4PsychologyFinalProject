@@ -1,0 +1,535 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/040_25_F_ZX_002.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      0,
+      80
+    ],
+    [
+      220,
+      4140
+    ],
+    [
+      4320,
+      4580
+    ],
+    [
+      4680,
+      7280
+    ],
+    [
+      7420,
+      7600
+    ],
+    [
+      7720,
+      10300
+    ],
+    [
+      10480,
+      10520
+    ],
+    [
+      10720,
+      13400
+    ]
+  ],
+  "decision_ms": 13632,
+  "speech_end_vad_ms": 13400,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 4256,
+        "end_ms": 4672,
+        "duration_ms": 416
+      },
+      {
+        "start_ms": 10368,
+        "end_ms": 10720,
+        "duration_ms": 352
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 13568000,
+    "speech_intervals_ms": [
+      [
+        224,
+        4256
+      ],
+      [
+        4672,
+        7328
+      ],
+      [
+        7424,
+        7616
+      ],
+      [
+        7712,
+        10368
+      ],
+      [
+        10720,
+        13504
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 240,
+        "end_ms": 4120,
+        "rms_dbfs": -15.13,
+        "k_weighted_dbfs": -16.24,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 4680,
+        "end_ms": 7220,
+        "rms_dbfs": -14.68,
+        "k_weighted_dbfs": -16.15,
+        "compared_to_ms": [
+          240,
+          4120
+        ],
+        "change_db": 0.1,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 7720,
+        "end_ms": 10260,
+        "rms_dbfs": -16.46,
+        "k_weighted_dbfs": -16.98,
+        "compared_to_ms": [
+          4680,
+          7220
+        ],
+        "change_db": -0.83,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 10720,
+        "end_ms": 13380,
+        "rms_dbfs": -15.69,
+        "k_weighted_dbfs": -16.33,
+        "compared_to_ms": [
+          7720,
+          10260
+        ],
+        "change_db": 0.64,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 13632000,
+    "alignment_audio_through_us": 13568000,
+    "vision_through_us": 13466667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -2.359638851877879,
+  "clauses": [
+    {
+      "text": "今天我们与大家分享职场礼仪方面的知识和提升技能，",
+      "start_ms": 270,
+      "end_ms": 4256,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.144,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 399
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.24,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          240,
+          4120
+        ],
+        "overlap_ms": 3850,
+        "overlap_ratio": 0.97,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 23,
+        "duration_ms": 3986,
+        "chars_per_sec": 5.77,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 40,
+        "usable_frames": 40,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -0.82,
+        "peak_pitch_delta_deg": 3.2,
+        "peak_gaze_down_delta": 0.42,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "希望可以让您从新手提升到专家，",
+      "start_ms": 4672,
+      "end_ms": 7550,
+      "pause_before_ms": 416,
+      "pause_before": {
+        "start_ms": 4256,
+        "end_ms": 4672
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 1.1145,
+        "change_pct": -2.6,
+        "trend": "similar",
+        "voiced_frames": 277
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.15,
+        "change_db": 0.1,
+        "trend": "similar",
+        "compared_to_ms": [
+          240,
+          4120
+        ],
+        "window_ms": [
+          4680,
+          7220
+        ],
+        "overlap_ms": 2540,
+        "overlap_ratio": 0.88,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 14,
+        "duration_ms": 2878,
+        "chars_per_sec": 4.86,
+        "baseline_chars_per_sec": 5.77,
+        "rate_change_pct": -15.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 29,
+        "usable_frames": 29,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -1.65,
+        "peak_pitch_delta_deg": 1.3,
+        "peak_gaze_down_delta": 0.405,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              4256,
+              4672
+            ],
+            "detail": "句前停顿 416 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "不断学习实践和自我反省，",
+      "start_ms": 7610,
+      "end_ms": 10368,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 1.0554,
+        "change_pct": -5.3,
+        "trend": "similar",
+        "voiced_frames": 265
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.98,
+        "change_db": -0.83,
+        "trend": "similar",
+        "compared_to_ms": [
+          4680,
+          7220
+        ],
+        "window_ms": [
+          7720,
+          10260
+        ],
+        "overlap_ms": 2540,
+        "overlap_ratio": 0.92,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 2758,
+        "chars_per_sec": 3.99,
+        "baseline_chars_per_sec": 5.31,
+        "rate_change_pct": -24.9,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 27,
+        "usable_frames": 27,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -1.63,
+        "peak_pitch_delta_deg": 2.2,
+        "peak_gaze_down_delta": 0.428,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "slower"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              7610,
+              10368
+            ],
+            "detail": "语速放缓（3.99 字/秒，-24.9%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "能够轻松自如的处理各种商务场合。",
+      "start_ms": 10720,
+      "end_ms": 13375,
+      "pause_before_ms": 352,
+      "pause_before": {
+        "start_ms": 10368,
+        "end_ms": 10720
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 1.1499,
+        "change_pct": 9.0,
+        "trend": "similar",
+        "voiced_frames": 266
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.33,
+        "change_db": 0.64,
+        "trend": "similar",
+        "compared_to_ms": [
+          7720,
+          10260
+        ],
+        "window_ms": [
+          10720,
+          13380
+        ],
+        "overlap_ms": 2655,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 15,
+        "duration_ms": 2655,
+        "chars_per_sec": 5.65,
+        "baseline_chars_per_sec": 4.86,
+        "rate_change_pct": 16.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 26,
+        "usable_frames": 26,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -2.15,
+        "peak_pitch_delta_deg": 0.7,
+        "peak_gaze_down_delta": 0.328,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              10368,
+              10720
+            ],
+            "detail": "句前停顿 352 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03",
+      "turn-0001-s04"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          4672,
+          7550
+        ],
+        "text": "希望可以让您从新手提升到专家，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“希望可以让您从新手提升到专家，”）：句前停顿 416 ms"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          7610,
+          10368
+        ],
+        "text": "不断学习实践和自我反省，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“不断学习实践和自我反省，”）：语速放缓（3.99 字/秒，-24.9%）"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          10720,
+          13375
+        ],
+        "text": "能够轻松自如的处理各种商务场合。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“能够轻松自如的处理各种商务场合。”）：句前停顿 352 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 3,
+      "nonverbal_coverage_ratio": 0.75,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

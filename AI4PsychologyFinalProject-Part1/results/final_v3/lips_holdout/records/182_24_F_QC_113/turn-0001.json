@@ -1,0 +1,604 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/182_24_F_QC_113.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      240,
+      2380
+    ],
+    [
+      2460,
+      6000
+    ],
+    [
+      6020,
+      6080
+    ],
+    [
+      6100,
+      6340
+    ],
+    [
+      6380,
+      6400
+    ],
+    [
+      6640,
+      6680
+    ],
+    [
+      6780,
+      7420
+    ],
+    [
+      7560,
+      8180
+    ],
+    [
+      8200,
+      8680
+    ],
+    [
+      8800,
+      10640
+    ],
+    [
+      10660,
+      10680
+    ]
+  ],
+  "decision_ms": 10880,
+  "speech_end_vad_ms": 10680,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 6476,
+        "end_ms": 6764,
+        "duration_ms": 288
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 10880000,
+    "speech_intervals_ms": [
+      [
+        236,
+        6476
+      ],
+      [
+        6764,
+        8748
+      ],
+      [
+        8812,
+        10732
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 260,
+        "end_ms": 6300,
+        "rms_dbfs": -21.18,
+        "k_weighted_dbfs": -21.03,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02",
+          "turn-0001-s03",
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 6780,
+        "end_ms": 10560,
+        "rms_dbfs": -22.48,
+        "k_weighted_dbfs": -22.02,
+        "compared_to_ms": [
+          260,
+          6300
+        ],
+        "change_db": -0.99,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s05",
+          "turn-0001-s06"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 10880000,
+    "alignment_audio_through_us": 10880000,
+    "vision_through_us": 10800000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -10.460010956426178,
+  "clauses": [
+    {
+      "text": "这个过程像一个庞大拼图，",
+      "start_ms": 270,
+      "end_ms": 1930,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.8878,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 166
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.03,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          260,
+          6300
+        ],
+        "overlap_ms": 1660,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 1660,
+        "chars_per_sec": 6.63,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 17,
+        "usable_frames": 17,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -11.87,
+        "peak_pitch_delta_deg": 3.4,
+        "peak_gaze_down_delta": 0.159,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "游戏，",
+      "start_ms": 1930,
+      "end_ms": 2450,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.6748,
+        "change_pct": -24.0,
+        "trend": "similar",
+        "voiced_frames": 53
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.03,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          260,
+          6300
+        ],
+        "overlap_ms": 520,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 2,
+        "duration_ms": 520,
+        "chars_per_sec": 3.85,
+        "baseline_chars_per_sec": 6.63,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 5,
+        "usable_frames": 5,
+        "ambiguous_frames": 0,
+        "coverage": 0.83,
+        "baseline_pitch_deg": -11.25,
+        "peak_pitch_delta_deg": 1.0,
+        "peak_gaze_down_delta": 0.178,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "每一个零部件都有其独特的形状和大小，",
+      "start_ms": 2450,
+      "end_ms": 5090,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.7704,
+        "change_pct": 14.2,
+        "trend": "similar",
+        "voiced_frames": 263
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.03,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          260,
+          6300
+        ],
+        "overlap_ms": 2640,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 17,
+        "duration_ms": 2640,
+        "chars_per_sec": 6.44,
+        "baseline_chars_per_sec": 6.63,
+        "rate_change_pct": -2.9,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 26,
+        "usable_frames": 26,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -11.14,
+        "peak_pitch_delta_deg": 3.1,
+        "peak_gaze_down_delta": 0.231,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "就像一块块拼图。",
+      "start_ms": 5090,
+      "end_ms": 6476,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.3814,
+        "change_pct": -50.5,
+        "trend": "quieter",
+        "voiced_frames": 139
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.03,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          260,
+          6300
+        ],
+        "overlap_ms": 1210,
+        "overlap_ratio": 0.87,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1386,
+        "chars_per_sec": 5.05,
+        "baseline_chars_per_sec": 6.54,
+        "rate_change_pct": -22.8,
+        "rate_trend": "slower",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 14,
+        "usable_frames": 14,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -10.43,
+        "peak_pitch_delta_deg": 3.7,
+        "peak_gaze_down_delta": 0.246,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "slower"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              5090,
+              6476
+            ],
+            "detail": "语速放缓（5.05 字/秒，-22.8%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "而总装则是将这些拼图拼在一起，",
+      "start_ms": 6764,
+      "end_ms": 9450,
+      "pause_before_ms": 288,
+      "pause_before": {
+        "start_ms": 6476,
+        "end_ms": 6764
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 0.5298,
+        "change_pct": 38.9,
+        "trend": "louder",
+        "voiced_frames": 261
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -22.02,
+        "change_db": -0.99,
+        "trend": "similar",
+        "compared_to_ms": [
+          260,
+          6300
+        ],
+        "window_ms": [
+          6780,
+          10560
+        ],
+        "overlap_ms": 2670,
+        "overlap_ratio": 0.99,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 14,
+        "duration_ms": 2686,
+        "chars_per_sec": 5.21,
+        "baseline_chars_per_sec": 6.44,
+        "rate_change_pct": -19.1,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 27,
+        "usable_frames": 27,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -9.89,
+        "peak_pitch_delta_deg": 3.7,
+        "peak_gaze_down_delta": 0.182,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s05",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              6476,
+              6764
+            ],
+            "detail": "句前停顿 288 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "赋予生命的过程。",
+      "start_ms": 9450,
+      "end_ms": 10635,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s06",
+      "loudness": {
+        "egemaps_loudness_median": 0.6355,
+        "change_pct": 20.0,
+        "trend": "similar",
+        "voiced_frames": 119
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -22.02,
+        "change_db": -0.99,
+        "trend": "similar",
+        "compared_to_ms": [
+          260,
+          6300
+        ],
+        "window_ms": [
+          6780,
+          10560
+        ],
+        "overlap_ms": 1110,
+        "overlap_ratio": 0.94,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1185,
+        "chars_per_sec": 5.91,
+        "baseline_chars_per_sec": 5.83,
+        "rate_change_pct": 1.4,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 12,
+        "usable_frames": 12,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -10.04,
+        "peak_pitch_delta_deg": 1.5,
+        "peak_gaze_down_delta": 0.206,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s04",
+      "turn-0001-s05"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          5090,
+          6476
+        ],
+        "text": "就像一块块拼图。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“就像一块块拼图。”）：语速放缓（5.05 字/秒，-22.8%）"
+      },
+      {
+        "segment_id": "turn-0001-s05",
+        "time_range_ms": [
+          6764,
+          9450
+        ],
+        "text": "而总装则是将这些拼图拼在一起，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s05（“而总装则是将这些拼图拼在一起，”）：句前停顿 288 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 6,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.33,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

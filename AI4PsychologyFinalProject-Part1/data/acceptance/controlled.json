@@ -1,0 +1,335 @@
+{
+  "provenance": "CH-SIMS v2.0 edited repeats of three published speakers; known cue edits and waveform-derived speech anchors",
+  "samples": [
+    {
+      "id": "speaker1_normal",
+      "media": "media/speaker1_normal.mp4",
+      "mode": "replay",
+      "expected_turns": 1,
+      "base_clip": "video_0011_0017",
+      "gap_inserted_ms": 560,
+      "protected_pauses_ms": [
+        [
+          2900,
+          3560
+        ]
+      ],
+      "clauses": [
+        {
+          "text": "我是怕这日子又要难过了",
+          "start_ms": 760,
+          "end_ms": 2900
+        },
+        {
+          "text": "我是怕这日子又要难过了",
+          "start_ms": 3560,
+          "end_ms": 5700,
+          "pause_before_ms": 660
+        }
+      ]
+    },
+    {
+      "id": "speaker1_pause_1200",
+      "media": "media/speaker1_pause_1200.mp4",
+      "mode": "replay",
+      "expected_turns": 1,
+      "base_clip": "video_0011_0017",
+      "gap_inserted_ms": 1200,
+      "protected_pauses_ms": [
+        [
+          2900,
+          4200
+        ]
+      ],
+      "clauses": [
+        {
+          "text": "我是怕这日子又要难过了",
+          "start_ms": 760,
+          "end_ms": 2900
+        },
+        {
+          "text": "我是怕这日子又要难过了",
+          "start_ms": 4200,
+          "end_ms": 6340,
+          "pause_before_ms": 1300
+        }
+      ]
+    },
+    {
+      "id": "speaker1_quieter",
+      "media": "media/speaker1_quieter.mp4",
+      "mode": "replay",
+      "expected_turns": 1,
+      "base_clip": "video_0011_0017",
+      "gap_inserted_ms": 560,
+      "protected_pauses_ms": [
+        [
+          2900,
+          3560
+        ]
+      ],
+      "clauses": [
+        {
+          "text": "我是怕这日子又要难过了",
+          "start_ms": 760,
+          "end_ms": 2900
+        },
+        {
+          "text": "我是怕这日子又要难过了",
+          "start_ms": 3560,
+          "end_ms": 5700,
+          "pause_before_ms": 660,
+          "loudness": "quieter"
+        }
+      ]
+    },
+    {
+      "id": "speaker1_no_face",
+      "media": "media/speaker1_no_face.mp4",
+      "mode": "replay",
+      "expected_turns": 1,
+      "base_clip": "video_0011_0017",
+      "gap_inserted_ms": 560,
+      "protected_pauses_ms": [
+        [
+          2900,
+          3560
+        ]
+      ],
+      "clauses": [
+        {
+          "text": "我是怕这日子又要难过了",
+          "start_ms": 760,
+          "end_ms": 2900
+        },
+        {
+          "text": "我是怕这日子又要难过了",
+          "start_ms": 3560,
+          "end_ms": 5700,
+          "pause_before_ms": 660,
+          "head": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "speaker2_normal",
+      "media": "media/speaker2_normal.mp4",
+      "mode": "replay",
+      "expected_turns": 1,
+      "base_clip": "video_0038_0034",
+      "gap_inserted_ms": 560,
+      "protected_pauses_ms": [
+        [
+          1690,
+          2376
+        ]
+      ],
+      "clauses": [
+        {
+          "text": "主持人摔倒了",
+          "start_ms": 736,
+          "end_ms": 1690
+        },
+        {
+          "text": "主持人摔倒了",
+          "start_ms": 2376,
+          "end_ms": 3330,
+          "pause_before_ms": 686
+        }
+      ]
+    },
+    {
+      "id": "speaker2_pause_1200",
+      "media": "media/speaker2_pause_1200.mp4",
+      "mode": "replay",
+      "expected_turns": 1,
+      "base_clip": "video_0038_0034",
+      "gap_inserted_ms": 1200,
+      "protected_pauses_ms": [
+        [
+          1690,
+          3016
+        ]
+      ],
+      "clauses": [
+        {
+          "text": "主持人摔倒了",
+          "start_ms": 736,
+          "end_ms": 1690
+        },
+        {
+          "text": "主持人摔倒了",
+          "start_ms": 3016,
+          "end_ms": 3970,
+          "pause_before_ms": 1326
+        }
+      ]
+    },
+    {
+      "id": "speaker2_quieter",
+      "media": "media/speaker2_quieter.mp4",
+      "mode": "replay",
+      "expected_turns": 1,
+      "base_clip": "video_0038_0034",
+      "gap_inserted_ms": 560,
+      "protected_pauses_ms": [
+        [
+          1690,
+          2376
+        ]
+      ],
+      "clauses": [
+        {
+          "text": "主持人摔倒了",
+          "start_ms": 736,
+          "end_ms": 1690
+        },
+        {
+          "text": "主持人摔倒了",
+          "start_ms": 2376,
+          "end_ms": 3330,
+          "pause_before_ms": 686,
+          "loudness": "quieter"
+        }
+      ]
+    },
+    {
+      "id": "speaker2_no_face",
+      "media": "media/speaker2_no_face.mp4",
+      "mode": "replay",
+      "expected_turns": 1,
+      "base_clip": "video_0038_0034",
+      "gap_inserted_ms": 560,
+      "protected_pauses_ms": [
+        [
+          1690,
+          2376
+        ]
+      ],
+      "clauses": [
+        {
+          "text": "主持人摔倒了",
+          "start_ms": 736,
+          "end_ms": 1690
+        },
+        {
+          "text": "主持人摔倒了",
+          "start_ms": 2376,
+          "end_ms": 3330,
+          "pause_before_ms": 686,
+          "head": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "speaker3_normal",
+      "media": "media/speaker3_normal.mp4",
+      "mode": "replay",
+      "expected_turns": 1,
+      "base_clip": "video_0054_0062",
+      "gap_inserted_ms": 560,
+      "protected_pauses_ms": [
+        [
+          2430,
+          3158
+        ]
+      ],
+      "clauses": [
+        {
+          "text": "你们是变形记派来的吗",
+          "start_ms": 758,
+          "end_ms": 2430
+        },
+        {
+          "text": "你们是变形记派来的吗",
+          "start_ms": 3158,
+          "end_ms": 4830,
+          "pause_before_ms": 728
+        }
+      ]
+    },
+    {
+      "id": "speaker3_pause_1200",
+      "media": "media/speaker3_pause_1200.mp4",
+      "mode": "replay",
+      "expected_turns": 1,
+      "base_clip": "video_0054_0062",
+      "gap_inserted_ms": 1200,
+      "protected_pauses_ms": [
+        [
+          2430,
+          3798
+        ]
+      ],
+      "clauses": [
+        {
+          "text": "你们是变形记派来的吗",
+          "start_ms": 758,
+          "end_ms": 2430
+        },
+        {
+          "text": "你们是变形记派来的吗",
+          "start_ms": 3798,
+          "end_ms": 5470,
+          "pause_before_ms": 1368
+        }
+      ]
+    },
+    {
+      "id": "speaker3_quieter",
+      "media": "media/speaker3_quieter.mp4",
+      "mode": "replay",
+      "expected_turns": 1,
+      "base_clip": "video_0054_0062",
+      "gap_inserted_ms": 560,
+      "protected_pauses_ms": [
+        [
+          2430,
+          3158
+        ]
+      ],
+      "clauses": [
+        {
+          "text": "你们是变形记派来的吗",
+          "start_ms": 758,
+          "end_ms": 2430
+        },
+        {
+          "text": "你们是变形记派来的吗",
+          "start_ms": 3158,
+          "end_ms": 4830,
+          "pause_before_ms": 728,
+          "loudness": "quieter"
+        }
+      ]
+    },
+    {
+      "id": "speaker3_no_face",
+      "media": "media/speaker3_no_face.mp4",
+      "mode": "replay",
+      "expected_turns": 1,
+      "base_clip": "video_0054_0062",
+      "gap_inserted_ms": 560,
+      "protected_pauses_ms": [
+        [
+          2430,
+          3158
+        ]
+      ],
+      "clauses": [
+        {
+          "text": "你们是变形记派来的吗",
+          "start_ms": 758,
+          "end_ms": 2430
+        },
+        {
+          "text": "你们是变形记派来的吗",
+          "start_ms": 3158,
+          "end_ms": 4830,
+          "pause_before_ms": 728,
+          "head": "unknown"
+        }
+      ]
+    }
+  ]
+}

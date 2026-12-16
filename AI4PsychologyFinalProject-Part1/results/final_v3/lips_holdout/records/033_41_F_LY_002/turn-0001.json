@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/033_41_F_LY_002.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      200,
+      2420
+    ],
+    [
+      2480,
+      2600
+    ],
+    [
+      2620,
+      3520
+    ],
+    [
+      3560,
+      3580
+    ],
+    [
+      3860,
+      4180
+    ],
+    [
+      4200,
+      6380
+    ],
+    [
+      6440,
+      7620
+    ],
+    [
+      7640,
+      8100
+    ]
+  ],
+  "decision_ms": 8384,
+  "speech_end_vad_ms": 8100,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": []
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 8320000,
+    "speech_intervals_ms": [
+      [
+        228,
+        3684
+      ],
+      [
+        3876,
+        8196
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 220,
+        "end_ms": 3500,
+        "rms_dbfs": -23.76,
+        "k_weighted_dbfs": -23.41,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3880,
+        "end_ms": 8080,
+        "rms_dbfs": -23.06,
+        "k_weighted_dbfs": -22.84,
+        "compared_to_ms": [
+          220,
+          3500
+        ],
+        "change_db": 0.57,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 8384000,
+    "alignment_audio_through_us": 8320000,
+    "vision_through_us": 8333334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -9.54957951263549,
+  "clauses": [
+    {
+      "text": "今天我非常荣幸能够在这里和大家分享关于特色民宿、旅游文化建设开发的一些思考和见解。",
+      "start_ms": 250,
+      "end_ms": 8075,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.6325,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 764
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -22.84,
+        "change_db": 0.57,
+        "trend": "similar",
+        "compared_to_ms": [
+          220,
+          3500
+        ],
+        "window_ms": [
+          3880,
+          8080
+        ],
+        "overlap_ms": 4195,
+        "overlap_ratio": 0.54,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 39,
+        "duration_ms": 7825,
+        "chars_per_sec": 4.98,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 78,
+        "usable_frames": 78,
+        "ambiguous_frames": 0,
+        "coverage": 0.99,
+        "baseline_pitch_deg": -9.54,
+        "peak_pitch_delta_deg": 3.1,
+        "peak_gaze_down_delta": 0.408,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [],
+    "multimodal_clusters": [],
+    "observations": [],
+    "information_gain": {
+      "total_clauses": 1,
+      "clauses_with_nonverbal_cues": 0,
+      "nonverbal_coverage_ratio": 0.0,
+      "verifiable_cue_count": 0,
+      "cues_by_dimension": {
+        "pause": 0,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

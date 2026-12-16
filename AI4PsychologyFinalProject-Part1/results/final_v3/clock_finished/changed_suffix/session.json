@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "media": "../changed_suffix.mkv",
+  "mode": "replay",
+  "timing_origin": "scheduled_media_pts_zero",
+  "turns": [
+    {
+      "turn_id": "turn-0001",
+      "ready_ms": 8484.0,
+      "endpoint_to_record_ms": 418.4,
+      "processing_ms": 418.0
+    }
+  ],
+  "video_enabled": true,
+  "audio_blocks": 409,
+  "interrupted": false,
+  "input_through_us": 8192000,
+  "stopped_at_cutoff": true,
+  "endpoint_policy": "adaptive",
+  "acoustics": "refined",
+  "vision_mode": "adaptive"
+}

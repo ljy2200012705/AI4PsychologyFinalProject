@@ -1,0 +1,494 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/158_29_F_JKYS_105.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      260,
+      1720
+    ],
+    [
+      1960,
+      2740
+    ],
+    [
+      3020,
+      4980
+    ],
+    [
+      5180,
+      5260
+    ],
+    [
+      5380,
+      7820
+    ],
+    [
+      7880,
+      8780
+    ],
+    [
+      8820,
+      10300
+    ],
+    [
+      10480,
+      10520
+    ]
+  ],
+  "decision_ms": 10624,
+  "speech_end_vad_ms": 10520,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 2784,
+        "end_ms": 3040,
+        "duration_ms": 256
+      },
+      {
+        "start_ms": 4992,
+        "end_ms": 5376,
+        "duration_ms": 384
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 10624000,
+    "speech_intervals_ms": [
+      [
+        352,
+        1760
+      ],
+      [
+        1952,
+        2784
+      ],
+      [
+        3040,
+        4992
+      ],
+      [
+        5376,
+        7808
+      ],
+      [
+        7872,
+        10336
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 280,
+        "end_ms": 1680,
+        "rms_dbfs": -14.73,
+        "k_weighted_dbfs": -15.51,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 1960,
+        "end_ms": 2720,
+        "rms_dbfs": -17.13,
+        "k_weighted_dbfs": -16.73,
+        "compared_to_ms": [
+          280,
+          1680
+        ],
+        "change_db": -1.22,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 3020,
+        "end_ms": 4920,
+        "rms_dbfs": -18.18,
+        "k_weighted_dbfs": -17.73,
+        "compared_to_ms": [
+          1960,
+          2720
+        ],
+        "change_db": -1.01,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 5400,
+        "end_ms": 7680,
+        "rms_dbfs": -16.36,
+        "k_weighted_dbfs": -17.04,
+        "compared_to_ms": [
+          3020,
+          4920
+        ],
+        "change_db": 0.7,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 7900,
+        "end_ms": 10260,
+        "rms_dbfs": -17.05,
+        "k_weighted_dbfs": -17.26,
+        "compared_to_ms": [
+          5400,
+          7680
+        ],
+        "change_db": -0.23,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 10624000,
+    "alignment_audio_through_us": 10624000,
+    "vision_through_us": 10466667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -0.6241327863901196,
+  "clauses": [
+    {
+      "text": "清洗床单和衣物学校，",
+      "start_ms": 290,
+      "end_ms": 2370,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.9935,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 181
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.51,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          280,
+          1680
+        ],
+        "overlap_ms": 1390,
+        "overlap_ratio": 0.67,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 9,
+        "duration_ms": 2080,
+        "chars_per_sec": 4.33,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.88
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 21,
+        "usable_frames": 21,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -0.82,
+        "peak_pitch_delta_deg": 3.0,
+        "peak_gaze_down_delta": 0.038,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "卫生学校是儿童聚集的地方，",
+      "start_ms": 2370,
+      "end_ms": 4992,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.9399,
+        "change_pct": -5.4,
+        "trend": "similar",
+        "voiced_frames": 238
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.73,
+        "change_db": -1.01,
+        "trend": "similar",
+        "compared_to_ms": [
+          1960,
+          2720
+        ],
+        "window_ms": [
+          3020,
+          4920
+        ],
+        "overlap_ms": 1900,
+        "overlap_ratio": 0.72,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 12,
+        "duration_ms": 2622,
+        "chars_per_sec": 4.58,
+        "baseline_chars_per_sec": 4.33,
+        "rate_change_pct": 5.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.9
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 26,
+        "usable_frames": 26,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -0.66,
+        "peak_pitch_delta_deg": 4.1,
+        "peak_gaze_down_delta": 0.367,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "应定期进行清洁和消毒，",
+      "start_ms": 5376,
+      "end_ms": 7810,
+      "pause_before_ms": 384,
+      "pause_before": {
+        "start_ms": 4992,
+        "end_ms": 5376
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.8052,
+        "change_pct": -14.3,
+        "trend": "similar",
+        "voiced_frames": 243
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.04,
+        "change_db": 0.7,
+        "trend": "similar",
+        "compared_to_ms": [
+          3020,
+          4920
+        ],
+        "window_ms": [
+          5400,
+          7680
+        ],
+        "overlap_ms": 2280,
+        "overlap_ratio": 0.94,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 10,
+        "duration_ms": 2434,
+        "chars_per_sec": 4.11,
+        "baseline_chars_per_sec": 4.46,
+        "rate_change_pct": -7.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 25,
+        "usable_frames": 25,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 0.31,
+        "peak_pitch_delta_deg": 2.4,
+        "peak_gaze_down_delta": 0.476,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              4992,
+              5376
+            ],
+            "detail": "句前停顿 384 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "特别是教室、食堂和卫生间。",
+      "start_ms": 7810,
+      "end_ms": 10295,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 1.1057,
+        "change_pct": 37.3,
+        "trend": "louder",
+        "voiced_frames": 242
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.26,
+        "change_db": -0.23,
+        "trend": "similar",
+        "compared_to_ms": [
+          5400,
+          7680
+        ],
+        "window_ms": [
+          7900,
+          10260
+        ],
+        "overlap_ms": 2360,
+        "overlap_ratio": 0.95,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 2485,
+        "chars_per_sec": 4.43,
+        "baseline_chars_per_sec": 4.33,
+        "rate_change_pct": 2.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 24,
+        "usable_frames": 24,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": 0.11,
+        "peak_pitch_delta_deg": 1.1,
+        "peak_gaze_down_delta": 0.149,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          5376,
+          7810
+        ],
+        "text": "应定期进行清洁和消毒，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“应定期进行清洁和消毒，”）：句前停顿 384 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.25,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

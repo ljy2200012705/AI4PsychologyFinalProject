@@ -1,0 +1,168 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../data/chsims/media/test7_00006.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      0,
+      3115
+    ]
+  ],
+  "decision_ms": 3134,
+  "speech_end_vad_ms": 3115,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": []
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 3114688,
+    "speech_intervals_ms": [
+      [
+        64,
+        3104
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": []
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 3133334,
+    "alignment_audio_through_us": 3114688,
+    "vision_through_us": 3133334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 6.866199259443047,
+  "clauses": [
+    {
+      "text": "我感觉我看到这个四位数的数字都已经好多天以前了。",
+      "start_ms": 110,
+      "end_ms": 3055,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 2.0909,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 295
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": null,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": null,
+        "overlap_ms": 0,
+        "overlap_ratio": 0.0,
+        "source": "unavailable"
+      },
+      "prosody": {
+        "char_count": 23,
+        "duration_ms": 2945,
+        "chars_per_sec": 7.81,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "down",
+        "cue_kind": "head_down",
+        "frames": 29,
+        "usable_frames": 28,
+        "ambiguous_frames": 0,
+        "coverage": 0.93,
+        "baseline_pitch_deg": 6.87,
+        "peak_pitch_delta_deg": 23.4,
+        "peak_gaze_down_delta": 0.544,
+        "down_duration_ms": 555,
+        "events": [
+          {
+            "label": "head_down",
+            "start_ms": 2500,
+            "end_ms": 3055,
+            "peak_pitch_delta_deg": 23.4,
+            "peak_gaze_down_delta": 0.12
+          }
+        ],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "head_down"
+        ],
+        "withdrawal_dimensions": [
+          "vision_down"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s01",
+            "modality": "video",
+            "dimension": "vision",
+            "cue": "head_down",
+            "time_range_ms": [
+              2500,
+              3055
+            ],
+            "detail": "明显低头（俯仰 +23.4°，视线 +0.54，持续 555 ms）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s01"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s01",
+        "time_range_ms": [
+          110,
+          3055
+        ],
+        "text": "我感觉我看到这个四位数的数字都已经好多天以前了。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s01（“我感觉我看到这个四位数的数字都已经好多天以前了。”）：明显低头（俯仰 +23.4°，视线 +0.54，持续 555 ms）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 1,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 1.0,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 0,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 1
+      }
+    }
+  }
+}

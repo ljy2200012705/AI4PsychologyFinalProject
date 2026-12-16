@@ -1,0 +1,217 @@
+{
+  "provenance": "EmoDialogCN authors' public stereo demo. Windows marked from the original channel waveform and time-stamped picture strips, before inference. There are no independent transcripts for these windows.",
+  "machine": {
+    "platform": "Linux-5.15.0-186-generic-x86_64-with-glibc2.35",
+    "cpu": "x86_64"
+  },
+  "samples": 5,
+  "reference_clauses": 16,
+  "matched_clauses": 13,
+  "missed_clauses": 3,
+  "extra_clauses_on_labeled_samples": 0,
+  "boundary_count": 2,
+  "boundary_p90_ms": 48.3,
+  "observation_window_boundary_count": 24,
+  "observation_window_boundary_p90_ms": 810.0,
+  "matched_vad_fallback_clauses": 0,
+  "ready_latency_reference_turns": 0,
+  "ready_latency_unmeasured_turns": 0,
+  "ready_latency_count": 0,
+  "ready_latency_p90_ms": null,
+  "slowest_ready_latency_ms": null,
+  "samples_with_expected_turn_count": 0,
+  "correct_turn_count": 0,
+  "protected_pause_count": 0,
+  "early_endpoints_in_protected_pause": 0,
+  "pause_reference_count": 5,
+  "pause_detected_count": 4,
+  "pause_error_p90_ms": 132.0,
+  "handoff_contract_passed_samples": 5,
+  "information_gain": {
+    "total_predicted_clauses": 13,
+    "clauses_with_nonverbal_cues": 8,
+    "nonverbal_coverage_ratio": 0.615,
+    "verifiable_cue_count": 11,
+    "multimodal_clusters": 0,
+    "cues_by_dimension": {
+      "pause": 6,
+      "prosody": 4,
+      "vision": 1
+    }
+  },
+  "loudness": {
+    "labeled": 3,
+    "correct": 0,
+    "by_label": {
+      "louder": {
+        "labeled": 2,
+        "correct": 0
+      },
+      "quieter": {
+        "labeled": 1,
+        "correct": 0
+      }
+    }
+  },
+  "head": {
+    "labeled": 16,
+    "correct": 13,
+    "by_label": {
+      "down": {
+        "labeled": 1,
+        "correct": 1
+      },
+      "no_down_observed": {
+        "labeled": 12,
+        "correct": 9
+      },
+      "unknown": {
+        "labeled": 3,
+        "correct": 3
+      }
+    }
+  },
+  "character_error_rate": 0.0,
+  "reference_characters": 23,
+  "per_sample": [
+    {
+      "sample": "right_early",
+      "mode": "replay",
+      "reference_clauses": 4,
+      "matched": 3,
+      "extra_clauses": 0,
+      "missed_clauses": 1,
+      "expected_turns": null,
+      "observed_turns": 1,
+      "early_endpoints_in_protected_pause": 0,
+      "protected_pauses": 0,
+      "ref_chars": 0,
+      "edit_errors": 0,
+      "ready_after_end_ms": [],
+      "ready_latency_reference_turns": 0,
+      "eof_turns": 1,
+      "handoff_valid": true,
+      "handoff_errors": [],
+      "predicted_clauses": 3,
+      "clauses_with_nonverbal_cues": 2,
+      "verifiable_cue_count": 3,
+      "multimodal_clusters": 0,
+      "cues_by_dimension": {
+        "pause": 2,
+        "prosody": 1
+      }
+    },
+    {
+      "sample": "left_middle",
+      "mode": "replay",
+      "reference_clauses": 5,
+      "matched": 3,
+      "extra_clauses": 0,
+      "missed_clauses": 2,
+      "expected_turns": null,
+      "observed_turns": 1,
+      "early_endpoints_in_protected_pause": 0,
+      "protected_pauses": 0,
+      "ref_chars": 0,
+      "edit_errors": 0,
+      "ready_after_end_ms": [],
+      "ready_latency_reference_turns": 0,
+      "eof_turns": 1,
+      "handoff_valid": true,
+      "handoff_errors": [],
+      "predicted_clauses": 3,
+      "clauses_with_nonverbal_cues": 1,
+      "verifiable_cue_count": 1,
+      "multimodal_clusters": 0,
+      "cues_by_dimension": {
+        "prosody": 1
+      }
+    },
+    {
+      "sample": "right_middle",
+      "mode": "replay",
+      "reference_clauses": 3,
+      "matched": 3,
+      "extra_clauses": 0,
+      "missed_clauses": 0,
+      "expected_turns": null,
+      "observed_turns": 1,
+      "early_endpoints_in_protected_pause": 0,
+      "protected_pauses": 0,
+      "ref_chars": 0,
+      "edit_errors": 0,
+      "ready_after_end_ms": [],
+      "ready_latency_reference_turns": 0,
+      "eof_turns": 1,
+      "handoff_valid": true,
+      "handoff_errors": [],
+      "predicted_clauses": 3,
+      "clauses_with_nonverbal_cues": 2,
+      "verifiable_cue_count": 3,
+      "multimodal_clusters": 0,
+      "cues_by_dimension": {
+        "pause": 2,
+        "prosody": 1
+      }
+    },
+    {
+      "sample": "two_faces",
+      "mode": "replay",
+      "reference_clauses": 3,
+      "matched": 3,
+      "extra_clauses": 0,
+      "missed_clauses": 0,
+      "expected_turns": null,
+      "observed_turns": 1,
+      "early_endpoints_in_protected_pause": 0,
+      "protected_pauses": 0,
+      "ref_chars": 0,
+      "edit_errors": 0,
+      "ready_after_end_ms": [],
+      "ready_latency_reference_turns": 0,
+      "eof_turns": 1,
+      "handoff_valid": true,
+      "handoff_errors": [],
+      "predicted_clauses": 3,
+      "clauses_with_nonverbal_cues": 2,
+      "verifiable_cue_count": 3,
+      "multimodal_clusters": 0,
+      "cues_by_dimension": {
+        "pause": 2,
+        "prosody": 1
+      }
+    },
+    {
+      "sample": "visible_head_down",
+      "mode": "replay",
+      "reference_clauses": 1,
+      "matched": 1,
+      "extra_clauses": 0,
+      "missed_clauses": 0,
+      "expected_turns": null,
+      "observed_turns": 1,
+      "early_endpoints_in_protected_pause": 0,
+      "protected_pauses": 0,
+      "ref_chars": 23,
+      "edit_errors": 0,
+      "ready_after_end_ms": [],
+      "ready_latency_reference_turns": 0,
+      "eof_turns": 1,
+      "handoff_valid": true,
+      "handoff_errors": [],
+      "predicted_clauses": 1,
+      "clauses_with_nonverbal_cues": 1,
+      "verifiable_cue_count": 1,
+      "multimodal_clusters": 0,
+      "cues_by_dimension": {
+        "vision": 1
+      }
+    }
+  ],
+  "asr_threads": 4,
+  "config": {
+    "endpoint": "adaptive",
+    "acoustics": "refined",
+    "vision": "adaptive"
+  }
+}

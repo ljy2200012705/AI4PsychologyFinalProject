@@ -1,0 +1,72 @@
+{
+  "known": [
+    {
+      "id": "turn-0001/known/1",
+      "kind": "fact",
+      "text": "他们周五要做小组汇报，幻灯片还在修改。",
+      "refs": [
+        "turn-0001-s01"
+      ]
+    },
+    {
+      "id": "turn-0001/known/2",
+      "kind": "fact",
+      "text": "交上去的那版幻灯片封面没有写本人的名字。",
+      "refs": [
+        "turn-0001-s02"
+      ]
+    },
+    {
+      "id": "turn-0001/known/3",
+      "kind": "fact",
+      "text": "他们明天还要再排练一遍。",
+      "refs": [
+        "turn-0001-s03"
+      ]
+    }
+  ],
+  "focus": null,
+  "observations": [
+    {
+      "segment_id": "turn-0001-s01",
+      "current": true,
+      "text": "我们周五要做小组汇报，幻灯片还在改。",
+      "time_ms": [
+        2000,
+        5400
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s02",
+      "current": true,
+      "text": "交上去的那版封面没写我的名字。",
+      "time_ms": [
+        5400,
+        8800
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s03",
+      "current": true,
+      "text": "明天还得再排练一遍。",
+      "time_ms": [
+        8800,
+        12200
+      ],
+      "cues": [],
+      "reported_feelings": []
+    }
+  ],
+  "hypotheses": [],
+  "direction": {
+    "mode": "explore",
+    "text": "了解已提交版本封面没有本人名字这件事对本人的意义。",
+    "refs": [
+      "turn-0001-s02"
+    ]
+  }
+}

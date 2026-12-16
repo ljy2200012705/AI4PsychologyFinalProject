@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+raw/
+data/
+results/
+logs/
+private/
+.env
+*.safetensors
+*.zip
+*.tar.gz
+*.log
+*.pid
+.gradio/

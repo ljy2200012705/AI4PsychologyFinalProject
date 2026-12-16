@@ -1,0 +1,19 @@
+{
+  "source": "/home/ym/private/daily/psychology/data/acceptance/media/speaker1_pause_1200.mp4",
+  "cutoff_ms": 8250,
+  "changed_suffix_start_ms": 8300,
+  "identical_prefix_audio_blocks": 409,
+  "identical_prefix_video_frames": 82,
+  "different_suffix_in_both_modalities": true,
+  "identical_endpoint_checks_transcripts_and_cues": true,
+  "identical_refined_pauses_and_level_windows": true,
+  "identical_level_comparisons": 1,
+  "endpoint_states": [
+    "predicted_end"
+  ],
+  "turn_input_audit": {
+    "input_through_us": 7936000,
+    "alignment_audio_through_us": 6592000,
+    "vision_through_us": 7800000
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../data/emodialogcn_demo/right_early.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      1140,
+      1640
+    ],
+    [
+      2280,
+      3580
+    ],
+    [
+      3920,
+      4300
+    ],
+    [
+      4380,
+      4480
+    ],
+    [
+      4500,
+      4760
+    ],
+    [
+      4800,
+      4860
+    ],
+    [
+      4880,
+      4940
+    ],
+    [
+      5600,
+      6100
+    ],
+    [
+      6120,
+      6840
+    ]
+  ],
+  "decision_ms": 7104,
+  "speech_end_vad_ms": 6840,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 1744,
+        "end_ms": 2288,
+        "duration_ms": 544
+      },
+      {
+        "start_ms": 3696,
+        "end_ms": 3920,
+        "duration_ms": 224
+      },
+      {
+        "start_ms": 5040,
+        "end_ms": 5584,
+        "duration_ms": 544
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 7038938,
+    "speech_intervals_ms": [
+      [
+        1136,
+        1744
+      ],
+      [
+        2288,
+        3696
+      ],
+      [
+        3920,
+        5040
+      ],
+      [
+        5584,
+        6896
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 1140,
+        "end_ms": 1660,
+        "rms_dbfs": -30.28,
+        "k_weighted_dbfs": -31.33,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2280,
+        "end_ms": 3580,
+        "rms_dbfs": -29.24,
+        "k_weighted_dbfs": -30.27,
+        "compared_to_ms": [
+          1140,
+          1660
+        ],
+        "change_db": 1.06,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 3920,
+        "end_ms": 4960,
+        "rms_dbfs": -27.18,
+        "k_weighted_dbfs": -29.68,
+        "compared_to_ms": [
+          2280,
+          3580
+        ],
+        "change_db": 0.58,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 5600,
+        "end_ms": 6840,
+        "rms_dbfs": -27.49,
+        "k_weighted_dbfs": -28.48,
+        "compared_to_ms": [
+          3920,
+          4960
+        ],
+        "change_db": 1.2,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 7103938,
+    "alignment_audio_through_us": 7038938,
+    "vision_through_us": 7033334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 8.96560843973499,
+  "clauses": [
+    {
+      "text": "说实话，",
+      "start_ms": 1110,
+      "end_ms": 1744,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.3255,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 61
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -31.33,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          1140,
+          1660
+        ],
+        "overlap_ms": 520,
+        "overlap_ratio": 0.82,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 3,
+        "duration_ms": 634,
+        "chars_per_sec": 4.73,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 6,
+        "usable_frames": 6,
+        "ambiguous_frames": 0,
+        "coverage": 0.86,
+        "baseline_pitch_deg": 10.3,
+        "peak_pitch_delta_deg": -0.2,
+        "peak_gaze_down_delta": 0.018,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "那个项目延期的理由根本不值一提，",
+      "start_ms": 2288,
+      "end_ms": 5040,
+      "pause_before_ms": 544,
+      "pause_before": {
+        "start_ms": 1744,
+        "end_ms": 2288
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.311,
+        "change_pct": -4.4,
+        "trend": "similar",
+        "voiced_frames": 253
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -30.27,
+        "change_db": 1.06,
+        "trend": "similar",
+        "compared_to_ms": [
+          1140,
+          1660
+        ],
+        "window_ms": [
+          2280,
+          3580
+        ],
+        "overlap_ms": 1292,
+        "overlap_ratio": 0.47,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 15,
+        "duration_ms": 2752,
+        "chars_per_sec": 5.45,
+        "baseline_chars_per_sec": 4.73,
+        "rate_change_pct": 15.2,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.92
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 28,
+        "usable_frames": 28,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 10.04,
+        "peak_pitch_delta_deg": 0.4,
+        "peak_gaze_down_delta": 0.021,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              1744,
+              2288
+            ],
+            "detail": "句前停顿 544 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "是不是以为大家都傻啊？",
+      "start_ms": 5584,
+      "end_ms": 6855,
+      "pause_before_ms": 544,
+      "pause_before": {
+        "start_ms": 5040,
+        "end_ms": 5584
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.4105,
+        "change_pct": 32.0,
+        "trend": "louder",
+        "voiced_frames": 127
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -28.48,
+        "change_db": 1.2,
+        "trend": "similar",
+        "compared_to_ms": [
+          3920,
+          4960
+        ],
+        "window_ms": [
+          5600,
+          6840
+        ],
+        "overlap_ms": 1240,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 10,
+        "duration_ms": 1271,
+        "chars_per_sec": 7.87,
+        "baseline_chars_per_sec": 5.09,
+        "rate_change_pct": 54.6,
+        "rate_trend": "faster",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 13,
+        "usable_frames": 13,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 9.3,
+        "peak_pitch_delta_deg": 0.0,
+        "peak_gaze_down_delta": 0.489,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause",
+          "speech_faster"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              5040,
+              5584
+            ],
+            "detail": "句前停顿 544 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_faster",
+            "time_range_ms": [
+              5584,
+              6855
+            ],
+            "detail": "语速加快（7.87 字/秒，+54.6%）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          2288,
+          5040
+        ],
+        "text": "那个项目延期的理由根本不值一提，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“那个项目延期的理由根本不值一提，”）：句前停顿 544 ms"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          5584,
+          6855
+        ],
+        "text": "是不是以为大家都傻啊？",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“是不是以为大家都傻啊？”）：句前停顿 544 ms；语速加快（7.87 字/秒，+54.6%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.67,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

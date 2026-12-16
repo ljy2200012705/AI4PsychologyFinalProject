@@ -1,0 +1,554 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/130_42_M_TY_001.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      320,
+      820
+    ],
+    [
+      1140,
+      1720
+    ],
+    [
+      1800,
+      3740
+    ],
+    [
+      4080,
+      5200
+    ],
+    [
+      5320,
+      6560
+    ],
+    [
+      6580,
+      6760
+    ],
+    [
+      7060,
+      8460
+    ],
+    [
+      8580,
+      10000
+    ],
+    [
+      10160,
+      10840
+    ],
+    [
+      11120,
+      11540
+    ]
+  ],
+  "decision_ms": 11840,
+  "speech_end_vad_ms": 11540,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 860,
+        "end_ms": 1148,
+        "duration_ms": 288
+      },
+      {
+        "start_ms": 3804,
+        "end_ms": 4092,
+        "duration_ms": 288
+      },
+      {
+        "start_ms": 6812,
+        "end_ms": 7068,
+        "duration_ms": 256
+      },
+      {
+        "start_ms": 10876,
+        "end_ms": 11132,
+        "duration_ms": 256
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 11712000,
+    "speech_intervals_ms": [
+      [
+        316,
+        860
+      ],
+      [
+        1148,
+        1756
+      ],
+      [
+        1788,
+        3804
+      ],
+      [
+        4092,
+        5244
+      ],
+      [
+        5308,
+        6812
+      ],
+      [
+        7068,
+        8508
+      ],
+      [
+        8572,
+        10044
+      ],
+      [
+        10172,
+        10876
+      ],
+      [
+        11132,
+        11612
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 1140,
+        "end_ms": 3720,
+        "rms_dbfs": -17.48,
+        "k_weighted_dbfs": -18.75,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 4080,
+        "end_ms": 6740,
+        "rms_dbfs": -20.02,
+        "k_weighted_dbfs": -20.15,
+        "compared_to_ms": [
+          1140,
+          3720
+        ],
+        "change_db": -1.4,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 7060,
+        "end_ms": 9960,
+        "rms_dbfs": -17.65,
+        "k_weighted_dbfs": -19.06,
+        "compared_to_ms": [
+          4080,
+          6740
+        ],
+        "change_db": 1.1,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03",
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 10180,
+        "end_ms": 10800,
+        "rms_dbfs": -20.07,
+        "k_weighted_dbfs": -21.54,
+        "compared_to_ms": [
+          7060,
+          9960
+        ],
+        "change_db": -2.49,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 11840000,
+    "alignment_audio_through_us": 11712000,
+    "vision_through_us": 11666667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 5.3956378613213465,
+  "clauses": [
+    {
+      "text": "大家好，",
+      "start_ms": 330,
+      "end_ms": 860,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.1271,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 53
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": null,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": null,
+        "overlap_ms": 0,
+        "overlap_ratio": 0.0,
+        "source": "unavailable"
+      },
+      "prosody": {
+        "char_count": 3,
+        "duration_ms": 530,
+        "chars_per_sec": 5.66,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 5,
+        "usable_frames": 5,
+        "ambiguous_frames": 0,
+        "coverage": 0.83,
+        "baseline_pitch_deg": 2.42,
+        "peak_pitch_delta_deg": 0.0,
+        "peak_gaze_down_delta": 0.05,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "今天呢我非常荣幸的能够站在这里和大家分享一项既古老又现代，",
+      "start_ms": 1148,
+      "end_ms": 6812,
+      "pause_before_ms": 288,
+      "pause_before": {
+        "start_ms": 860,
+        "end_ms": 1148
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.8596,
+        "change_pct": -23.7,
+        "trend": "similar",
+        "voiced_frames": 529
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.15,
+        "change_db": -1.4,
+        "trend": "similar",
+        "compared_to_ms": [
+          1140,
+          3720
+        ],
+        "window_ms": [
+          4080,
+          6740
+        ],
+        "overlap_ms": 2660,
+        "overlap_ratio": 0.47,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 28,
+        "duration_ms": 5664,
+        "chars_per_sec": 4.94,
+        "baseline_chars_per_sec": 5.66,
+        "rate_change_pct": -12.7,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.93
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 57,
+        "usable_frames": 57,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 4.13,
+        "peak_pitch_delta_deg": 6.0,
+        "peak_gaze_down_delta": 0.7,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              860,
+              1148
+            ],
+            "detail": "句前停顿 288 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "既普及全球，",
+      "start_ms": 7068,
+      "end_ms": 8530,
+      "pause_before_ms": 256,
+      "pause_before": {
+        "start_ms": 6812,
+        "end_ms": 7068
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.7595,
+        "change_pct": -11.6,
+        "trend": "similar",
+        "voiced_frames": 144
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.06,
+        "change_db": 1.1,
+        "trend": "similar",
+        "compared_to_ms": [
+          4080,
+          6740
+        ],
+        "window_ms": [
+          7060,
+          9960
+        ],
+        "overlap_ms": 1462,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 5,
+        "duration_ms": 1462,
+        "chars_per_sec": 3.42,
+        "baseline_chars_per_sec": 5.3,
+        "rate_change_pct": -35.5,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 15,
+        "usable_frames": 15,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 4.8,
+        "peak_pitch_delta_deg": 3.4,
+        "peak_gaze_down_delta": 0.502,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause",
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "slower"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              6812,
+              7068
+            ],
+            "detail": "句前停顿 256 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              7068,
+              8530
+            ],
+            "detail": "语速放缓（3.42 字/秒，-35.5%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "又深受喜爱的体育运动游泳。",
+      "start_ms": 8530,
+      "end_ms": 11495,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.8085,
+        "change_pct": 6.5,
+        "trend": "similar",
+        "voiced_frames": 253
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.06,
+        "change_db": 1.1,
+        "trend": "similar",
+        "compared_to_ms": [
+          4080,
+          6740
+        ],
+        "window_ms": [
+          7060,
+          9960
+        ],
+        "overlap_ms": 1430,
+        "overlap_ratio": 0.48,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 12,
+        "duration_ms": 2965,
+        "chars_per_sec": 4.05,
+        "baseline_chars_per_sec": 4.94,
+        "rate_change_pct": -18.0,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.86
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 29,
+        "usable_frames": 29,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": 4.19,
+        "peak_pitch_delta_deg": 3.5,
+        "peak_gaze_down_delta": 0.486,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          1148,
+          6812
+        ],
+        "text": "今天呢我非常荣幸的能够站在这里和大家分享一项既古老又现代，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“今天呢我非常荣幸的能够站在这里和大家分享一项既古老又现代，”）：句前停顿 288 ms"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          7068,
+          8530
+        ],
+        "text": "既普及全球，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“既普及全球，”）：句前停顿 256 ms；语速放缓（3.42 字/秒，-35.5%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

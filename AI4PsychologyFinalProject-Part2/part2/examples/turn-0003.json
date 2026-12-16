@@ -1,0 +1,200 @@
+{
+  "known": [
+    {
+      "id": "turn-0001/known/1",
+      "kind": "fact",
+      "text": "本人母亲住院两周了。",
+      "refs": [
+        "turn-0001-s01"
+      ]
+    },
+    {
+      "id": "turn-0001/known/2",
+      "kind": "fact",
+      "text": "本人夜里总醒。",
+      "refs": [
+        "turn-0001-s02"
+      ]
+    },
+    {
+      "id": "turn-0001/known/3",
+      "kind": "need",
+      "text": "本人想找个人说说。",
+      "refs": [
+        "turn-0001-s02"
+      ]
+    },
+    {
+      "id": "turn-0002/known/1",
+      "kind": "fact",
+      "text": "母亲叫本人好好上课。",
+      "refs": [
+        "turn-0002-s01"
+      ]
+    },
+    {
+      "id": "turn-0002/known/2",
+      "kind": "thought",
+      "text": "本人总觉得自己该在医院。",
+      "refs": [
+        "turn-0002-s02"
+      ]
+    },
+    {
+      "id": "turn-0003/known/1",
+      "kind": "fact",
+      "text": "母亲这两天好多了。",
+      "refs": [
+        "turn-0003-s01"
+      ]
+    },
+    {
+      "id": "turn-0003/known/2",
+      "kind": "fact",
+      "text": "母亲住院那天，本人没回去。",
+      "refs": [
+        "turn-0003-s02"
+      ]
+    },
+    {
+      "id": "turn-0003/known/3",
+      "kind": "feeling",
+      "text": "本人因母亲住院那天自己没回去而难受。",
+      "refs": [
+        "turn-0003-s02"
+      ]
+    }
+  ],
+  "focus": {
+    "text": "母亲近两天好多了，但本人仍为她住院那天自己没回去而难受。",
+    "refs": [
+      "turn-0003-s01",
+      "turn-0003-s02"
+    ]
+  },
+  "observations": [
+    {
+      "segment_id": "turn-0001-s01",
+      "current": false,
+      "text": "我妈住院两周了。",
+      "time_ms": [
+        0,
+        3200
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s02",
+      "current": false,
+      "text": "我夜里总醒，想找个人说说。",
+      "time_ms": [
+        3200,
+        6400
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0002-s01",
+      "current": false,
+      "text": "她叫我好好上课，可我总觉得……",
+      "time_ms": [
+        12000,
+        15200
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0002-s02",
+      "current": false,
+      "text": "我该在医院。",
+      "time_ms": [
+        16400,
+        18000
+      ],
+      "cues": [
+        {
+          "id": "turn-0002-s02#pause",
+          "modality": "audio",
+          "time_ms": [
+            15200,
+            16400
+          ],
+          "detail": "句前停顿 1200 ms"
+        },
+        {
+          "id": "turn-0002-s02#loudness",
+          "modality": "audio",
+          "time_ms": [
+            16400,
+            18000
+          ],
+          "detail": "声音变轻"
+        },
+        {
+          "id": "turn-0002-s02#vision",
+          "modality": "video",
+          "time_ms": [
+            16600,
+            17500
+          ],
+          "detail": "头部短暂下移"
+        }
+      ],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0003-s01",
+      "current": true,
+      "text": "其实她这两天好多了。",
+      "time_ms": [
+        24000,
+        27200
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0003-s02",
+      "current": true,
+      "text": "我难受的是，她住院那天我没回去。",
+      "time_ms": [
+        27200,
+        30400
+      ],
+      "cues": [],
+      "reported_feelings": [
+        "本人因母亲住院那天自己没回去而难受。"
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "turn-0002/hypotheses/1",
+      "status": "deferred",
+      "text": "本人可能担心母亲在医院需要陪伴。",
+      "refs": [
+        "turn-0002-s01",
+        "turn-0002-s02"
+      ]
+    },
+    {
+      "id": "turn-0002/hypotheses/2",
+      "status": "deferred",
+      "text": "本人可能觉得上课而不在医院是没有尽到照顾母亲的责任。",
+      "refs": [
+        "turn-0002-s01",
+        "turn-0002-s02"
+      ]
+    }
+  ],
+  "direction": {
+    "mode": "explore",
+    "text": "了解母亲住院那天没回去这件事，对本人的难受意味着什么。",
+    "refs": [
+      "turn-0003-s02"
+    ]
+  }
+}

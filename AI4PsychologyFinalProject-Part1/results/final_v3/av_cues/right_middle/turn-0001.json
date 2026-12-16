@@ -1,0 +1,414 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../data/emodialogcn_demo/right_middle.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      920,
+      1740
+    ],
+    [
+      2100,
+      2620
+    ],
+    [
+      2640,
+      2840
+    ],
+    [
+      3320,
+      5500
+    ]
+  ],
+  "decision_ms": 6145,
+  "speech_end_vad_ms": 5500,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 1812,
+        "end_ms": 2132,
+        "duration_ms": 320
+      },
+      {
+        "start_ms": 2868,
+        "end_ms": 3348,
+        "duration_ms": 480
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 5695438,
+    "speech_intervals_ms": [
+      [
+        980,
+        1812
+      ],
+      [
+        2132,
+        2868
+      ],
+      [
+        3348,
+        5556
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 940,
+        "end_ms": 1720,
+        "rms_dbfs": -19.58,
+        "k_weighted_dbfs": -21.03,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2120,
+        "end_ms": 2780,
+        "rms_dbfs": -20.14,
+        "k_weighted_dbfs": -21.3,
+        "compared_to_ms": [
+          940,
+          1720
+        ],
+        "change_db": -0.27,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 3320,
+        "end_ms": 5460,
+        "rms_dbfs": -18.85,
+        "k_weighted_dbfs": -21.05,
+        "compared_to_ms": [
+          2120,
+          2780
+        ],
+        "change_db": 0.25,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 6144438,
+    "alignment_audio_through_us": 5695438,
+    "vision_through_us": 6066667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 8.854633559203954,
+  "clauses": [
+    {
+      "text": "项目延期",
+      "start_ms": 970,
+      "end_ms": 1812,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.7119,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 84
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.03,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          940,
+          1720
+        ],
+        "overlap_ms": 750,
+        "overlap_ratio": 0.89,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 842,
+        "chars_per_sec": 4.75,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.99
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 9,
+        "usable_frames": 9,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 10.13,
+        "peak_pitch_delta_deg": -0.1,
+        "peak_gaze_down_delta": 0.039,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "大家都在翻，",
+      "start_ms": 2132,
+      "end_ms": 2868,
+      "pause_before_ms": 320,
+      "pause_before": {
+        "start_ms": 1812,
+        "end_ms": 2132
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.6075,
+        "change_pct": -14.7,
+        "trend": "similar",
+        "voiced_frames": 73
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.3,
+        "change_db": -0.27,
+        "trend": "similar",
+        "compared_to_ms": [
+          940,
+          1720
+        ],
+        "window_ms": [
+          2120,
+          2780
+        ],
+        "overlap_ms": 648,
+        "overlap_ratio": 0.88,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 5,
+        "duration_ms": 736,
+        "chars_per_sec": 6.79,
+        "baseline_chars_per_sec": 4.75,
+        "rate_change_pct": 42.9,
+        "rate_trend": "faster",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 7,
+        "usable_frames": 7,
+        "ambiguous_frames": 0,
+        "coverage": 0.88,
+        "baseline_pitch_deg": 9.67,
+        "peak_pitch_delta_deg": -0.6,
+        "peak_gaze_down_delta": 0.488,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause",
+          "speech_faster"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              1812,
+              2132
+            ],
+            "detail": "句前停顿 320 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_faster",
+            "time_range_ms": [
+              2132,
+              2868
+            ],
+            "detail": "语速加快（6.79 字/秒，+42.9%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "结果他们居然还能找到理由解释。",
+      "start_ms": 3348,
+      "end_ms": 5495,
+      "pause_before_ms": 480,
+      "pause_before": {
+        "start_ms": 2868,
+        "end_ms": 3348
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.7719,
+        "change_pct": 27.1,
+        "trend": "louder",
+        "voiced_frames": 215
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.05,
+        "change_db": 0.25,
+        "trend": "similar",
+        "compared_to_ms": [
+          2120,
+          2780
+        ],
+        "window_ms": [
+          3320,
+          5460
+        ],
+        "overlap_ms": 2112,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 14,
+        "duration_ms": 2147,
+        "chars_per_sec": 6.52,
+        "baseline_chars_per_sec": 5.77,
+        "rate_change_pct": 13.0,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 21,
+        "usable_frames": 21,
+        "ambiguous_frames": 0,
+        "coverage": 0.95,
+        "baseline_pitch_deg": 9.16,
+        "peak_pitch_delta_deg": 2.6,
+        "peak_gaze_down_delta": 0.464,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              2868,
+              3348
+            ],
+            "detail": "句前停顿 480 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          2132,
+          2868
+        ],
+        "text": "大家都在翻，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“大家都在翻，”）：句前停顿 320 ms；语速加快（6.79 字/秒，+42.9%）"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          3348,
+          5495
+        ],
+        "text": "结果他们居然还能找到理由解释。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“结果他们居然还能找到理由解释。”）：句前停顿 480 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.67,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

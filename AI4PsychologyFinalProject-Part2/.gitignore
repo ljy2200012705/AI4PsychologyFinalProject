@@ -1,0 +1,18 @@
+# 密钥、本地实验和会话内容
+.private/
+.env
+.env.*
+sessions/
+local/
+outputs/
+part2/experiment/
+*.zip
+*.mp4
+*.wav
+*.m4a
+# 本地依赖与缓存
+/AI4PsychologyFinalProject-Part1/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store

@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "media": "../../../../data/chsims/media/video_0022_0019.mp4",
+  "mode": "offline",
+  "timing_origin": null,
+  "turns": [
+    {
+      "turn_id": "turn-0001",
+      "ready_ms": null,
+      "endpoint_to_record_ms": 119.2,
+      "processing_ms": 118.8
+    },
+    {
+      "turn_id": "turn-0002",
+      "ready_ms": null,
+      "endpoint_to_record_ms": 379.7,
+      "processing_ms": 379.6
+    }
+  ],
+  "video_enabled": true,
+  "audio_blocks": 434,
+  "interrupted": false,
+  "input_through_us": 8661334,
+  "stopped_at_cutoff": false,
+  "endpoint_policy": "adaptive",
+  "acoustics": "refined",
+  "vision_mode": "adaptive"
+}

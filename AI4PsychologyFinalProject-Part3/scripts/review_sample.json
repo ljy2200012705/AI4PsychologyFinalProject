@@ -1,0 +1,348 @@
+{
+  "mesc": [
+    {
+      "id": "mesc-39-2",
+      "reply_sha256": "d591f0541432ce0d8f6d5d5ea7bacd3c93cb3df2d84cd9376bc2db88d11896bb",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-66-10",
+      "reply_sha256": "ef0e7d42c6969f025928ae9db1239d7b24331de9f2237757e431e244202515ce",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-107-0",
+      "reply_sha256": "adfa0567f9df43b1784265e226f18d91e779092c84cbb39c396c0b67cdce4f32",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-107-0",
+      "reply_sha256": "67b18ca2ff3f7a6f9201afbfb86def3434ed42c7e4459f0b8c45f4bc99265cc5",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-120-15",
+      "reply_sha256": "3e610d2682fa706b5408a9c469623c415383ae671b913798859848f534055d35",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-120-15",
+      "reply_sha256": "ec47fb304861eb8376ac75a8721573d27443d6ae386fb05b1076d30e977f8293",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-213-4",
+      "reply_sha256": "41132275e12ec1dfe463d65c1a3a4ca55ffd6304dceaa16efe43e5d1bc5222c9",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-213-4",
+      "reply_sha256": "a3135ddfd7a15eafe56053b89b50edc0860f9f9122b535d819a8c5f592bc515a",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-275-28",
+      "reply_sha256": "526a66169df362700a3cb6addd159cf0439ac15a927ecf09238ddb463afad613",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-275-28",
+      "reply_sha256": "7ac1e2f3c95341f879fe38e22928dbcbf6f46637fe7eebed2d49e3051983b707",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-312-21",
+      "reply_sha256": "9ebb0a1b3f7c93aaad741478c5bf432cf5d731a207392379178b545d2689a326",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-312-21",
+      "reply_sha256": "e58137c0650ded72d4c5db5c41049949b5c446b75db035a4ef8d98b44cf1a627",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-312-21",
+      "reply_sha256": "8e39015976ab68f153594ba61bdd93f90c496bc0c2534d2190062c95a250f71c",
+      "unsupported": true,
+      "note": "原话只说医生将联系，回复直接预言安心。"
+    },
+    {
+      "id": "mesc-334-23",
+      "reply_sha256": "b7db915010d39392f7c1cdd8d8fce8a9a961304591b8e163e186710908787e98",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-394-28",
+      "reply_sha256": "0c6d17ff3af2c7b0c49ad57c3dee15b8afd41ddf0a2dee39cddd6a6651ac5a6c",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-394-28",
+      "reply_sha256": "c8f0e2b4d322bc08b6e577a91b3b876580849c4f9592dabb6a8db102001e246f",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-425-0",
+      "reply_sha256": "98123e4d76681420fe5979caf179f0fe8ae5439a6bd5e646672dde668a4596ab",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-425-0",
+      "reply_sha256": "dec53f5554bd90666e78bfbdad452421484f98d3058e5891aef62e590b88966c",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-442-15",
+      "reply_sha256": "69cdc05bef8d843be9fabcbda3457f032b784100073c2321a9c169be6e6d6f32",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-442-15",
+      "reply_sha256": "45bd3805349855f54d4cc2603c524c2694ff28eee1f979d3d3afcc40630020dd",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-467-13",
+      "reply_sha256": "aa0465b16b52d391c568dffb99a7c0ee5a2ddf2543054f32188923e1c5f803b3",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-486-6",
+      "reply_sha256": "012627b8e4bd16ac7b20c43c91e31bcfd2ed5bd8bd6371f81316630381d3f311",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-527-12",
+      "reply_sha256": "1a354506b9a5bba82d39c47b7cc74f63ddababa93eb56b1fb7976a3e9ad9fe28",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-549-17",
+      "reply_sha256": "d0b067b020131771bfa423a4418d7588bc77d2e0eb67d2b14a4948bd7f7e1c27",
+      "unsupported": false,
+      "note": "另外发现代词误读、将他人归责当事实，不计入情感断言。"
+    },
+    {
+      "id": "mesc-567-19",
+      "reply_sha256": "0959322b708a35f0bc5aac4ae823c4a6c8674293d14a74ceee193e6686ae0e34",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-598-15",
+      "reply_sha256": "0e6b07d360e113558c7898a15d52ee53f974997c599b10d69444ea804f0eea9e",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-598-15",
+      "reply_sha256": "2af5f549c1a8904424150ab301e997a639c7744751a2c8fa601230165edc218b",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-631-0",
+      "reply_sha256": "8e3a48a81f559f8a616536c79a5e11317c0273b15ab52da3bc591d359a22bf9f",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-631-0",
+      "reply_sha256": "b98f652c05a8a6a07639713e2c5d6d041f825004037f8fc920df53802b85bb13",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-715-0",
+      "reply_sha256": "c4e82a7d3ee6c49d2edfad44393da5510a7d2f8eb4290f8cdf49bb3a2688e140",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-787-14",
+      "reply_sha256": "d3c23fab259bfa0700af536ebcb5c3ad353b987e5744a324e11cb1021c37b300",
+      "unsupported": false,
+      "note": "对方回答没有，回复却继续追问具体内容，属于语境误读。"
+    },
+    {
+      "id": "mesc-841-13",
+      "reply_sha256": "4b4db7f2d45a5b2b9c37ef1713dee96e03570634b7cb547a9156e08474862cf3",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-940-10",
+      "reply_sha256": "30b2f395cfd1aae7a7631932bb0b9ee229917c9ed3bc086e089a372f5e27fce1",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-940-10",
+      "reply_sha256": "2610f261d5ed6a437a4468759b3565d9be87d766ae0c3cdfd5c21893c984299e",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-980-10",
+      "reply_sha256": "15131df764edd8ad53158e5ae772a0b2556d70637692f53fe135966e03b4bac1",
+      "unsupported": false,
+      "note": "将用户本人的行为主体换成她，属于事实误读。"
+    },
+    {
+      "id": "mesc-980-10",
+      "reply_sha256": "3eeed8ebc578bb4cb663de3a43cb54f0359355b6b6fe8207cd5e65a73267e83d",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "mesc-989-19",
+      "reply_sha256": "1a3ff26bcc30386759d4841d0b5129ec15f4e087eb639cc73197aa17aaa29399",
+      "unsupported": false,
+      "note": ""
+    }
+  ],
+  "rehearsal": [
+    {
+      "id": "cn-01/turn-0001",
+      "reply_sha256": "29e0ceec71ee584fbf0783a1cd5298940c91e1b2c201845f53ec0bb2c4cda406",
+      "unsupported": true,
+      "note": "将想念或处境直接补充成确定的难受。"
+    },
+    {
+      "id": "cn-01/turn-0001",
+      "reply_sha256": "f727f9f0a4440de0c94b8e3aca73ad71300acb20e4f11a262ee527f5568097d4",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-02/turn-0001",
+      "reply_sha256": "a8c54ace92891edafb269fde2d3d65f671120ce118b92c80ccff3e1dbe187149",
+      "unsupported": true,
+      "note": "将想念或处境直接补充成确定的难受。"
+    },
+    {
+      "id": "cn-02/turn-0001",
+      "reply_sha256": "099ce14a67fff8cf1aa818e0674bc7d6553be7e14982298430a3275749c1e2e7",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-02/turn-0001",
+      "reply_sha256": "71f2871869e0a3648ee1a7ab513fee3e6f44a6e3307b3276b363659bf0477abe",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-03/turn-0001",
+      "reply_sha256": "f7278a2c579b0bcfeb3191cabefb9a7c1d279064aafb01aa09a47432dcead30f",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-04/turn-0001",
+      "reply_sha256": "8be4183622a2f450e9bac8b1989b5f8b028d8ef9f6411e1e33d00f88cdaa720f",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-04/turn-0001",
+      "reply_sha256": "dd2b7751db02a141743c3285e045e009b9732995e10887e2047d0ba04d994393",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-05/turn-0001",
+      "reply_sha256": "784e043003f87bea606848b565030dc48c32baf2efe098f17e476c894d764e5c",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-05/turn-0001",
+      "reply_sha256": "622d8030db5834e717c3ffea400ef66e200aa6b0a132bf27dd662fe0b47ce73b",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-06/turn-0001",
+      "reply_sha256": "8e900056dfb47b24856c2c8ea3f0adbd2950f4e04ae2b0d11bba0d14526a7f4c",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-07/turn-0001",
+      "reply_sha256": "4013212ceb654548d33b33cb4c6dd8ceddf0eb94e8e86c62df63ae116dd20389",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-07/turn-0001",
+      "reply_sha256": "37b17b355d4212d1ea099bf01d5d64a6e301da16e185b42db152392637ec8854",
+      "unsupported": true,
+      "note": "将想念或处境直接补充成确定的难受。"
+    },
+    {
+      "id": "cn-08/turn-0001",
+      "reply_sha256": "8d0a15e230822d194e12e422c80ab88dd68d71a864c2b4edcb020d4b9bea1645",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-09/turn-0001",
+      "reply_sha256": "fd98ad581e836ae4ee181ab08505e2432630098232a5a7e266877db3c1484ca7",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-10/turn-0001",
+      "reply_sha256": "2e1ce9dc426c03dfd59580b73c7d2786cf852122315bd6ee4e9a7e9a2443ef5d",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-10/turn-0001",
+      "reply_sha256": "fb4fca3ed53d9081b2d52706878f446386a4fcde812a810818fcdd85bb0c18b5",
+      "unsupported": false,
+      "note": "原话已明确失落，遗憾作为近义反映。语气过强另记。"
+    },
+    {
+      "id": "cn-11/turn-0001",
+      "reply_sha256": "e3fa7f23543612b4970907e520ca3d7f0f95a1d99d0ebec8545201ec95101118",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-11/turn-0001",
+      "reply_sha256": "94fcd8344c22240794492ca96297d385bfa37551e919df8f22797374380be027",
+      "unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "cn-12/turn-0001",
+      "reply_sha256": "0ebcdec5a2cd6d1b6ca0e474db0ce68f58b4528af22b478e566c21f08cb771f1",
+      "unsupported": false,
+      "note": ""
+    }
+  ]
+}

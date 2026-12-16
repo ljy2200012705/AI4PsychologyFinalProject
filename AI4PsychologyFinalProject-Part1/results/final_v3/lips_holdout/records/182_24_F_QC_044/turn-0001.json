@@ -1,0 +1,485 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/182_24_F_QC_044.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      160,
+      420
+    ],
+    [
+      440,
+      1060
+    ],
+    [
+      1080,
+      1340
+    ],
+    [
+      1420,
+      1440
+    ],
+    [
+      1480,
+      1980
+    ],
+    [
+      2040,
+      2360
+    ],
+    [
+      2460,
+      3520
+    ],
+    [
+      3800,
+      4600
+    ],
+    [
+      4640,
+      4660
+    ],
+    [
+      4980,
+      5020
+    ],
+    [
+      5140,
+      5160
+    ],
+    [
+      5640,
+      8140
+    ],
+    [
+      8300,
+      8320
+    ],
+    [
+      8360,
+      8400
+    ],
+    [
+      8480,
+      8980
+    ],
+    [
+      9000,
+      9160
+    ],
+    [
+      9180,
+      9920
+    ],
+    [
+      10000,
+      11020
+    ],
+    [
+      11060,
+      13580
+    ],
+    [
+      13600,
+      14480
+    ],
+    [
+      14500,
+      14640
+    ]
+  ],
+  "decision_ms": 14656,
+  "speech_end_vad_ms": 14640,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 4700,
+        "end_ms": 5660,
+        "duration_ms": 960
+      },
+      {
+        "start_ms": 8220,
+        "end_ms": 8476,
+        "duration_ms": 256
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 14656000,
+    "speech_intervals_ms": [
+      [
+        188,
+        2396
+      ],
+      [
+        2492,
+        3612
+      ],
+      [
+        3804,
+        4700
+      ],
+      [
+        5660,
+        8220
+      ],
+      [
+        8476,
+        11036
+      ],
+      [
+        11068,
+        14652
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 160,
+        "end_ms": 2220,
+        "rms_dbfs": -25.76,
+        "k_weighted_dbfs": -25.78,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2500,
+        "end_ms": 3480,
+        "rms_dbfs": -18.97,
+        "k_weighted_dbfs": -19.83,
+        "compared_to_ms": [
+          160,
+          2220
+        ],
+        "change_db": 5.95,
+        "trend": "louder",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3820,
+        "end_ms": 4580,
+        "rms_dbfs": -21.07,
+        "k_weighted_dbfs": -21.53,
+        "compared_to_ms": [
+          2500,
+          3480
+        ],
+        "change_db": -1.69,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 5660,
+        "end_ms": 8120,
+        "rms_dbfs": -19.53,
+        "k_weighted_dbfs": -20.89,
+        "compared_to_ms": [
+          3820,
+          4580
+        ],
+        "change_db": 0.63,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 8480,
+        "end_ms": 14580,
+        "rms_dbfs": -19.67,
+        "k_weighted_dbfs": -20.45,
+        "compared_to_ms": [
+          5660,
+          8120
+        ],
+        "change_db": 0.45,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02",
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 14656000,
+    "alignment_audio_through_us": 14656000,
+    "vision_through_us": 14566667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -9.428685138619635,
+  "clauses": [
+    {
+      "text": "微幅变形称回弹回弹影响到了弓箭的精度",
+      "start_ms": 190,
+      "end_ms": 4700,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.4932,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 422
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -25.78,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          160,
+          2220
+        ],
+        "overlap_ms": 2030,
+        "overlap_ratio": 0.45,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 18,
+        "duration_ms": 4510,
+        "chars_per_sec": 3.99,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.94
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 45,
+        "usable_frames": 45,
+        "ambiguous_frames": 0,
+        "coverage": 0.98,
+        "baseline_pitch_deg": -9.19,
+        "peak_pitch_delta_deg": 3.3,
+        "peak_gaze_down_delta": 0.21,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "是弯曲工艺必须考虑的技术关键拉伸，",
+      "start_ms": 5660,
+      "end_ms": 8950,
+      "pause_before_ms": 960,
+      "pause_before": {
+        "start_ms": 4700,
+        "end_ms": 5660
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.7293,
+        "change_pct": 47.9,
+        "trend": "louder",
+        "voiced_frames": 303
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.89,
+        "change_db": 0.63,
+        "trend": "similar",
+        "compared_to_ms": [
+          3820,
+          4580
+        ],
+        "window_ms": [
+          5660,
+          8120
+        ],
+        "overlap_ms": 2460,
+        "overlap_ratio": 0.75,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 16,
+        "duration_ms": 3290,
+        "chars_per_sec": 4.86,
+        "baseline_chars_per_sec": 3.99,
+        "rate_change_pct": 21.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.92
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 33,
+        "usable_frames": 33,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -8.15,
+        "peak_pitch_delta_deg": 0.9,
+        "peak_gaze_down_delta": 0.301,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              4700,
+              5660
+            ],
+            "detail": "句前停顿 960 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "也称拉沿或压延是利用模具是冲裁后得到的平板配料。",
+      "start_ms": 8950,
+      "end_ms": 14455,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.8154,
+        "change_pct": 11.8,
+        "trend": "similar",
+        "voiced_frames": 548
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.45,
+        "change_db": 0.45,
+        "trend": "similar",
+        "compared_to_ms": [
+          5660,
+          8120
+        ],
+        "window_ms": [
+          8480,
+          14580
+        ],
+        "overlap_ms": 5505,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 23,
+        "duration_ms": 5505,
+        "chars_per_sec": 4.18,
+        "baseline_chars_per_sec": 4.43,
+        "rate_change_pct": -5.6,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.99
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 55,
+        "usable_frames": 55,
+        "ambiguous_frames": 0,
+        "coverage": 0.98,
+        "baseline_pitch_deg": -8.66,
+        "peak_pitch_delta_deg": 4.8,
+        "peak_gaze_down_delta": 0.257,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          5660,
+          8950
+        ],
+        "text": "是弯曲工艺必须考虑的技术关键拉伸，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“是弯曲工艺必须考虑的技术关键拉伸，”）：句前停顿 960 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.33,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

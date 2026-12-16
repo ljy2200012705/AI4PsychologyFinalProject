@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": "Part2 · 对话状态",
+      "path": "AI4PsychologyFinalProject-Part2"
+    }
+  ],
+  "settings": {
+    "git.openRepositoryInParentFolders": "always",
+    "terminal.integrated.cwd": "${workspaceFolder}",
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv"
+  }
+}

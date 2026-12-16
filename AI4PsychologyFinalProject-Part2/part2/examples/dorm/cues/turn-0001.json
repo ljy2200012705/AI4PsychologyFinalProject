@@ -1,0 +1,105 @@
+{
+  "known": [
+    {
+      "id": "turn-0001/known/1",
+      "kind": "fact",
+      "text": "本人爸妈最近又吵架了。",
+      "refs": [
+        "turn-0001-s01"
+      ]
+    },
+    {
+      "id": "turn-0001/known/2",
+      "kind": "need",
+      "text": "本人今天不想谈家里的事。",
+      "refs": [
+        "turn-0001-s02"
+      ]
+    },
+    {
+      "id": "turn-0001/known/3",
+      "kind": "need",
+      "text": "本人只想聊室友打游戏太吵，导致晚上睡不着。",
+      "refs": [
+        "turn-0001-s03"
+      ]
+    }
+  ],
+  "focus": {
+    "text": "室友打游戏太吵，影响本人晚上睡觉。",
+    "refs": [
+      "turn-0001-s03"
+    ]
+  },
+  "observations": [
+    {
+      "segment_id": "turn-0001-s01",
+      "current": true,
+      "text": "我爸妈最近又吵架了。",
+      "time_ms": [
+        3500,
+        6900
+      ],
+      "cues": [
+        {
+          "id": "turn-0001-s01#pause",
+          "modality": "audio",
+          "time_ms": [
+            2000,
+            3500
+          ],
+          "detail": "句前停顿 1500 ms"
+        },
+        {
+          "id": "turn-0001-s01#loudness",
+          "modality": "audio",
+          "time_ms": [
+            3500,
+            6200
+          ],
+          "detail": "声音变轻"
+        },
+        {
+          "id": "turn-0001-s01#vision",
+          "modality": "video",
+          "time_ms": [
+            3750,
+            5250
+          ],
+          "detail": "头部短暂下移"
+        }
+      ],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s02",
+      "current": true,
+      "text": "家里的事我今天不想谈。",
+      "time_ms": [
+        6900,
+        10300
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s03",
+      "current": true,
+      "text": "我只想聊室友打游戏太吵，晚上睡不着。",
+      "time_ms": [
+        10300,
+        13700
+      ],
+      "cues": [],
+      "reported_feelings": []
+    }
+  ],
+  "hypotheses": [],
+  "direction": {
+    "mode": "explore",
+    "text": "了解室友打游戏的噪声对本人夜间睡眠的具体影响。",
+    "refs": [
+      "turn-0001-s03"
+    ]
+  }
+}

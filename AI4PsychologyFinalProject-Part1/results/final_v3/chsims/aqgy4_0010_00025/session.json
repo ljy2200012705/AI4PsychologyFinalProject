@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "media": "../../../../data/chsims/media/aqgy4_0010_00025.mp4",
+  "mode": "offline",
+  "timing_origin": null,
+  "turns": [
+    {
+      "turn_id": "turn-0001",
+      "ready_ms": null,
+      "endpoint_to_record_ms": 118.7,
+      "processing_ms": 118.4
+    }
+  ],
+  "video_enabled": true,
+  "audio_blocks": 63,
+  "interrupted": false,
+  "input_through_us": 1253878,
+  "stopped_at_cutoff": false,
+  "endpoint_policy": "adaptive",
+  "acoustics": "refined",
+  "vision_mode": "adaptive"
+}

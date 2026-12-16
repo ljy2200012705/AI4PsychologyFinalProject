@@ -1,0 +1,370 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/112_29_M_ZX_149.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      180,
+      780
+    ],
+    [
+      900,
+      920
+    ],
+    [
+      940,
+      2020
+    ],
+    [
+      2060,
+      2160
+    ],
+    [
+      2300,
+      3900
+    ],
+    [
+      3960,
+      4480
+    ],
+    [
+      4640,
+      4740
+    ],
+    [
+      4860,
+      6520
+    ],
+    [
+      6540,
+      6820
+    ],
+    [
+      6940,
+      7320
+    ],
+    [
+      7340,
+      7980
+    ]
+  ],
+  "decision_ms": 8256,
+  "speech_end_vad_ms": 7980,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": []
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 8192000,
+    "speech_intervals_ms": [
+      [
+        240,
+        848
+      ],
+      [
+        976,
+        2192
+      ],
+      [
+        2320,
+        4560
+      ],
+      [
+        4656,
+        4784
+      ],
+      [
+        4880,
+        6896
+      ],
+      [
+        6960,
+        8048
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 180,
+        "end_ms": 1980,
+        "rms_dbfs": -15.59,
+        "k_weighted_dbfs": -17.79,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2300,
+        "end_ms": 4480,
+        "rms_dbfs": -16.41,
+        "k_weighted_dbfs": -17.91,
+        "compared_to_ms": [
+          180,
+          1980
+        ],
+        "change_db": -0.12,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 4880,
+        "end_ms": 7960,
+        "rms_dbfs": -17.98,
+        "k_weighted_dbfs": -18.94,
+        "compared_to_ms": [
+          2300,
+          4480
+        ],
+        "change_db": -1.04,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 8256000,
+    "alignment_audio_through_us": 8192000,
+    "vision_through_us": 8100000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 1.4151373507560217,
+  "clauses": [
+    {
+      "text": "咖啡店作为社交场所，",
+      "start_ms": 230,
+      "end_ms": 2310,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.9386,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 183
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.79,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          180,
+          1980
+        ],
+        "overlap_ms": 1750,
+        "overlap_ratio": 0.84,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 9,
+        "duration_ms": 2080,
+        "chars_per_sec": 4.33,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.88
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 21,
+        "usable_frames": 19,
+        "ambiguous_frames": 2,
+        "coverage": 0.9,
+        "baseline_pitch_deg": 2.98,
+        "peak_pitch_delta_deg": 2.2,
+        "peak_gaze_down_delta": 0.082,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "促进了人们之间的交流与互动，",
+      "start_ms": 2310,
+      "end_ms": 4770,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.7325,
+        "change_pct": -22.0,
+        "trend": "similar",
+        "voiced_frames": 236
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.91,
+        "change_db": -0.12,
+        "trend": "similar",
+        "compared_to_ms": [
+          180,
+          1980
+        ],
+        "window_ms": [
+          2300,
+          4480
+        ],
+        "overlap_ms": 2170,
+        "overlap_ratio": 0.88,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2460,
+        "chars_per_sec": 5.28,
+        "baseline_chars_per_sec": 4.33,
+        "rate_change_pct": 21.9,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 24,
+        "usable_frames": 18,
+        "ambiguous_frames": 6,
+        "coverage": 0.72,
+        "baseline_pitch_deg": 2.73,
+        "peak_pitch_delta_deg": 1.1,
+        "peak_gaze_down_delta": 0.278,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "也成为现代都市生活一个重要的组成部分。",
+      "start_ms": 4770,
+      "end_ms": 7965,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.8104,
+        "change_pct": 10.6,
+        "trend": "similar",
+        "voiced_frames": 304
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.94,
+        "change_db": -1.04,
+        "trend": "similar",
+        "compared_to_ms": [
+          2300,
+          4480
+        ],
+        "window_ms": [
+          4880,
+          7960
+        ],
+        "overlap_ms": 3080,
+        "overlap_ratio": 0.96,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 18,
+        "duration_ms": 3195,
+        "chars_per_sec": 5.63,
+        "baseline_chars_per_sec": 4.8,
+        "rate_change_pct": 17.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.95
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 32,
+        "usable_frames": 22,
+        "ambiguous_frames": 10,
+        "coverage": 0.69,
+        "baseline_pitch_deg": 1.88,
+        "peak_pitch_delta_deg": 0.1,
+        "peak_gaze_down_delta": 0.157,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [],
+    "multimodal_clusters": [],
+    "observations": [],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 0,
+      "nonverbal_coverage_ratio": 0.0,
+      "verifiable_cue_count": 0,
+      "cues_by_dimension": {
+        "pause": 0,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,580 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/078_29_F_RWLS_001.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      260,
+      1900
+    ],
+    [
+      1960,
+      7040
+    ],
+    [
+      7360,
+      9760
+    ],
+    [
+      10060,
+      12420
+    ]
+  ],
+  "decision_ms": 12608,
+  "speech_end_vad_ms": 12420,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 7104,
+        "end_ms": 7392,
+        "duration_ms": 288
+      },
+      {
+        "start_ms": 9792,
+        "end_ms": 10080,
+        "duration_ms": 288
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 12608000,
+    "speech_intervals_ms": [
+      [
+        288,
+        1920
+      ],
+      [
+        1984,
+        7104
+      ],
+      [
+        7392,
+        9792
+      ],
+      [
+        10080,
+        12480
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 280,
+        "end_ms": 1780,
+        "rms_dbfs": -14.94,
+        "k_weighted_dbfs": -16.89,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 1980,
+        "end_ms": 6980,
+        "rms_dbfs": -15.03,
+        "k_weighted_dbfs": -16.45,
+        "compared_to_ms": [
+          280,
+          1780
+        ],
+        "change_db": 0.44,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 7380,
+        "end_ms": 9680,
+        "rms_dbfs": -14.94,
+        "k_weighted_dbfs": -16.35,
+        "compared_to_ms": [
+          1980,
+          6980
+        ],
+        "change_db": 0.09,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 10080,
+        "end_ms": 12380,
+        "rms_dbfs": -14.74,
+        "k_weighted_dbfs": -15.36,
+        "compared_to_ms": [
+          7380,
+          9680
+        ],
+        "change_db": 0.99,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s05"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 12608000,
+    "alignment_audio_through_us": 12608000,
+    "vision_through_us": 12466667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -2.262920493172358,
+  "clauses": [
+    {
+      "text": "尊敬的各位观众，",
+      "start_ms": 290,
+      "end_ms": 1290,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.6034,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 100
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.89,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          280,
+          1780
+        ],
+        "overlap_ms": 1000,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1000,
+        "chars_per_sec": 7.0,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 10,
+        "usable_frames": 10,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -1.68,
+        "peak_pitch_delta_deg": 0.9,
+        "peak_gaze_down_delta": 0.07,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "大家好，",
+      "start_ms": 1290,
+      "end_ms": 1970,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 1.1081,
+        "change_pct": 83.6,
+        "trend": "louder",
+        "voiced_frames": 63
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.89,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          280,
+          1780
+        ],
+        "overlap_ms": 490,
+        "overlap_ratio": 0.72,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 3,
+        "duration_ms": 680,
+        "chars_per_sec": 4.41,
+        "baseline_chars_per_sec": 7.0,
+        "rate_change_pct": -37.0,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.93
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 7,
+        "usable_frames": 7,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -1.69,
+        "peak_pitch_delta_deg": 0.6,
+        "peak_gaze_down_delta": 0.016,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "slower"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              1290,
+              1970
+            ],
+            "detail": "语速放缓（4.41 字/秒，-37.0%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "今天我非常荣幸能与大家共同探索一段穿越时空的神秘旅程，",
+      "start_ms": 1970,
+      "end_ms": 7104,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.9206,
+        "change_pct": -16.9,
+        "trend": "similar",
+        "voiced_frames": 512
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.45,
+        "change_db": 0.44,
+        "trend": "similar",
+        "compared_to_ms": [
+          280,
+          1780
+        ],
+        "window_ms": [
+          1980,
+          6980
+        ],
+        "overlap_ms": 5000,
+        "overlap_ratio": 0.97,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 26,
+        "duration_ms": 5134,
+        "chars_per_sec": 5.06,
+        "baseline_chars_per_sec": 5.71,
+        "rate_change_pct": -11.4,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 52,
+        "usable_frames": 52,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -1.94,
+        "peak_pitch_delta_deg": 2.1,
+        "peak_gaze_down_delta": 0.397,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "一同揭开古代文明的层层面纱，",
+      "start_ms": 7392,
+      "end_ms": 9792,
+      "pause_before_ms": 288,
+      "pause_before": {
+        "start_ms": 7104,
+        "end_ms": 7392
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 1.0085,
+        "change_pct": 9.6,
+        "trend": "similar",
+        "voiced_frames": 240
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.35,
+        "change_db": 0.09,
+        "trend": "similar",
+        "compared_to_ms": [
+          1980,
+          6980
+        ],
+        "window_ms": [
+          7380,
+          9680
+        ],
+        "overlap_ms": 2288,
+        "overlap_ratio": 0.95,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2400,
+        "chars_per_sec": 5.42,
+        "baseline_chars_per_sec": 5.06,
+        "rate_change_pct": 7.1,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 24,
+        "usable_frames": 24,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -2.51,
+        "peak_pitch_delta_deg": 3.3,
+        "peak_gaze_down_delta": 0.38,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              7104,
+              7392
+            ],
+            "detail": "句前停顿 288 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "走进中国西南部的三星堆遗址。",
+      "start_ms": 10080,
+      "end_ms": 12425,
+      "pause_before_ms": 288,
+      "pause_before": {
+        "start_ms": 9792,
+        "end_ms": 10080
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 0.8634,
+        "change_pct": -14.4,
+        "trend": "similar",
+        "voiced_frames": 235
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.36,
+        "change_db": 0.99,
+        "trend": "similar",
+        "compared_to_ms": [
+          7380,
+          9680
+        ],
+        "window_ms": [
+          10080,
+          12380
+        ],
+        "overlap_ms": 2300,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2345,
+        "chars_per_sec": 5.54,
+        "baseline_chars_per_sec": 5.24,
+        "rate_change_pct": 5.7,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 24,
+        "usable_frames": 24,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -2.25,
+        "peak_pitch_delta_deg": 1.1,
+        "peak_gaze_down_delta": 0.264,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s05",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              9792,
+              10080
+            ],
+            "detail": "句前停顿 288 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s04",
+      "turn-0001-s05"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          1290,
+          1970
+        ],
+        "text": "大家好，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“大家好，”）：语速放缓（4.41 字/秒，-37.0%）"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          7392,
+          9792
+        ],
+        "text": "一同揭开古代文明的层层面纱，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“一同揭开古代文明的层层面纱，”）：句前停顿 288 ms"
+      },
+      {
+        "segment_id": "turn-0001-s05",
+        "time_range_ms": [
+          10080,
+          12425
+        ],
+        "text": "走进中国西南部的三星堆遗址。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s05（“走进中国西南部的三星堆遗址。”）：句前停顿 288 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 5,
+      "clauses_with_nonverbal_cues": 3,
+      "nonverbal_coverage_ratio": 0.6,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

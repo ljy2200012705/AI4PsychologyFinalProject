@@ -1,0 +1,14 @@
+.conda/
+.codex/
+__pycache__/
+*.pyc
+models/
+data/chsims/
+data/emotiontalk/
+data/emodialogcn_demo/
+data/eot_bench/
+data/magicdata_ramc/
+data/chinese_lips/
+data/acceptance/media/
+results/*
+!results/final_v3/

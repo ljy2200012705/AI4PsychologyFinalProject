@@ -1,0 +1,416 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../changed_suffix.mkv",
+  "trigger": "cutoff",
+  "vad_intervals_ms": [
+    [
+      180,
+      1040
+    ],
+    [
+      1080,
+      3040
+    ],
+    [
+      3160,
+      4220
+    ],
+    [
+      4240,
+      5500
+    ],
+    [
+      5520,
+      5720
+    ],
+    [
+      5800,
+      5960
+    ],
+    [
+      6140,
+      6400
+    ]
+  ],
+  "decision_ms": 6400,
+  "speech_end_vad_ms": 6400,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": []
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 6400000,
+    "speech_intervals_ms": [
+      [
+        208,
+        3056
+      ],
+      [
+        3184,
+        6000
+      ],
+      [
+        6128,
+        6400
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 180,
+        "end_ms": 2860,
+        "rms_dbfs": -19.66,
+        "k_weighted_dbfs": -20.47,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 3160,
+        "end_ms": 5680,
+        "rms_dbfs": -23.94,
+        "k_weighted_dbfs": -24.19,
+        "compared_to_ms": [
+          180,
+          2860
+        ],
+        "change_db": -3.72,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 6400000,
+    "alignment_audio_through_us": 6400000,
+    "vision_through_us": 6400000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 4.953900348507086,
+  "clauses": [
+    {
+      "text": "要想体验，",
+      "start_ms": 210,
+      "end_ms": 1190,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.0427,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 98
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.47,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          180,
+          2860
+        ],
+        "overlap_ms": 980,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 980,
+        "chars_per_sec": 4.08,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 9,
+        "usable_frames": 9,
+        "ambiguous_frames": 0,
+        "coverage": 0.9,
+        "baseline_pitch_deg": 5.45,
+        "peak_pitch_delta_deg": 0.7,
+        "peak_gaze_down_delta": 0.034,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "要想提升游客体验，",
+      "start_ms": 1190,
+      "end_ms": 3230,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.6402,
+        "change_pct": -38.6,
+        "trend": "quieter",
+        "voiced_frames": 191
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.47,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          180,
+          2860
+        ],
+        "overlap_ms": 1670,
+        "overlap_ratio": 0.82,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 8,
+        "duration_ms": 2040,
+        "chars_per_sec": 3.92,
+        "baseline_chars_per_sec": 4.08,
+        "rate_change_pct": -3.9,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.94
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 21,
+        "usable_frames": 21,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 5.18,
+        "peak_pitch_delta_deg": 1.0,
+        "peak_gaze_down_delta": 0.357,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "可以设计一些互动性强的活动，",
+      "start_ms": 3230,
+      "end_ms": 6110,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.4716,
+        "change_pct": -26.3,
+        "trend": "quieter",
+        "voiced_frames": 277
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -24.19,
+        "change_db": -3.72,
+        "trend": "quieter",
+        "compared_to_ms": [
+          180,
+          2860
+        ],
+        "window_ms": [
+          3160,
+          5680
+        ],
+        "overlap_ms": 2450,
+        "overlap_ratio": 0.85,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2880,
+        "chars_per_sec": 4.51,
+        "baseline_chars_per_sec": 4.0,
+        "rate_change_pct": 12.7,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 29,
+        "usable_frames": 29,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 5.09,
+        "peak_pitch_delta_deg": 1.7,
+        "peak_gaze_down_delta": 0.382,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "quieter"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              3160,
+              5680
+            ],
+            "detail": "相对前窗音量变轻（-3.72 dB）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "让游。",
+      "start_ms": 6110,
+      "end_ms": 6380,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.9813,
+        "change_pct": 108.1,
+        "trend": "louder",
+        "voiced_frames": 24
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": null,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": null,
+        "overlap_ms": 0,
+        "overlap_ratio": 0.0,
+        "source": "unavailable"
+      },
+      "prosody": {
+        "char_count": 2,
+        "duration_ms": 270,
+        "chars_per_sec": 7.41,
+        "baseline_chars_per_sec": 4.08,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.93
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 2,
+        "usable_frames": 2,
+        "ambiguous_frames": 0,
+        "coverage": 0.67,
+        "baseline_pitch_deg": 5.01,
+        "peak_pitch_delta_deg": -0.1,
+        "peak_gaze_down_delta": 0.029,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          3230,
+          6110
+        ],
+        "text": "可以设计一些互动性强的活动，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“可以设计一些互动性强的活动，”）：相对前窗音量变轻（-3.72 dB）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.25,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 0,
+        "loudness": 1,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

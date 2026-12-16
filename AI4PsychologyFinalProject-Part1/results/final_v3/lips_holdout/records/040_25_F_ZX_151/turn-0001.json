@@ -1,0 +1,823 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/040_25_F_ZX_151.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      160,
+      1620
+    ],
+    [
+      1720,
+      2760
+    ],
+    [
+      2800,
+      2960
+    ],
+    [
+      3060,
+      5300
+    ],
+    [
+      5320,
+      5440
+    ],
+    [
+      5600,
+      7620
+    ],
+    [
+      8240,
+      8260
+    ],
+    [
+      8320,
+      10140
+    ],
+    [
+      10260,
+      11380
+    ],
+    [
+      11520,
+      12340
+    ],
+    [
+      12360,
+      12520
+    ],
+    [
+      12620,
+      13560
+    ],
+    [
+      13580,
+      14200
+    ]
+  ],
+  "decision_ms": 14272,
+  "speech_end_vad_ms": 14200,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 7708,
+        "end_ms": 8348,
+        "duration_ms": 640
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 14272000,
+    "speech_intervals_ms": [
+      [
+        220,
+        3036
+      ],
+      [
+        3068,
+        5500
+      ],
+      [
+        5596,
+        7708
+      ],
+      [
+        8348,
+        10204
+      ],
+      [
+        10268,
+        11420
+      ],
+      [
+        11548,
+        12572
+      ],
+      [
+        12636,
+        14236
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 160,
+        "end_ms": 5280,
+        "rms_dbfs": -22.51,
+        "k_weighted_dbfs": -21.26,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02",
+          "turn-0001-s03",
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 5600,
+        "end_ms": 7600,
+        "rms_dbfs": -22.26,
+        "k_weighted_dbfs": -22.68,
+        "compared_to_ms": [
+          160,
+          5280
+        ],
+        "change_db": -1.41,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s05"
+        ]
+      },
+      {
+        "start_ms": 8340,
+        "end_ms": 11340,
+        "rms_dbfs": -21.71,
+        "k_weighted_dbfs": -21.64,
+        "compared_to_ms": [
+          5600,
+          7600
+        ],
+        "change_db": 1.03,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s06",
+          "turn-0001-s07"
+        ]
+      },
+      {
+        "start_ms": 11540,
+        "end_ms": 14120,
+        "rms_dbfs": -18.85,
+        "k_weighted_dbfs": -19.85,
+        "compared_to_ms": [
+          8340,
+          11340
+        ],
+        "change_db": 1.8,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s07",
+          "turn-0001-s08"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 14272000,
+    "alignment_audio_through_us": 14272000,
+    "vision_through_us": 14200000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -0.732034891181659,
+  "clauses": [
+    {
+      "text": "在客厅里的引导方法帮客人走入客厅，",
+      "start_ms": 230,
+      "end_ms": 3010,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.6466,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 277
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.26,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          160,
+          5280
+        ],
+        "overlap_ms": 2780,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 16,
+        "duration_ms": 2780,
+        "chars_per_sec": 5.76,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 28,
+        "usable_frames": 28,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 0.3,
+        "peak_pitch_delta_deg": 1.4,
+        "peak_gaze_down_delta": 0.13,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "接待人员，",
+      "start_ms": 3010,
+      "end_ms": 3630,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 1.2647,
+        "change_pct": 95.6,
+        "trend": "louder",
+        "voiced_frames": 59
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.26,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          160,
+          5280
+        ],
+        "overlap_ms": 620,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 620,
+        "chars_per_sec": 6.45,
+        "baseline_chars_per_sec": 5.76,
+        "rate_change_pct": 12.0,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.95
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 6,
+        "usable_frames": 6,
+        "ambiguous_frames": 0,
+        "coverage": 0.86,
+        "baseline_pitch_deg": 0.02,
+        "peak_pitch_delta_deg": -0.3,
+        "peak_gaze_down_delta": 0.123,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "用手指示，",
+      "start_ms": 3630,
+      "end_ms": 4410,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.8123,
+        "change_pct": -35.8,
+        "trend": "quieter",
+        "voiced_frames": 78
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.26,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          160,
+          5280
+        ],
+        "overlap_ms": 780,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 780,
+        "chars_per_sec": 5.13,
+        "baseline_chars_per_sec": 6.11,
+        "rate_change_pct": -16.0,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 8,
+        "usable_frames": 8,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -0.19,
+        "peak_pitch_delta_deg": 1.4,
+        "peak_gaze_down_delta": 0.017,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "请客人坐下，",
+      "start_ms": 4410,
+      "end_ms": 5530,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.4024,
+        "change_pct": -50.5,
+        "trend": "quieter",
+        "voiced_frames": 110
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.26,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          160,
+          5280
+        ],
+        "overlap_ms": 870,
+        "overlap_ratio": 0.78,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 5,
+        "duration_ms": 1120,
+        "chars_per_sec": 4.46,
+        "baseline_chars_per_sec": 5.76,
+        "rate_change_pct": -22.6,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 11,
+        "usable_frames": 11,
+        "ambiguous_frames": 0,
+        "coverage": 0.92,
+        "baseline_pitch_deg": -0.13,
+        "peak_pitch_delta_deg": 2.5,
+        "peak_gaze_down_delta": 0.025,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "slower"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              4410,
+              5530
+            ],
+            "detail": "语速放缓（4.46 字/秒，-22.6%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "看到客人坐下后才能点头",
+      "start_ms": 5530,
+      "end_ms": 7708,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 0.6823,
+        "change_pct": 69.6,
+        "trend": "louder",
+        "voiced_frames": 211
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -22.68,
+        "change_db": -1.41,
+        "trend": "similar",
+        "compared_to_ms": [
+          160,
+          5280
+        ],
+        "window_ms": [
+          5600,
+          7600
+        ],
+        "overlap_ms": 2000,
+        "overlap_ratio": 0.92,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 2178,
+        "chars_per_sec": 5.05,
+        "baseline_chars_per_sec": 5.45,
+        "rate_change_pct": -7.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 22,
+        "usable_frames": 22,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -0.16,
+        "peak_pitch_delta_deg": 1.9,
+        "peak_gaze_down_delta": 0.282,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "行点头礼之后离开。",
+      "start_ms": 8348,
+      "end_ms": 10190,
+      "pause_before_ms": 640,
+      "pause_before": {
+        "start_ms": 7708,
+        "end_ms": 8348
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s06",
+      "loudness": {
+        "egemaps_loudness_median": 0.5908,
+        "change_pct": -13.4,
+        "trend": "similar",
+        "voiced_frames": 185
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.64,
+        "change_db": 1.03,
+        "trend": "similar",
+        "compared_to_ms": [
+          5600,
+          7600
+        ],
+        "window_ms": [
+          8340,
+          11340
+        ],
+        "overlap_ms": 1842,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 8,
+        "duration_ms": 1842,
+        "chars_per_sec": 4.34,
+        "baseline_chars_per_sec": 5.13,
+        "rate_change_pct": -15.4,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 18,
+        "usable_frames": 18,
+        "ambiguous_frames": 0,
+        "coverage": 0.95,
+        "baseline_pitch_deg": 0.04,
+        "peak_pitch_delta_deg": 2.7,
+        "peak_gaze_down_delta": 0.125,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s06",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              7708,
+              8348
+            ],
+            "detail": "句前停顿 640 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "如果客人错坐下坐，",
+      "start_ms": 10190,
+      "end_ms": 12490,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s07",
+      "loudness": {
+        "egemaps_loudness_median": 0.7398,
+        "change_pct": 25.2,
+        "trend": "louder",
+        "voiced_frames": 210
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.64,
+        "change_db": 1.03,
+        "trend": "similar",
+        "compared_to_ms": [
+          5600,
+          7600
+        ],
+        "window_ms": [
+          8340,
+          11340
+        ],
+        "overlap_ms": 1150,
+        "overlap_ratio": 0.5,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 8,
+        "duration_ms": 2300,
+        "chars_per_sec": 3.48,
+        "baseline_chars_per_sec": 5.09,
+        "rate_change_pct": -31.6,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.92
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 23,
+        "usable_frames": 23,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -0.53,
+        "peak_pitch_delta_deg": 2.7,
+        "peak_gaze_down_delta": 0.31,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "slower"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s07",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              10190,
+              12490
+            ],
+            "detail": "语速放缓（3.48 字/秒，-31.6%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "应许客人改坐上座。",
+      "start_ms": 12490,
+      "end_ms": 14125,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s08",
+      "loudness": {
+        "egemaps_loudness_median": 0.87,
+        "change_pct": 17.6,
+        "trend": "similar",
+        "voiced_frames": 158
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.85,
+        "change_db": 1.8,
+        "trend": "similar",
+        "compared_to_ms": [
+          8340,
+          11340
+        ],
+        "window_ms": [
+          11540,
+          14120
+        ],
+        "overlap_ms": 1630,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 8,
+        "duration_ms": 1635,
+        "chars_per_sec": 4.89,
+        "baseline_chars_per_sec": 5.05,
+        "rate_change_pct": -3.2,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 17,
+        "usable_frames": 17,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -0.61,
+        "peak_pitch_delta_deg": 1.2,
+        "peak_gaze_down_delta": 0.044,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s04",
+      "turn-0001-s06",
+      "turn-0001-s07"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          4410,
+          5530
+        ],
+        "text": "请客人坐下，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“请客人坐下，”）：语速放缓（4.46 字/秒，-22.6%）"
+      },
+      {
+        "segment_id": "turn-0001-s06",
+        "time_range_ms": [
+          8348,
+          10190
+        ],
+        "text": "行点头礼之后离开。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s06（“行点头礼之后离开。”）：句前停顿 640 ms"
+      },
+      {
+        "segment_id": "turn-0001-s07",
+        "time_range_ms": [
+          10190,
+          12490
+        ],
+        "text": "如果客人错坐下坐，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s07（“如果客人错坐下坐，”）：语速放缓（3.48 字/秒，-31.6%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 8,
+      "clauses_with_nonverbal_cues": 3,
+      "nonverbal_coverage_ratio": 0.38,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 2,
+        "vision": 0
+      }
+    }
+  }
+}

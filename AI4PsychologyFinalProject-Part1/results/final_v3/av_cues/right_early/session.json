@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "media": "../../../../data/emodialogcn_demo/right_early.mp4",
+  "mode": "replay",
+  "timing_origin": "scheduled_media_pts_zero",
+  "turns": [
+    {
+      "turn_id": "turn-0001",
+      "ready_ms": 7563.5,
+      "endpoint_to_record_ms": 398.1,
+      "processing_ms": 397.8
+    }
+  ],
+  "video_enabled": true,
+  "audio_blocks": 356,
+  "interrupted": false,
+  "input_through_us": 7103938,
+  "stopped_at_cutoff": false,
+  "endpoint_policy": "adaptive",
+  "acoustics": "refined",
+  "vision_mode": "adaptive"
+}

@@ -1,0 +1,527 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/081_24_F_JKYS_050.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      240,
+      1080
+    ],
+    [
+      1140,
+      1200
+    ],
+    [
+      1340,
+      3560
+    ],
+    [
+      3620,
+      3680
+    ],
+    [
+      3740,
+      5340
+    ],
+    [
+      5360,
+      5380
+    ],
+    [
+      5800,
+      7040
+    ],
+    [
+      8320,
+      8340
+    ],
+    [
+      8480,
+      9320
+    ],
+    [
+      9340,
+      9460
+    ],
+    [
+      9500,
+      10940
+    ],
+    [
+      10960,
+      12220
+    ],
+    [
+      12400,
+      12900
+    ],
+    [
+      12960,
+      13160
+    ]
+  ],
+  "decision_ms": 13376,
+  "speech_end_vad_ms": 13160,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 5420,
+        "end_ms": 5804,
+        "duration_ms": 384
+      },
+      {
+        "start_ms": 7116,
+        "end_ms": 8492,
+        "duration_ms": 1376
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 13376000,
+    "speech_intervals_ms": [
+      [
+        332,
+        1228
+      ],
+      [
+        1356,
+        5420
+      ],
+      [
+        5804,
+        7116
+      ],
+      [
+        8492,
+        12268
+      ],
+      [
+        12396,
+        13228
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 260,
+        "end_ms": 1040,
+        "rms_dbfs": -16.33,
+        "k_weighted_dbfs": -16.01,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 1340,
+        "end_ms": 3500,
+        "rms_dbfs": -17.03,
+        "k_weighted_dbfs": -17.53,
+        "compared_to_ms": [
+          260,
+          1040
+        ],
+        "change_db": -1.52,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3740,
+        "end_ms": 5320,
+        "rms_dbfs": -22.17,
+        "k_weighted_dbfs": -20.21,
+        "compared_to_ms": [
+          1340,
+          3500
+        ],
+        "change_db": -2.68,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 5800,
+        "end_ms": 7020,
+        "rms_dbfs": -20.16,
+        "k_weighted_dbfs": -19.42,
+        "compared_to_ms": [
+          3740,
+          5320
+        ],
+        "change_db": 0.79,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 8480,
+        "end_ms": 9300,
+        "rms_dbfs": -18.72,
+        "k_weighted_dbfs": -19.63,
+        "compared_to_ms": [
+          5800,
+          7020
+        ],
+        "change_db": -0.21,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 9500,
+        "end_ms": 12200,
+        "rms_dbfs": -19.07,
+        "k_weighted_dbfs": -19.07,
+        "compared_to_ms": [
+          8480,
+          9300
+        ],
+        "change_db": 0.57,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 12420,
+        "end_ms": 13140,
+        "rms_dbfs": -20.21,
+        "k_weighted_dbfs": -21.17,
+        "compared_to_ms": [
+          9500,
+          12200
+        ],
+        "change_db": -2.1,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 13376000,
+    "alignment_audio_through_us": 13376000,
+    "vision_through_us": 13233334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 1.4372575953509727,
+  "clauses": [
+    {
+      "text": "健康体检能够帮助我们及时发现身体潜在的问题，",
+      "start_ms": 250,
+      "end_ms": 5420,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.896,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 496
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.53,
+        "change_db": -1.52,
+        "trend": "similar",
+        "compared_to_ms": [
+          260,
+          1040
+        ],
+        "window_ms": [
+          1340,
+          3500
+        ],
+        "overlap_ms": 2160,
+        "overlap_ratio": 0.42,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 21,
+        "duration_ms": 5170,
+        "chars_per_sec": 4.06,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 52,
+        "usable_frames": 52,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 1.63,
+        "peak_pitch_delta_deg": 1.7,
+        "peak_gaze_down_delta": 0.085,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "预防疾病的发生。",
+      "start_ms": 5804,
+      "end_ms": 7116,
+      "pause_before_ms": 384,
+      "pause_before": {
+        "start_ms": 5420,
+        "end_ms": 5804
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.8375,
+        "change_pct": -6.5,
+        "trend": "similar",
+        "voiced_frames": 131
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.42,
+        "change_db": 0.79,
+        "trend": "similar",
+        "compared_to_ms": [
+          3740,
+          5320
+        ],
+        "window_ms": [
+          5800,
+          7020
+        ],
+        "overlap_ms": 1216,
+        "overlap_ratio": 0.93,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1312,
+        "chars_per_sec": 5.34,
+        "baseline_chars_per_sec": 4.06,
+        "rate_change_pct": 31.5,
+        "rate_trend": "faster",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 13,
+        "usable_frames": 13,
+        "ambiguous_frames": 0,
+        "coverage": 0.93,
+        "baseline_pitch_deg": 0.74,
+        "peak_pitch_delta_deg": 2.1,
+        "peak_gaze_down_delta": 0.04,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause",
+          "speech_faster"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              5420,
+              5804
+            ],
+            "detail": "句前停顿 384 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_faster",
+            "time_range_ms": [
+              5804,
+              7116
+            ],
+            "detail": "语速加快（5.34 字/秒，+31.5%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "健康体检是评估个体健康状况的重要手段。",
+      "start_ms": 8492,
+      "end_ms": 13155,
+      "pause_before_ms": 1376,
+      "pause_before": {
+        "start_ms": 7116,
+        "end_ms": 8492
+      },
+      "pause_grade": "long_hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.9285,
+        "change_pct": 10.9,
+        "trend": "similar",
+        "voiced_frames": 453
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.07,
+        "change_db": 0.57,
+        "trend": "similar",
+        "compared_to_ms": [
+          8480,
+          9300
+        ],
+        "window_ms": [
+          9500,
+          12200
+        ],
+        "overlap_ms": 2700,
+        "overlap_ratio": 0.58,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 18,
+        "duration_ms": 4663,
+        "chars_per_sec": 3.86,
+        "baseline_chars_per_sec": 4.7,
+        "rate_change_pct": -17.9,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 47,
+        "usable_frames": 44,
+        "ambiguous_frames": 3,
+        "coverage": 0.94,
+        "baseline_pitch_deg": 1.77,
+        "peak_pitch_delta_deg": 2.4,
+        "peak_gaze_down_delta": 0.094,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "long_hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "long_hesitation_pause",
+            "time_range_ms": [
+              7116,
+              8492
+            ],
+            "detail": "句前停顿 1376 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          5804,
+          7116
+        ],
+        "text": "预防疾病的发生。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“预防疾病的发生。”）：句前停顿 384 ms；语速加快（5.34 字/秒，+31.5%）"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          8492,
+          13155
+        ],
+        "text": "健康体检是评估个体健康状况的重要手段。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“健康体检是评估个体健康状况的重要手段。”）：句前停顿 1376 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.67,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

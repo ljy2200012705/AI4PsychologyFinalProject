@@ -1,0 +1,11 @@
+{
+  "session_id":"speaker1_quieter",
+  "turn_id":"turn-0001",
+  "based_on_turn":null,
+  "understanding":{
+    "focus":"这日子又要难过了",
+    "known_facts":[],
+    "confirmed_needs":[],
+    "uncertain_points":["担心接下来发生的具体事情"]
+  }
+}

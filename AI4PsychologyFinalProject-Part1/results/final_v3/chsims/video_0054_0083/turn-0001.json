@@ -1,0 +1,203 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../data/chsims/media/video_0054_0083.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      20,
+      500
+    ],
+    [
+      520,
+      600
+    ],
+    [
+      620,
+      1300
+    ],
+    [
+      1320,
+      2320
+    ]
+  ],
+  "decision_ms": 2347,
+  "speech_end_vad_ms": 2320,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": []
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 2346688,
+    "speech_intervals_ms": [
+      [
+        32,
+        2347
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": []
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 2346688,
+    "alignment_audio_through_us": 2346688,
+    "vision_through_us": 2291667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 11.902007356967474,
+  "clauses": [
+    {
+      "text": "因为各种原因，",
+      "start_ms": 50,
+      "end_ms": 790,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.4146,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 74
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": null,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": null,
+        "overlap_ms": 0,
+        "overlap_ratio": 0.0,
+        "source": "unavailable"
+      },
+      "prosody": {
+        "char_count": 6,
+        "duration_ms": 740,
+        "chars_per_sec": 8.11,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 7,
+        "usable_frames": 7,
+        "ambiguous_frames": 0,
+        "coverage": 0.88,
+        "baseline_pitch_deg": 12.0,
+        "peak_pitch_delta_deg": 0.8,
+        "peak_gaze_down_delta": -0.057,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "我在家等息了一百一十五天。",
+      "start_ms": 790,
+      "end_ms": 2215,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.365,
+        "change_pct": -12.0,
+        "trend": "similar",
+        "voiced_frames": 143
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": null,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": null,
+        "overlap_ms": 0,
+        "overlap_ratio": 0.0,
+        "source": "unavailable"
+      },
+      "prosody": {
+        "char_count": 12,
+        "duration_ms": 1425,
+        "chars_per_sec": 8.42,
+        "baseline_chars_per_sec": 8.11,
+        "rate_change_pct": 3.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 15,
+        "usable_frames": 15,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 11.9,
+        "peak_pitch_delta_deg": 1.9,
+        "peak_gaze_down_delta": 0.132,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [],
+    "multimodal_clusters": [],
+    "observations": [],
+    "information_gain": {
+      "total_clauses": 2,
+      "clauses_with_nonverbal_cues": 0,
+      "nonverbal_coverage_ratio": 0.0,
+      "verifiable_cue_count": 0,
+      "cues_by_dimension": {
+        "pause": 0,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,490 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/033_41_F_LY_044.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      200,
+      1500
+    ],
+    [
+      1780,
+      2920
+    ],
+    [
+      3080,
+      4160
+    ],
+    [
+      4200,
+      4660
+    ],
+    [
+      4940,
+      4960
+    ],
+    [
+      4980,
+      5000
+    ],
+    [
+      5200,
+      7740
+    ],
+    [
+      7800,
+      8500
+    ]
+  ],
+  "decision_ms": 8832,
+  "speech_end_vad_ms": 8500,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 1572,
+        "end_ms": 1828,
+        "duration_ms": 256
+      },
+      {
+        "start_ms": 4740,
+        "end_ms": 5220,
+        "duration_ms": 480
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 8704000,
+    "speech_intervals_ms": [
+      [
+        228,
+        1572
+      ],
+      [
+        1828,
+        2980
+      ],
+      [
+        3108,
+        4740
+      ],
+      [
+        5220,
+        8580
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 220,
+        "end_ms": 1480,
+        "rms_dbfs": -14.52,
+        "k_weighted_dbfs": -15.72,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 1800,
+        "end_ms": 4640,
+        "rms_dbfs": -17.72,
+        "k_weighted_dbfs": -18.18,
+        "compared_to_ms": [
+          220,
+          1480
+        ],
+        "change_db": -2.47,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 5220,
+        "end_ms": 8500,
+        "rms_dbfs": -18.62,
+        "k_weighted_dbfs": -18.62,
+        "compared_to_ms": [
+          1800,
+          4640
+        ],
+        "change_db": -0.44,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02",
+          "turn-0001-s03",
+          "turn-0001-s04"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 8832000,
+    "alignment_audio_through_us": 8704000,
+    "vision_through_us": 8733334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -11.237794463342308,
+  "clauses": [
+    {
+      "text": "洪村十间房主楼高三层客房总数是八间，",
+      "start_ms": 230,
+      "end_ms": 4740,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.9634,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 413
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.18,
+        "change_db": -2.47,
+        "trend": "similar",
+        "compared_to_ms": [
+          220,
+          1480
+        ],
+        "window_ms": [
+          1800,
+          4640
+        ],
+        "overlap_ms": 2840,
+        "overlap_ratio": 0.63,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 17,
+        "duration_ms": 4510,
+        "chars_per_sec": 3.77,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.91
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 45,
+        "usable_frames": 45,
+        "ambiguous_frames": 0,
+        "coverage": 0.98,
+        "baseline_pitch_deg": -12.13,
+        "peak_pitch_delta_deg": 4.6,
+        "peak_gaze_down_delta": 0.298,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "西山岛，",
+      "start_ms": 5220,
+      "end_ms": 6050,
+      "pause_before_ms": 480,
+      "pause_before": {
+        "start_ms": 4740,
+        "end_ms": 5220
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 1.5231,
+        "change_pct": 58.1,
+        "trend": "louder",
+        "voiced_frames": 83
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.62,
+        "change_db": -0.44,
+        "trend": "similar",
+        "compared_to_ms": [
+          1800,
+          4640
+        ],
+        "window_ms": [
+          5220,
+          8500
+        ],
+        "overlap_ms": 830,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 3,
+        "duration_ms": 830,
+        "chars_per_sec": 3.61,
+        "baseline_chars_per_sec": 3.77,
+        "rate_change_pct": -4.2,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 8,
+        "usable_frames": 8,
+        "ambiguous_frames": 0,
+        "coverage": 0.89,
+        "baseline_pitch_deg": -10.76,
+        "peak_pitch_delta_deg": 1.4,
+        "peak_gaze_down_delta": 0.039,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              4740,
+              5220
+            ],
+            "detail": "句前停顿 480 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "非鱼民宿，",
+      "start_ms": 6050,
+      "end_ms": 7250,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.7846,
+        "change_pct": -48.5,
+        "trend": "quieter",
+        "voiced_frames": 120
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.62,
+        "change_db": -0.44,
+        "trend": "similar",
+        "compared_to_ms": [
+          1800,
+          4640
+        ],
+        "window_ms": [
+          5220,
+          8500
+        ],
+        "overlap_ms": 1200,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 1200,
+        "chars_per_sec": 3.33,
+        "baseline_chars_per_sec": 3.69,
+        "rate_change_pct": -9.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 12,
+        "usable_frames": 12,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -10.99,
+        "peak_pitch_delta_deg": 0.2,
+        "peak_gaze_down_delta": 0.105,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "只有五间客房。",
+      "start_ms": 7250,
+      "end_ms": 8495,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.8152,
+        "change_pct": 3.9,
+        "trend": "similar",
+        "voiced_frames": 125
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.62,
+        "change_db": -0.44,
+        "trend": "similar",
+        "compared_to_ms": [
+          1800,
+          4640
+        ],
+        "window_ms": [
+          5220,
+          8500
+        ],
+        "overlap_ms": 1245,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 6,
+        "duration_ms": 1245,
+        "chars_per_sec": 4.82,
+        "baseline_chars_per_sec": 3.61,
+        "rate_change_pct": 33.5,
+        "rate_trend": "faster",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 12,
+        "usable_frames": 12,
+        "ambiguous_frames": 0,
+        "coverage": 0.92,
+        "baseline_pitch_deg": -11.11,
+        "peak_pitch_delta_deg": 3.0,
+        "peak_gaze_down_delta": 0.3,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_faster"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_faster",
+            "time_range_ms": [
+              7250,
+              8495
+            ],
+            "detail": "语速加快（4.82 字/秒，+33.5%）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s04"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          5220,
+          6050
+        ],
+        "text": "西山岛，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“西山岛，”）：句前停顿 480 ms"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          7250,
+          8495
+        ],
+        "text": "只有五间客房。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“只有五间客房。”）：语速加快（4.82 字/秒，+33.5%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

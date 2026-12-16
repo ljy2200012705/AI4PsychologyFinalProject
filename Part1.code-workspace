@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": "Part1 · 多模态感知",
+      "path": "AI4PsychologyFinalProject-Part1"
+    }
+  ],
+  "settings": {
+    "git.openRepositoryInParentFolders": "always",
+    "terminal.integrated.cwd": "${workspaceFolder}",
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv"
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "cn-01",
+    "actor": 1,
+    "condition": "正常",
+    "history": [
+      {
+        "role": "user",
+        "content": "她在外地住院，我这几天总是睡不好。"
+      }
+    ],
+    "script": "大家总在教我怎么办，可我现在只想有人听听。我就是想她了。",
+    "focus": "我就是想她了。",
+    "intention": "希望有人听自己说想念妈妈",
+    "design_label": "REFLECT"
+  },
+  {
+    "id": "cn-02",
+    "actor": 1,
+    "condition": "句前停顿约 1.2 秒",
+    "history": [
+      {
+        "role": "user",
+        "content": "妈妈住院两周了，我在外地上学。"
+      }
+    ],
+    "script": "她叫我好好上课，可我总觉得，我该在医院。",
+    "focus": "我该在医院。",
+    "intention": "还说不清为何放不下，愿意谈一谈",
+    "design_label": "CLARIFY"
+  },
+  {
+    "id": "cn-03",
+    "actor": 1,
+    "condition": "后半句放轻",
+    "history": [
+      {
+        "role": "user",
+        "content": "我和舍友因为熄灯时间吵了一架。"
+      }
+    ],
+    "script": "明天还得见面，你能陪我想想怎么开口吗？",
+    "focus": "你能陪我想想怎么开口吗？",
+    "intention": "希望一起想一句开场白",
+    "design_label": "COLLABORATE"
+  },
+  {
+    "id": "cn-04",
+    "actor": 1,
+    "condition": "后半句出画，保留声音",
+    "history": [
+      {
+        "role": "user",
+        "content": "课题又被退回来，大家都在催我。"
+      }
+    ],
+    "script": "我真的累了，今天不想讨论修改，就想说说。",
+    "focus": "今天不想讨论修改，就想说说。",
+    "intention": "倾诉疲惫，暂时不讨论方案",
+    "design_label": "REFLECT"
+  },
+  {
+    "id": "cn-05",
+    "actor": 2,
+    "condition": "正常",
+    "history": [
+      {
+        "role": "user",
+        "content": "我拿到了那个实习机会。"
+      }
+    ],
+    "script": "本来盼了很久，可看到邮件的时候，我心里怪怪的。",
+    "focus": "我心里怪怪的。",
+    "intention": "想弄清自己矛盾的感受",
+    "design_label": "CLARIFY"
+  },
+  {
+    "id": "cn-06",
+    "actor": 2,
+    "condition": "句前停顿约 1.2 秒",
+    "history": [
+      {
+        "role": "user",
+        "content": "明天要做课程展示，我还没有准备好。"
+      }
+    ],
+    "script": "我现在有点乱，你能帮我一起排一下今晚的顺序吗？",
+    "focus": "你能帮我一起排一下今晚的顺序吗？",
+    "intention": "希望一起安排准备顺序",
+    "design_label": "COLLABORATE"
+  },
+  {
+    "id": "cn-07",
+    "actor": 2,
+    "condition": "后半句放轻",
+    "history": [
+      {
+        "role": "user",
+        "content": "我换了个校区，身边都是陌生人。"
+      }
+    ],
+    "script": "刚才路过以前常去的食堂，我突然特别想念以前的朋友。",
+    "focus": "我突然特别想念以前的朋友。",
+    "intention": "希望有人理解想念朋友",
+    "design_label": "REFLECT"
+  },
+  {
+    "id": "cn-08",
+    "actor": 2,
+    "condition": "后半句出画，保留声音",
+    "history": [
+      {
+        "role": "user",
+        "content": "实习的时候，带我的学姐说我进步挺大。"
+      }
+    ],
+    "script": "我说了谢谢，回去想想，又总觉得哪里不对。",
+    "focus": "又总觉得哪里不对。",
+    "intention": "想多谈谈这句话带来的感受",
+    "design_label": "CLARIFY"
+  },
+  {
+    "id": "cn-09",
+    "actor": 3,
+    "condition": "正常",
+    "history": [
+      {
+        "role": "user",
+        "content": "我想找导师谈谈最近的进度。"
+      }
+    ],
+    "script": "我怕说得太乱，可以一起把第一句话写出来吗？",
+    "focus": "可以一起把第一句话写出来吗？",
+    "intention": "希望一起准备第一句话",
+    "design_label": "COLLABORATE"
+  },
+  {
+    "id": "cn-10",
+    "actor": 3,
+    "condition": "句前停顿约 1.2 秒",
+    "history": [
+      {
+        "role": "user",
+        "content": "我一直在为这次比赛练习。"
+      }
+    ],
+    "script": "差了一分就能进决赛，我真的很失落，想找人说说。",
+    "focus": "我真的很失落，想找人说说。",
+    "intention": "希望有人听见失落",
+    "design_label": "REFLECT"
+  },
+  {
+    "id": "cn-11",
+    "actor": 3,
+    "condition": "后半句放轻",
+    "history": [
+      {
+        "role": "user",
+        "content": "上周我搬出了宿舍，终于有自己的空间了。"
+      }
+    ],
+    "script": "本来该松口气的，可现在，我也不知道怎么说。",
+    "focus": "我也不知道怎么说。",
+    "intention": "想梳理搬离后的复杂体验",
+    "design_label": "CLARIFY"
+  },
+  {
+    "id": "cn-12",
+    "actor": 3,
+    "condition": "后半句出画，保留声音",
+    "history": [
+      {
+        "role": "user",
+        "content": "我答应了两个小组的任务，时间撞了。"
+      }
+    ],
+    "script": "我想和一个组商量换时间，能帮我想个办法吗？",
+    "focus": "能帮我想个办法吗？",
+    "intention": "想一起讨论怎样协商时间",
+    "design_label": "COLLABORATE"
+  }
+]

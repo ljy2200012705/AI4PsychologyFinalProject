@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "media": "../../../../../data/chinese_lips/holdout/media/019_24_F_LY_085.mp4",
+  "mode": "offline",
+  "timing_origin": null,
+  "turns": [
+    {
+      "turn_id": "turn-0001",
+      "ready_ms": null,
+      "endpoint_to_record_ms": 727.7,
+      "processing_ms": 727.2
+    }
+  ],
+  "video_enabled": true,
+  "audio_blocks": 522,
+  "interrupted": false,
+  "input_through_us": 10432000,
+  "stopped_at_cutoff": false,
+  "endpoint_policy": "adaptive",
+  "acoustics": "refined",
+  "vision_mode": "adaptive"
+}

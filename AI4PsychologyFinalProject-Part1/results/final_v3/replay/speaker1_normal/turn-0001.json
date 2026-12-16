@@ -1,0 +1,284 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../data/acceptance/media/speaker1_normal.mp4",
+  "trigger": "silence",
+  "vad_intervals_ms": [
+    [
+      740,
+      2960
+    ],
+    [
+      3520,
+      5760
+    ]
+  ],
+  "decision_ms": 7360,
+  "speech_end_vad_ms": 5760,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "predicted_end",
+    "checks": [
+      {
+        "speech_end_ms": 5760,
+        "input_through_us": 7360000,
+        "audio_through_us": 6016000,
+        "probability": 0.9777120351791382,
+        "threshold": 0.5,
+        "visual_hesitation": false
+      }
+    ],
+    "resumed_pauses": [
+      {
+        "start_ms": 2944,
+        "end_ms": 3552,
+        "duration_ms": 608
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 5952000,
+    "speech_intervals_ms": [
+      [
+        800,
+        2944
+      ],
+      [
+        3552,
+        5760
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 740,
+        "end_ms": 2960,
+        "rms_dbfs": -19.95,
+        "k_weighted_dbfs": -19.53,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3520,
+        "end_ms": 5760,
+        "rms_dbfs": -19.98,
+        "k_weighted_dbfs": -19.56,
+        "compared_to_ms": [
+          740,
+          2960
+        ],
+        "change_db": -0.03,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 7360000,
+    "alignment_audio_through_us": 5952000,
+    "vision_through_us": 7360000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 5.364551023003926,
+  "clauses": [
+    {
+      "text": "我是怕这日子又要难过了。",
+      "start_ms": 770,
+      "end_ms": 2944,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.9845,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 215
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.53,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          740,
+          2960
+        ],
+        "overlap_ms": 2174,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 2174,
+        "chars_per_sec": 5.06,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.99
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 22,
+        "usable_frames": 22,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 2.68,
+        "peak_pitch_delta_deg": 4.8,
+        "peak_gaze_down_delta": 0.1,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "我是怕这日子又要难过了。",
+      "start_ms": 3552,
+      "end_ms": 5795,
+      "pause_before_ms": 608,
+      "pause_before": {
+        "start_ms": 2944,
+        "end_ms": 3552
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.9607,
+        "change_pct": -2.4,
+        "trend": "similar",
+        "voiced_frames": 220
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.56,
+        "change_db": -0.03,
+        "trend": "similar",
+        "compared_to_ms": [
+          740,
+          2960
+        ],
+        "window_ms": [
+          3520,
+          5760
+        ],
+        "overlap_ms": 2208,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 2243,
+        "chars_per_sec": 4.9,
+        "baseline_chars_per_sec": 5.06,
+        "rate_change_pct": -3.2,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 22,
+        "usable_frames": 22,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": 2.72,
+        "peak_pitch_delta_deg": 4.8,
+        "peak_gaze_down_delta": 0.144,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              2944,
+              3552
+            ],
+            "detail": "句前停顿 608 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "predicted_end",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3552,
+          5795
+        ],
+        "text": "我是怕这日子又要难过了。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“我是怕这日子又要难过了。”）：句前停顿 608 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 2,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

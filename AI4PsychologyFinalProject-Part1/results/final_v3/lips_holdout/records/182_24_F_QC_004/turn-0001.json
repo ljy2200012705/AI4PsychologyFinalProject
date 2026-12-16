@@ -1,0 +1,555 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/182_24_F_QC_004.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      240,
+      2920
+    ],
+    [
+      3060,
+      5740
+    ],
+    [
+      5820,
+      5840
+    ],
+    [
+      6240,
+      7080
+    ],
+    [
+      7100,
+      7120
+    ],
+    [
+      7420,
+      8020
+    ],
+    [
+      8100,
+      8120
+    ],
+    [
+      8160,
+      8240
+    ],
+    [
+      8340,
+      9080
+    ],
+    [
+      9220,
+      10800
+    ]
+  ],
+  "decision_ms": 10816,
+  "speech_end_vad_ms": 10800,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 5932,
+        "end_ms": 6252,
+        "duration_ms": 320
+      },
+      {
+        "start_ms": 7116,
+        "end_ms": 7436,
+        "duration_ms": 320
+      },
+      {
+        "start_ms": 8076,
+        "end_ms": 8364,
+        "duration_ms": 288
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 10816000,
+    "speech_intervals_ms": [
+      [
+        300,
+        3020
+      ],
+      [
+        3084,
+        5932
+      ],
+      [
+        6252,
+        7116
+      ],
+      [
+        7436,
+        8076
+      ],
+      [
+        8364,
+        9100
+      ],
+      [
+        9228,
+        10816
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 240,
+        "end_ms": 2900,
+        "rms_dbfs": -16.58,
+        "k_weighted_dbfs": -17.69,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3200,
+        "end_ms": 5720,
+        "rms_dbfs": -16.61,
+        "k_weighted_dbfs": -17.96,
+        "compared_to_ms": [
+          240,
+          2900
+        ],
+        "change_db": -0.26,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 6280,
+        "end_ms": 7000,
+        "rms_dbfs": -16.66,
+        "k_weighted_dbfs": -16.75,
+        "compared_to_ms": [
+          3200,
+          5720
+        ],
+        "change_db": 1.21,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 7420,
+        "end_ms": 8000,
+        "rms_dbfs": -14.8,
+        "k_weighted_dbfs": -16.47,
+        "compared_to_ms": [
+          6280,
+          7000
+        ],
+        "change_db": 0.28,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 8360,
+        "end_ms": 10660,
+        "rms_dbfs": -17.69,
+        "k_weighted_dbfs": -18.65,
+        "compared_to_ms": [
+          7420,
+          8000
+        ],
+        "change_db": -2.18,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 10816000,
+    "alignment_audio_through_us": 10816000,
+    "vision_through_us": 10733334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -6.05034699215321,
+  "clauses": [
+    {
+      "text": "汽车制造是一个复杂的工程项目，",
+      "start_ms": 270,
+      "end_ms": 3330,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.9303,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 296
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.69,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          240,
+          2900
+        ],
+        "overlap_ms": 2630,
+        "overlap_ratio": 0.86,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 14,
+        "duration_ms": 3060,
+        "chars_per_sec": 4.58,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 31,
+        "usable_frames": 31,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -6.04,
+        "peak_pitch_delta_deg": 2.0,
+        "peak_gaze_down_delta": 0.389,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "涉及到多个工艺和技术的整合。",
+      "start_ms": 3330,
+      "end_ms": 5932,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.8531,
+        "change_pct": -8.3,
+        "trend": "similar",
+        "voiced_frames": 261
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.96,
+        "change_db": -0.26,
+        "trend": "similar",
+        "compared_to_ms": [
+          240,
+          2900
+        ],
+        "window_ms": [
+          3200,
+          5720
+        ],
+        "overlap_ms": 2390,
+        "overlap_ratio": 0.92,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2602,
+        "chars_per_sec": 5.0,
+        "baseline_chars_per_sec": 4.58,
+        "rate_change_pct": 9.2,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 26,
+        "usable_frames": 26,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -6.03,
+        "peak_pitch_delta_deg": 2.5,
+        "peak_gaze_down_delta": 0.383,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "通常来讲",
+      "start_ms": 6252,
+      "end_ms": 7116,
+      "pause_before_ms": 320,
+      "pause_before": {
+        "start_ms": 5932,
+        "end_ms": 6252
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 1.1894,
+        "change_pct": 39.4,
+        "trend": "louder",
+        "voiced_frames": 86
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.75,
+        "change_db": 1.21,
+        "trend": "similar",
+        "compared_to_ms": [
+          3200,
+          5720
+        ],
+        "window_ms": [
+          6280,
+          7000
+        ],
+        "overlap_ms": 720,
+        "overlap_ratio": 0.83,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 864,
+        "chars_per_sec": 4.63,
+        "baseline_chars_per_sec": 4.79,
+        "rate_change_pct": -3.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 9,
+        "usable_frames": 9,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -6.03,
+        "peak_pitch_delta_deg": 0.3,
+        "peak_gaze_down_delta": -0.003,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              5932,
+              6252
+            ],
+            "detail": "句前停顿 320 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "冲压、焊接、涂装和总装。",
+      "start_ms": 7436,
+      "end_ms": 10575,
+      "pause_before_ms": 320,
+      "pause_before": {
+        "start_ms": 7116,
+        "end_ms": 7436
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.7183,
+        "change_pct": -39.6,
+        "trend": "quieter",
+        "voiced_frames": 272
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.65,
+        "change_db": -2.18,
+        "trend": "similar",
+        "compared_to_ms": [
+          7420,
+          8000
+        ],
+        "window_ms": [
+          8360,
+          10660
+        ],
+        "overlap_ms": 2215,
+        "overlap_ratio": 0.71,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 9,
+        "duration_ms": 3139,
+        "chars_per_sec": 2.87,
+        "baseline_chars_per_sec": 4.63,
+        "rate_change_pct": -38.0,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.87
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 31,
+        "usable_frames": 31,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -6.08,
+        "peak_pitch_delta_deg": 3.4,
+        "peak_gaze_down_delta": 0.394,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause",
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "slower"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              7116,
+              7436
+            ],
+            "detail": "句前停顿 320 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              7436,
+              10575
+            ],
+            "detail": "语速放缓（2.87 字/秒，-38.0%）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s03",
+      "turn-0001-s04"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          6252,
+          7116
+        ],
+        "text": "通常来讲",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“通常来讲”）：句前停顿 320 ms"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          7436,
+          10575
+        ],
+        "text": "冲压、焊接、涂装和总装。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“冲压、焊接、涂装和总装。”）：句前停顿 320 ms；语速放缓（2.87 字/秒，-38.0%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

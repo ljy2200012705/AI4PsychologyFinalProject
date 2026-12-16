@@ -1,0 +1,592 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/197_29_M_RWLS_052.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      60,
+      1880
+    ],
+    [
+      1920,
+      2380
+    ],
+    [
+      2400,
+      3000
+    ],
+    [
+      3400,
+      5680
+    ],
+    [
+      5740,
+      7120
+    ],
+    [
+      7360,
+      7400
+    ],
+    [
+      7560,
+      8860
+    ],
+    [
+      8940,
+      9240
+    ],
+    [
+      9380,
+      9700
+    ],
+    [
+      9780,
+      10920
+    ],
+    [
+      11000,
+      11680
+    ],
+    [
+      11720,
+      13900
+    ]
+  ],
+  "decision_ms": 14016,
+  "speech_end_vad_ms": 13900,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 3104,
+        "end_ms": 3424,
+        "duration_ms": 320
+      },
+      {
+        "start_ms": 7232,
+        "end_ms": 7584,
+        "duration_ms": 352
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 14016000,
+    "speech_intervals_ms": [
+      [
+        128,
+        3104
+      ],
+      [
+        3424,
+        7232
+      ],
+      [
+        7584,
+        9312
+      ],
+      [
+        9376,
+        10944
+      ],
+      [
+        11008,
+        13984
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 80,
+        "end_ms": 2980,
+        "rms_dbfs": -17.13,
+        "k_weighted_dbfs": -17.91,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3420,
+        "end_ms": 7100,
+        "rms_dbfs": -17.28,
+        "k_weighted_dbfs": -17.9,
+        "compared_to_ms": [
+          80,
+          2980
+        ],
+        "change_db": 0.01,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 7580,
+        "end_ms": 9200,
+        "rms_dbfs": -16.4,
+        "k_weighted_dbfs": -17.97,
+        "compared_to_ms": [
+          3420,
+          7100
+        ],
+        "change_db": -0.07,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03",
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 9400,
+        "end_ms": 13860,
+        "rms_dbfs": -16.6,
+        "k_weighted_dbfs": -18.28,
+        "compared_to_ms": [
+          7580,
+          9200
+        ],
+        "change_db": -0.31,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04",
+          "turn-0001-s05"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 14016000,
+    "alignment_audio_through_us": 14016000,
+    "vision_through_us": 13933334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -7.533778672003786,
+  "clauses": [
+    {
+      "text": "社区活动在端午节中也扮演着重要角色。",
+      "start_ms": 130,
+      "end_ms": 3104,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.7608,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 298
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.91,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          80,
+          2980
+        ],
+        "overlap_ms": 2850,
+        "overlap_ratio": 0.96,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 17,
+        "duration_ms": 2974,
+        "chars_per_sec": 5.72,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 30,
+        "usable_frames": 30,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -8.83,
+        "peak_pitch_delta_deg": 5.2,
+        "peak_gaze_down_delta": 0.057,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "各地的社区会组织、龙舟竞赛、包粽子等比赛活动，",
+      "start_ms": 3424,
+      "end_ms": 7232,
+      "pause_before_ms": 320,
+      "pause_before": {
+        "start_ms": 3104,
+        "end_ms": 3424
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.6995,
+        "change_pct": -8.1,
+        "trend": "similar",
+        "voiced_frames": 381
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.9,
+        "change_db": 0.01,
+        "trend": "similar",
+        "compared_to_ms": [
+          80,
+          2980
+        ],
+        "window_ms": [
+          3420,
+          7100
+        ],
+        "overlap_ms": 3676,
+        "overlap_ratio": 0.97,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 20,
+        "duration_ms": 3808,
+        "chars_per_sec": 5.25,
+        "baseline_chars_per_sec": 5.72,
+        "rate_change_pct": -8.2,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 38,
+        "usable_frames": 38,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -9.23,
+        "peak_pitch_delta_deg": 4.4,
+        "peak_gaze_down_delta": 0.374,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              3104,
+              3424
+            ],
+            "detail": "句前停顿 320 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "居民们积极参与，",
+      "start_ms": 7584,
+      "end_ms": 8950,
+      "pause_before_ms": 352,
+      "pause_before": {
+        "start_ms": 7232,
+        "end_ms": 7584
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.8188,
+        "change_pct": 17.1,
+        "trend": "similar",
+        "voiced_frames": 136
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.97,
+        "change_db": -0.07,
+        "trend": "similar",
+        "compared_to_ms": [
+          3420,
+          7100
+        ],
+        "window_ms": [
+          7580,
+          9200
+        ],
+        "overlap_ms": 1366,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1366,
+        "chars_per_sec": 5.12,
+        "baseline_chars_per_sec": 5.48,
+        "rate_change_pct": -6.6,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 14,
+        "usable_frames": 14,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -10.08,
+        "peak_pitch_delta_deg": -0.0,
+        "peak_gaze_down_delta": 0.047,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              7232,
+              7584
+            ],
+            "detail": "句前停顿 352 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "自既增添了节日的热闹气氛，",
+      "start_ms": 8950,
+      "end_ms": 11670,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.835,
+        "change_pct": 2.0,
+        "trend": "similar",
+        "voiced_frames": 260
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.28,
+        "change_db": -0.31,
+        "trend": "similar",
+        "compared_to_ms": [
+          7580,
+          9200
+        ],
+        "window_ms": [
+          9400,
+          13860
+        ],
+        "overlap_ms": 2270,
+        "overlap_ratio": 0.83,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 12,
+        "duration_ms": 2720,
+        "chars_per_sec": 4.41,
+        "baseline_chars_per_sec": 5.25,
+        "rate_change_pct": -16.0,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.95
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 27,
+        "usable_frames": 27,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -10.11,
+        "peak_pitch_delta_deg": 4.7,
+        "peak_gaze_down_delta": 0.089,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "也促进了社区的和谐与团结。",
+      "start_ms": 11670,
+      "end_ms": 13885,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 0.5841,
+        "change_pct": -30.0,
+        "trend": "quieter",
+        "voiced_frames": 222
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.28,
+        "change_db": -0.31,
+        "trend": "similar",
+        "compared_to_ms": [
+          7580,
+          9200
+        ],
+        "window_ms": [
+          9400,
+          13860
+        ],
+        "overlap_ms": 2190,
+        "overlap_ratio": 0.99,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 12,
+        "duration_ms": 2215,
+        "chars_per_sec": 5.42,
+        "baseline_chars_per_sec": 5.19,
+        "rate_change_pct": 4.4,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 22,
+        "usable_frames": 22,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -8.9,
+        "peak_pitch_delta_deg": 4.6,
+        "peak_gaze_down_delta": 0.21,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3424,
+          7232
+        ],
+        "text": "各地的社区会组织、龙舟竞赛、包粽子等比赛活动，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“各地的社区会组织、龙舟竞赛、包粽子等比赛活动，”）：句前停顿 320 ms"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          7584,
+          8950
+        ],
+        "text": "居民们积极参与，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“居民们积极参与，”）：句前停顿 352 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 5,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.4,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "reference": "data/magicdata_ramc/holds.json",
+  "policies": {
+    "legacy": {
+      "matched": 127,
+      "recordings": 180,
+      "turns": 181,
+      "reference_holds": 180,
+      "reported_gaps": 385,
+      "reported_gaps_matching_any_hold": 127,
+      "only_subthreshold_vad_gaps": 15,
+      "boundary_or_overlap_error": 37,
+      "endpoint_split": 1
+    },
+    "refined": {
+      "webrtc_fallback_turns": 0,
+      "matched": 167,
+      "recordings": 180,
+      "turns": 181,
+      "reference_holds": 180,
+      "reported_gaps": 333,
+      "reported_gaps_matching_any_hold": 167,
+      "boundary_or_overlap_error": 8,
+      "only_subthreshold_vad_gaps": 2,
+      "endpoint_split": 1,
+      "no_vad_gap_overlap": 2
+    }
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/197_29_M_RWLS_005.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      100,
+      1180
+    ],
+    [
+      1200,
+      2720
+    ],
+    [
+      3200,
+      4080
+    ],
+    [
+      4120,
+      4140
+    ],
+    [
+      4160,
+      4940
+    ],
+    [
+      5940,
+      6420
+    ],
+    [
+      6500,
+      7300
+    ],
+    [
+      7640,
+      10680
+    ]
+  ],
+  "decision_ms": 10880,
+  "speech_end_vad_ms": 10680,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 2784,
+        "end_ms": 3200,
+        "duration_ms": 416
+      },
+      {
+        "start_ms": 4992,
+        "end_ms": 5952,
+        "duration_ms": 960
+      },
+      {
+        "start_ms": 7360,
+        "end_ms": 7648,
+        "duration_ms": 288
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 10880000,
+    "speech_intervals_ms": [
+      [
+        160,
+        2784
+      ],
+      [
+        3200,
+        4992
+      ],
+      [
+        5952,
+        7360
+      ],
+      [
+        7648,
+        10784
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 140,
+        "end_ms": 2720,
+        "rms_dbfs": -20.36,
+        "k_weighted_dbfs": -21.54,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3200,
+        "end_ms": 4900,
+        "rms_dbfs": -23.03,
+        "k_weighted_dbfs": -23.71,
+        "compared_to_ms": [
+          140,
+          2720
+        ],
+        "change_db": -2.17,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 5940,
+        "end_ms": 7300,
+        "rms_dbfs": -19.29,
+        "k_weighted_dbfs": -20.45,
+        "compared_to_ms": [
+          3200,
+          4900
+        ],
+        "change_db": 3.26,
+        "trend": "louder",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 7660,
+        "end_ms": 10680,
+        "rms_dbfs": -22.13,
+        "k_weighted_dbfs": -24.23,
+        "compared_to_ms": [
+          5940,
+          7300
+        ],
+        "change_db": -3.79,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 10880000,
+    "alignment_audio_through_us": 10880000,
+    "vision_through_us": 10700000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -7.564721750220073,
+  "clauses": [
+    {
+      "text": "下面我将从端午节的起源与历史、",
+      "start_ms": 150,
+      "end_ms": 2784,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.6215,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 263
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.54,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          140,
+          2720
+        ],
+        "overlap_ms": 2570,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 14,
+        "duration_ms": 2634,
+        "chars_per_sec": 5.32,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 26,
+        "usable_frames": 26,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -9.01,
+        "peak_pitch_delta_deg": 4.9,
+        "peak_gaze_down_delta": 0.278,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "文化意义、风俗习惯",
+      "start_ms": 3200,
+      "end_ms": 4992,
+      "pause_before_ms": 416,
+      "pause_before": {
+        "start_ms": 2784,
+        "end_ms": 3200
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.4554,
+        "change_pct": -26.7,
+        "trend": "quieter",
+        "voiced_frames": 180
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -23.71,
+        "change_db": -2.17,
+        "trend": "similar",
+        "compared_to_ms": [
+          140,
+          2720
+        ],
+        "window_ms": [
+          3200,
+          4900
+        ],
+        "overlap_ms": 1700,
+        "overlap_ratio": 0.95,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 8,
+        "duration_ms": 1792,
+        "chars_per_sec": 4.46,
+        "baseline_chars_per_sec": 5.32,
+        "rate_change_pct": -16.2,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 18,
+        "usable_frames": 18,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -7.57,
+        "peak_pitch_delta_deg": 0.8,
+        "peak_gaze_down_delta": 0.111,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              2784,
+              3200
+            ],
+            "detail": "句前停顿 416 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "以及在社会传承与创新这四个方面进行详细的介绍。",
+      "start_ms": 5952,
+      "end_ms": 10705,
+      "pause_before_ms": 960,
+      "pause_before": {
+        "start_ms": 4992,
+        "end_ms": 5952
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.4797,
+        "change_pct": 5.3,
+        "trend": "similar",
+        "voiced_frames": 447
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -24.23,
+        "change_db": -3.79,
+        "trend": "quieter",
+        "compared_to_ms": [
+          5940,
+          7300
+        ],
+        "window_ms": [
+          7660,
+          10680
+        ],
+        "overlap_ms": 3020,
+        "overlap_ratio": 0.64,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 22,
+        "duration_ms": 4753,
+        "chars_per_sec": 4.63,
+        "baseline_chars_per_sec": 4.89,
+        "rate_change_pct": -5.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.94
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 48,
+        "usable_frames": 48,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -7.73,
+        "peak_pitch_delta_deg": 2.1,
+        "peak_gaze_down_delta": 0.06,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause",
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "pause",
+          "quieter"
+        ],
+        "cooccurrence": "multimodal_withdrawal_cluster",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              4992,
+              5952
+            ],
+            "detail": "句前停顿 960 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              7660,
+              10680
+            ],
+            "detail": "相对前窗音量变轻（-3.79 dB）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [
+      {
+        "segment_id": "turn-0001-s03",
+        "text": "以及在社会传承与创新这四个方面进行详细的介绍。",
+        "pattern": "multimodal_withdrawal_cluster",
+        "dimensions": [
+          "pause",
+          "quieter"
+        ],
+        "cues": [
+          "hesitation_pause",
+          "voice_quieter"
+        ]
+      }
+    ],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3200,
+          4992
+        ],
+        "text": "文化意义、风俗习惯",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“文化意义、风俗习惯”）：句前停顿 416 ms"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          5952,
+          10705
+        ],
+        "text": "以及在社会传承与创新这四个方面进行详细的介绍。",
+        "cooccurrence": "multimodal_withdrawal_cluster",
+        "summary": "turn-0001-s03（“以及在社会传承与创新这四个方面进行详细的介绍。”）：句前停顿 960 ms；相对前窗音量变轻（-3.79 dB）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.67,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 1,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

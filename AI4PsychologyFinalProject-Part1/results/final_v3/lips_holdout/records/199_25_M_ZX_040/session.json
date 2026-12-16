@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "media": "../../../../../data/chinese_lips/holdout/media/199_25_M_ZX_040.mp4",
+  "mode": "offline",
+  "timing_origin": null,
+  "turns": [
+    {
+      "turn_id": "turn-0001",
+      "ready_ms": null,
+      "endpoint_to_record_ms": 525.8,
+      "processing_ms": 525.6
+    }
+  ],
+  "video_enabled": true,
+  "audio_blocks": 477,
+  "interrupted": false,
+  "input_through_us": 9536000,
+  "stopped_at_cutoff": false,
+  "endpoint_policy": "adaptive",
+  "acoustics": "refined",
+  "vision_mode": "adaptive"
+}

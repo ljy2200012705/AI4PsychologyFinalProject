@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "media": "../../../../../data/chinese_lips/holdout/media/197_29_M_RWLS_052.mp4",
+  "mode": "offline",
+  "timing_origin": null,
+  "turns": [
+    {
+      "turn_id": "turn-0001",
+      "ready_ms": null,
+      "endpoint_to_record_ms": 787.0,
+      "processing_ms": 786.7
+    }
+  ],
+  "video_enabled": true,
+  "audio_blocks": 701,
+  "interrupted": false,
+  "input_through_us": 14016000,
+  "stopped_at_cutoff": false,
+  "endpoint_policy": "adaptive",
+  "acoustics": "refined",
+  "vision_mode": "adaptive"
+}

@@ -1,0 +1,383 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../data/emodialogcn_demo/left_middle.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      0,
+      60
+    ],
+    [
+      1220,
+      1540
+    ],
+    [
+      1580,
+      2420
+    ],
+    [
+      2440,
+      2480
+    ],
+    [
+      2640,
+      3500
+    ],
+    [
+      3520,
+      3660
+    ],
+    [
+      3680,
+      4580
+    ],
+    [
+      4700,
+      5760
+    ],
+    [
+      5800,
+      5960
+    ],
+    [
+      6000,
+      6840
+    ]
+  ],
+  "decision_ms": 7232,
+  "speech_end_vad_ms": 6840,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": []
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 7040000,
+    "speech_intervals_ms": [
+      [
+        1248,
+        2496
+      ],
+      [
+        2656,
+        4640
+      ],
+      [
+        4704,
+        6880
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 1240,
+        "end_ms": 2320,
+        "rms_dbfs": -21.52,
+        "k_weighted_dbfs": -23.41,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2660,
+        "end_ms": 3420,
+        "rms_dbfs": -18.7,
+        "k_weighted_dbfs": -19.73,
+        "compared_to_ms": [
+          1240,
+          2320
+        ],
+        "change_db": 3.67,
+        "trend": "louder",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3700,
+        "end_ms": 6780,
+        "rms_dbfs": -17.08,
+        "k_weighted_dbfs": -18.66,
+        "compared_to_ms": [
+          2660,
+          3420
+        ],
+        "change_db": 1.07,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02",
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 7232000,
+    "alignment_audio_through_us": 7040000,
+    "vision_through_us": 7166667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -0.8171976926281792,
+  "clauses": [
+    {
+      "text": "每次都是说再等等，",
+      "start_ms": 1230,
+      "end_ms": 3630,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.5697,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 222
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -23.41,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          1240,
+          2320
+        ],
+        "overlap_ms": 1080,
+        "overlap_ratio": 0.45,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 8,
+        "duration_ms": 2400,
+        "chars_per_sec": 3.33,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.93
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 24,
+        "usable_frames": 24,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 2.24,
+        "peak_pitch_delta_deg": 0.1,
+        "peak_gaze_down_delta": 0.545,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "但结果就是大家一直在等，",
+      "start_ms": 3630,
+      "end_ms": 5950,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.7399,
+        "change_pct": 29.9,
+        "trend": "louder",
+        "voiced_frames": 225
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.66,
+        "change_db": 1.07,
+        "trend": "similar",
+        "compared_to_ms": [
+          2660,
+          3420
+        ],
+        "window_ms": [
+          3700,
+          6780
+        ],
+        "overlap_ms": 2250,
+        "overlap_ratio": 0.97,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 2320,
+        "chars_per_sec": 4.74,
+        "baseline_chars_per_sec": 3.33,
+        "rate_change_pct": 42.3,
+        "rate_trend": "faster",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 23,
+        "usable_frames": 23,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -0.38,
+        "peak_pitch_delta_deg": 1.5,
+        "peak_gaze_down_delta": 0.079,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_faster"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_faster",
+            "time_range_ms": [
+              3630,
+              5950
+            ],
+            "detail": "语速加快（4.74 字/秒，+42.3%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "没完没了。",
+      "start_ms": 5950,
+      "end_ms": 6835,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.9481,
+        "change_pct": 28.1,
+        "trend": "louder",
+        "voiced_frames": 89
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.66,
+        "change_db": 1.07,
+        "trend": "similar",
+        "compared_to_ms": [
+          2660,
+          3420
+        ],
+        "window_ms": [
+          3700,
+          6780
+        ],
+        "overlap_ms": 830,
+        "overlap_ratio": 0.94,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 885,
+        "chars_per_sec": 4.52,
+        "baseline_chars_per_sec": 4.04,
+        "rate_change_pct": 11.9,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 9,
+        "usable_frames": 9,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -0.82,
+        "peak_pitch_delta_deg": 2.8,
+        "peak_gaze_down_delta": -0.026,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3630,
+          5950
+        ],
+        "text": "但结果就是大家一直在等，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“但结果就是大家一直在等，”）：语速加快（4.74 字/秒，+42.3%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.33,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 0,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

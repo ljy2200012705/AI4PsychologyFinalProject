@@ -1,0 +1,25 @@
+﻿case_id,mode,category,window_ms,expected_state,predicted_state,cue_kind,correct,peak_pitch_delta_deg,peak_gaze_down_delta,down_duration_ms,reason,note
+chsims_0038_0015_neutral_1,legacy,neutral,160-1180,no_down_observed,no_down_observed,none,True,0.3,,0,,Initial neutral clause before downward shift
+chsims_0038_0015_subtle_down,legacy,subtle_head_and_gaze_down,2220-2890,down,no_down_observed,none,False,8.9,,0,,Subtle head+gaze down missed by legacy fixed baseline
+chsims_test7_deep_down,legacy,clear_head_down,58-3040,down,down,head_down,True,23.2,,540,,Clear head down near clause end
+chsims_0011_0017_neutral,legacy,neutral,320-2460,no_down_observed,no_down_observed,none,True,5.0,,0,,Steady frontal speaking
+chsims_aqgy4_unknown,legacy,unavailable_video,78-1170,unknown,unknown,unknown,True,,,0,multiple_faces,No valid frontal face available
+emodia_two_faces_unknown,legacy,multi_face_ambiguity,940-5500,unknown,unknown,unknown,True,,,0,multiple_faces,Two faces in frame must remain unknown
+emodia_left_60s_early,legacy,drift_resistance_neutral,1000-15000,no_down_observed,no_down_observed,none,True,2.3,,0,,60s continuous speaker early neutral
+emodia_left_60s_mid,legacy,drift_resistance_neutral,20000-40000,no_down_observed,no_down_observed,none,True,-0.5,,0,,60s continuous speaker mid after 3.5 deg drift
+emodia_left_60s_late,legacy,drift_resistance_neutral,40000-58000,no_down_observed,no_down_observed,none,True,-0.8,,0,,60s continuous speaker late neutral
+emodia_right_gaze_28s,legacy,sustained_gaze_down,1800-4000,down,no_down_observed,none,False,0.7,,0,,Sustained downward gaze (28.2-29.3s) with level head
+emodia_right_gaze_40s,legacy,sustained_gaze_down,1500-5500,down,no_down_observed,none,False,1.7,,0,,"Sustained downward gaze (40.5-41.1s, 42.4-43.2s)"
+emodia_right_gaze_52s,legacy,sustained_gaze_down,1800-6200,down,no_down_observed,none,False,3.2,,0,,"Sustained downward gaze (52.0-53.1s, 54.3-55.6s)"
+chsims_0038_0015_neutral_1,adaptive,neutral,160-1180,no_down_observed,no_down_observed,none,True,2.5,0.013,0,,Initial neutral clause before downward shift
+chsims_0038_0015_subtle_down,adaptive,subtle_head_and_gaze_down,2220-2890,down,down,head_and_gaze_down,True,11.3,0.685,557,,Subtle head+gaze down missed by legacy fixed baseline
+chsims_test7_deep_down,adaptive,clear_head_down,58-3040,down,down,head_down,True,23.4,0.544,540,,Clear head down near clause end
+chsims_0011_0017_neutral,adaptive,neutral,320-2460,no_down_observed,no_down_observed,none,True,5.1,0.058,0,,Steady frontal speaking
+chsims_aqgy4_unknown,adaptive,unavailable_video,78-1170,unknown,unknown,unknown,True,,,0,multiple_faces,No valid frontal face available
+emodia_two_faces_unknown,adaptive,multi_face_ambiguity,940-5500,unknown,unknown,unknown,True,,,0,multiple_faces,Two faces in frame must remain unknown
+emodia_left_60s_early,adaptive,drift_resistance_neutral,1000-15000,no_down_observed,no_down_observed,none,True,1.6,0.619,0,,60s continuous speaker early neutral
+emodia_left_60s_mid,adaptive,drift_resistance_neutral,20000-40000,no_down_observed,no_down_observed,none,True,3.7,0.567,0,,60s continuous speaker mid after 3.5 deg drift
+emodia_left_60s_late,adaptive,drift_resistance_neutral,40000-58000,no_down_observed,no_down_observed,none,True,5.0,0.531,0,,60s continuous speaker late neutral
+emodia_right_gaze_28s,adaptive,sustained_gaze_down,1800-4000,down,down,gaze_down,True,0.9,0.649,1200,,Sustained downward gaze (28.2-29.3s) with level head
+emodia_right_gaze_40s,adaptive,sustained_gaze_down,1500-5500,down,down,gaze_down,True,1.4,0.685,1500,,"Sustained downward gaze (40.5-41.1s, 42.4-43.2s)"
+emodia_right_gaze_52s,adaptive,sustained_gaze_down,1800-6200,down,down,gaze_down,True,3.0,0.668,2100,,"Sustained downward gaze (52.0-53.1s, 54.3-55.6s)"

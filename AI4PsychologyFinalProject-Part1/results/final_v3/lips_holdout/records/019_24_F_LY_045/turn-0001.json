@@ -1,0 +1,470 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/019_24_F_LY_045.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      100,
+      1780
+    ],
+    [
+      1960,
+      3020
+    ],
+    [
+      3180,
+      4040
+    ],
+    [
+      4060,
+      4880
+    ],
+    [
+      4940,
+      6080
+    ],
+    [
+      6160,
+      6320
+    ],
+    [
+      6660,
+      8060
+    ],
+    [
+      8100,
+      8300
+    ],
+    [
+      8340,
+      8560
+    ],
+    [
+      8580,
+      9380
+    ]
+  ],
+  "decision_ms": 9600,
+  "speech_end_vad_ms": 9380,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 6368,
+        "end_ms": 6656,
+        "duration_ms": 288
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 9600000,
+    "speech_intervals_ms": [
+      [
+        128,
+        1856
+      ],
+      [
+        1984,
+        3008
+      ],
+      [
+        3200,
+        6368
+      ],
+      [
+        6656,
+        9536
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 120,
+        "end_ms": 1680,
+        "rms_dbfs": -19.72,
+        "k_weighted_dbfs": -20.27,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 1960,
+        "end_ms": 2980,
+        "rms_dbfs": -16.26,
+        "k_weighted_dbfs": -18.01,
+        "compared_to_ms": [
+          120,
+          1680
+        ],
+        "change_db": 2.26,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3200,
+        "end_ms": 6060,
+        "rms_dbfs": -24.84,
+        "k_weighted_dbfs": -22.87,
+        "compared_to_ms": [
+          1960,
+          2980
+        ],
+        "change_db": -4.87,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 6660,
+        "end_ms": 9360,
+        "rms_dbfs": -24.05,
+        "k_weighted_dbfs": -23.27,
+        "compared_to_ms": [
+          3200,
+          6060
+        ],
+        "change_db": -0.4,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 9600000,
+    "alignment_audio_through_us": 9600000,
+    "vision_through_us": 9400000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 4.808190941746666,
+  "clauses": [
+    {
+      "text": "环境可行性分析主要包括环保措施和可行性。",
+      "start_ms": 130,
+      "end_ms": 4890,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.6512,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 444
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -22.87,
+        "change_db": -4.87,
+        "trend": "quieter",
+        "compared_to_ms": [
+          1960,
+          2980
+        ],
+        "window_ms": [
+          3200,
+          6060
+        ],
+        "overlap_ms": 1690,
+        "overlap_ratio": 0.36,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 19,
+        "duration_ms": 4760,
+        "chars_per_sec": 3.99,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.93
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 47,
+        "usable_frames": 47,
+        "ambiguous_frames": 0,
+        "coverage": 0.98,
+        "baseline_pitch_deg": 4.14,
+        "peak_pitch_delta_deg": 2.3,
+        "peak_gaze_down_delta": 0.113,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "quieter"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s01",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              3200,
+              6060
+            ],
+            "detail": "相对前窗音量变轻（-4.87 dB）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "可持续发展，",
+      "start_ms": 4890,
+      "end_ms": 6230,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.5316,
+        "change_pct": -18.4,
+        "trend": "similar",
+        "voiced_frames": 134
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -22.87,
+        "change_db": -4.87,
+        "trend": "quieter",
+        "compared_to_ms": [
+          1960,
+          2980
+        ],
+        "window_ms": [
+          3200,
+          6060
+        ],
+        "overlap_ms": 1170,
+        "overlap_ratio": 0.87,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 5,
+        "duration_ms": 1340,
+        "chars_per_sec": 3.73,
+        "baseline_chars_per_sec": 3.99,
+        "rate_change_pct": -6.5,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 14,
+        "usable_frames": 14,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 4.56,
+        "peak_pitch_delta_deg": 1.9,
+        "peak_gaze_down_delta": 0.094,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "quieter"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              3200,
+              6060
+            ],
+            "detail": "相对前窗音量变轻（-4.87 dB）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "通过评估限度对环境的影响。",
+      "start_ms": 6656,
+      "end_ms": 9325,
+      "pause_before_ms": 288,
+      "pause_before": {
+        "start_ms": 6368,
+        "end_ms": 6656
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.5006,
+        "change_pct": -5.8,
+        "trend": "similar",
+        "voiced_frames": 267
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -23.27,
+        "change_db": -0.4,
+        "trend": "similar",
+        "compared_to_ms": [
+          3200,
+          6060
+        ],
+        "window_ms": [
+          6660,
+          9360
+        ],
+        "overlap_ms": 2665,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 12,
+        "duration_ms": 2669,
+        "chars_per_sec": 4.5,
+        "baseline_chars_per_sec": 3.86,
+        "rate_change_pct": 16.6,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 27,
+        "usable_frames": 27,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 4.93,
+        "peak_pitch_delta_deg": 1.9,
+        "peak_gaze_down_delta": 0.315,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              6368,
+              6656
+            ],
+            "detail": "句前停顿 288 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s01",
+      "turn-0001-s02",
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s01",
+        "time_range_ms": [
+          130,
+          4890
+        ],
+        "text": "环境可行性分析主要包括环保措施和可行性。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s01（“环境可行性分析主要包括环保措施和可行性。”）：相对前窗音量变轻（-4.87 dB）"
+      },
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          4890,
+          6230
+        ],
+        "text": "可持续发展，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“可持续发展，”）：相对前窗音量变轻（-4.87 dB）"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          6656,
+          9325
+        ],
+        "text": "通过评估限度对环境的影响。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“通过评估限度对环境的影响。”）：句前停顿 288 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 3,
+      "nonverbal_coverage_ratio": 1.0,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 2,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

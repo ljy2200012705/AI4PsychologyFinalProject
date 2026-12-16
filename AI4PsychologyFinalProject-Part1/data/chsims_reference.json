@@ -1,0 +1,47 @@
+{
+  "provenance": "CH-SIMS v2.0 public clips; published text plus first-pass boundaries and visible motion marked from source waveform and frame strips",
+  "samples": [
+    {
+      "id": "aqgy4_0010_00025",
+      "media": "chsims/media/aqgy4_0010_00025.mp4",
+      "clauses": [{"text": "我最擅长演感情戏了", "start_ms": 78, "end_ms": 1170, "head": "unknown"}]
+    },
+    {
+      "id": "video_0011_0017",
+      "media": "chsims/media/video_0011_0017.mp4",
+      "clauses": [{"text": "我是怕这日子又要难过了", "start_ms": 320, "end_ms": 2460, "head": "no_down_observed"}]
+    },
+    {
+      "id": "video_0020_0006",
+      "media": "chsims/media/video_0020_0006.mp4",
+      "clauses": [
+        {"text": "没有选物理小组", "start_ms": 94, "end_ms": 1310},
+        {"text": "也可以参加物理竞赛嘛", "start_ms": 1900, "end_ms": 3290, "pause_before_ms": 590}
+      ]
+    },
+    {
+      "id": "video_0038_0015",
+      "media": "chsims/media/video_0038_0015.mp4",
+      "clauses": [
+        {"text": "你们那个电视台", "start_ms": 160, "end_ms": 1180, "head": "no_down_observed"},
+        {"text": "钱没发多少", "start_ms": 1330, "end_ms": 1850},
+        {"text": "整天就让你加班", "start_ms": 2220, "end_ms": 2890, "head": "down",
+         "head_events": [{"start_ms": 2220, "end_ms": 2660}]}
+      ]
+    },
+    {
+      "id": "video_0038_0034",
+      "media": "chsims/media/video_0038_0034.mp4",
+      "clauses": [
+        {"text": "主持人摔倒了", "start_ms": 296, "end_ms": 1250},
+        {"text": "很严重", "start_ms": 1530, "end_ms": 1900}
+      ]
+    },
+    {
+      "id": "video_0054_0062",
+      "media": "chsims/media/video_0054_0062.mp4",
+      "clauses": [{"text": "你们是变形记派来的吗", "start_ms": 158, "end_ms": 1830, "head": "no_down_observed"}]
+    }
+  ]
+}
+

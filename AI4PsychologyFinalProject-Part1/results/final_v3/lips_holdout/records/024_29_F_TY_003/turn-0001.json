@@ -1,0 +1,294 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/024_29_F_TY_003.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      60,
+      2500
+    ],
+    [
+      2580,
+      4020
+    ],
+    [
+      4040,
+      4440
+    ],
+    [
+      4560,
+      5780
+    ],
+    [
+      5860,
+      7320
+    ],
+    [
+      7340,
+      7780
+    ],
+    [
+      7800,
+      8500
+    ]
+  ],
+  "decision_ms": 8640,
+  "speech_end_vad_ms": 8500,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": []
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 8640000,
+    "speech_intervals_ms": [
+      [
+        96,
+        2528
+      ],
+      [
+        2592,
+        4480
+      ],
+      [
+        4576,
+        5824
+      ],
+      [
+        5856,
+        8576
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 60,
+        "end_ms": 2300,
+        "rms_dbfs": -15.45,
+        "k_weighted_dbfs": -16.35,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2600,
+        "end_ms": 4240,
+        "rms_dbfs": -15.14,
+        "k_weighted_dbfs": -17.03,
+        "compared_to_ms": [
+          60,
+          2300
+        ],
+        "change_db": -0.68,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 4580,
+        "end_ms": 5640,
+        "rms_dbfs": -16.38,
+        "k_weighted_dbfs": -17.85,
+        "compared_to_ms": [
+          2600,
+          4240
+        ],
+        "change_db": -0.82,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 5940,
+        "end_ms": 8480,
+        "rms_dbfs": -16.12,
+        "k_weighted_dbfs": -16.78,
+        "compared_to_ms": [
+          4580,
+          5640
+        ],
+        "change_db": 1.06,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 8640000,
+    "alignment_audio_through_us": 8640000,
+    "vision_through_us": 8600000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -4.989472084723691,
+  "clauses": [
+    {
+      "text": "这个十九世纪的宫廷游戏经历了巨大的变化，",
+      "start_ms": 130,
+      "end_ms": 4510,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.8481,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 428
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.35,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          60,
+          2300
+        ],
+        "overlap_ms": 2170,
+        "overlap_ratio": 0.5,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 19,
+        "duration_ms": 4380,
+        "chars_per_sec": 4.34,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 44,
+        "usable_frames": 44,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -4.7,
+        "peak_pitch_delta_deg": 3.3,
+        "peak_gaze_down_delta": 0.577,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "发展成如今普及世界五大洲的竞技体育运动。",
+      "start_ms": 4510,
+      "end_ms": 8485,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.7846,
+        "change_pct": -7.5,
+        "trend": "similar",
+        "voiced_frames": 388
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.78,
+        "change_db": 1.06,
+        "trend": "similar",
+        "compared_to_ms": [
+          4580,
+          5640
+        ],
+        "window_ms": [
+          5940,
+          8480
+        ],
+        "overlap_ms": 2540,
+        "overlap_ratio": 0.64,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 19,
+        "duration_ms": 3975,
+        "chars_per_sec": 4.78,
+        "baseline_chars_per_sec": 4.34,
+        "rate_change_pct": 10.1,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 39,
+        "usable_frames": 39,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -4.75,
+        "peak_pitch_delta_deg": 3.1,
+        "peak_gaze_down_delta": 0.562,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [],
+    "multimodal_clusters": [],
+    "observations": [],
+    "information_gain": {
+      "total_clauses": 2,
+      "clauses_with_nonverbal_cues": 0,
+      "nonverbal_coverage_ratio": 0.0,
+      "verifiable_cue_count": 0,
+      "cues_by_dimension": {
+        "pause": 0,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

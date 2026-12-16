@@ -1,0 +1,54 @@
+{
+  "provenance": "EmoDialogCN authors' public stereo demo. Windows marked from the original channel waveform and time-stamped picture strips, before inference. There are no independent transcripts for these windows.",
+  "source": "emodialogcn_demo/source.mp4",
+  "samples": [
+    {
+      "id": "right_early",
+      "channel": 1,
+      "source_start_ms": 5500,
+      "source_end_ms": 12550,
+      "clauses": [
+        {"start_ms": 1170, "end_ms": 1660, "head": "no_down_observed", "rms_dbfs": -28.51},
+        {"start_ms": 2280, "end_ms": 3580, "head": "no_down_observed", "pause_before_ms": 620, "rms_dbfs": -29.23},
+        {"start_ms": 3920, "end_ms": 4920, "head": "no_down_observed", "pause_before_ms": 340, "rms_dbfs": -27.03},
+        {"start_ms": 5620, "end_ms": 6820, "head": "no_down_observed", "pause_before_ms": 700, "rms_dbfs": -27.55}
+      ]
+    },
+    {
+      "id": "left_middle",
+      "channel": 0,
+      "source_start_ms": 23500,
+      "source_end_ms": 30700,
+      "clauses": [
+        {"start_ms": 1230, "end_ms": 2350, "head": "no_down_observed", "rms_dbfs": -21.79},
+        {"start_ms": 2640, "end_ms": 3410, "head": "no_down_observed", "rms_dbfs": -18.71, "loudness": "louder"},
+        {"start_ms": 3700, "end_ms": 4600, "head": "no_down_observed", "rms_dbfs": -19.54},
+        {"start_ms": 4710, "end_ms": 5770, "head": "no_down_observed", "rms_dbfs": -14.75, "loudness": "louder"},
+        {"start_ms": 6030, "end_ms": 6770, "head": "no_down_observed", "rms_dbfs": -18.42, "loudness": "quieter"}
+      ]
+    },
+    {
+      "id": "right_middle",
+      "channel": 1,
+      "source_start_ms": 30600,
+      "source_end_ms": 36700,
+      "clauses": [
+        {"start_ms": 940, "end_ms": 1740, "head": "no_down_observed", "rms_dbfs": -19.56},
+        {"start_ms": 2120, "end_ms": 2820, "head": "no_down_observed", "pause_before_ms": 380, "rms_dbfs": -20.53},
+        {"start_ms": 3340, "end_ms": 5500, "head": "no_down_observed", "pause_before_ms": 520, "rms_dbfs": -18.87}
+      ]
+    },
+    {
+      "id": "two_faces",
+      "channel": 1,
+      "keep_both_faces": true,
+      "source_start_ms": 30600,
+      "source_end_ms": 36700,
+      "clauses": [
+        {"start_ms": 940, "end_ms": 1740, "head": "unknown"},
+        {"start_ms": 2120, "end_ms": 2820, "head": "unknown"},
+        {"start_ms": 3340, "end_ms": 5500, "head": "unknown"}
+      ]
+    }
+  ]
+}

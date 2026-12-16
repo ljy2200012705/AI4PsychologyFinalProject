@@ -1,0 +1,576 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/041_28_F_RWLS_046.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      260,
+      720
+    ],
+    [
+      780,
+      820
+    ],
+    [
+      920,
+      2280
+    ],
+    [
+      2540,
+      5260
+    ],
+    [
+      5720,
+      6180
+    ],
+    [
+      6280,
+      6680
+    ],
+    [
+      6720,
+      7360
+    ],
+    [
+      7560,
+      8200
+    ],
+    [
+      8300,
+      9760
+    ]
+  ],
+  "decision_ms": 10048,
+  "speech_end_vad_ms": 9760,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 2336,
+        "end_ms": 2560,
+        "duration_ms": 224
+      },
+      {
+        "start_ms": 5312,
+        "end_ms": 5728,
+        "duration_ms": 416
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 9920000,
+    "speech_intervals_ms": [
+      [
+        288,
+        864
+      ],
+      [
+        896,
+        2336
+      ],
+      [
+        2560,
+        5312
+      ],
+      [
+        5728,
+        6208
+      ],
+      [
+        6304,
+        7392
+      ],
+      [
+        7584,
+        8256
+      ],
+      [
+        8320,
+        9824
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 920,
+        "end_ms": 2240,
+        "rms_dbfs": -18.34,
+        "k_weighted_dbfs": -18.5,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2540,
+        "end_ms": 5220,
+        "rms_dbfs": -21.34,
+        "k_weighted_dbfs": -20.85,
+        "compared_to_ms": [
+          920,
+          2240
+        ],
+        "change_db": -2.35,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 5740,
+        "end_ms": 7320,
+        "rms_dbfs": -18.84,
+        "k_weighted_dbfs": -19.39,
+        "compared_to_ms": [
+          2540,
+          5220
+        ],
+        "change_db": 1.46,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03",
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 7580,
+        "end_ms": 9740,
+        "rms_dbfs": -24.52,
+        "k_weighted_dbfs": -22.05,
+        "compared_to_ms": [
+          5740,
+          7320
+        ],
+        "change_db": -2.66,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 10048000,
+    "alignment_audio_through_us": 9920000,
+    "vision_through_us": 9933334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -1.4129227424254194,
+  "clauses": [
+    {
+      "text": "苗族有着多样的支系，",
+      "start_ms": 290,
+      "end_ms": 2336,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.7585,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 202
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.5,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          920,
+          2240
+        ],
+        "overlap_ms": 1320,
+        "overlap_ratio": 0.65,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 9,
+        "duration_ms": 2046,
+        "chars_per_sec": 4.4,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 21,
+        "usable_frames": 21,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -3.45,
+        "peak_pitch_delta_deg": 3.2,
+        "peak_gaze_down_delta": 0.057,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "每个支系都有其独特的文化表现。",
+      "start_ms": 2560,
+      "end_ms": 5312,
+      "pause_before_ms": 224,
+      "pause_before": {
+        "start_ms": 2336,
+        "end_ms": 2560
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.6827,
+        "change_pct": -10.0,
+        "trend": "similar",
+        "voiced_frames": 276
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.85,
+        "change_db": -2.35,
+        "trend": "similar",
+        "compared_to_ms": [
+          920,
+          2240
+        ],
+        "window_ms": [
+          2540,
+          5220
+        ],
+        "overlap_ms": 2660,
+        "overlap_ratio": 0.97,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 14,
+        "duration_ms": 2752,
+        "chars_per_sec": 5.09,
+        "baseline_chars_per_sec": 4.4,
+        "rate_change_pct": 15.7,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 28,
+        "usable_frames": 28,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -1.91,
+        "peak_pitch_delta_deg": 3.8,
+        "peak_gaze_down_delta": 0.358,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              2336,
+              2560
+            ],
+            "detail": "句前停顿 224 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "此外，",
+      "start_ms": 5728,
+      "end_ms": 6250,
+      "pause_before_ms": 416,
+      "pause_before": {
+        "start_ms": 5312,
+        "end_ms": 5728
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 1.0188,
+        "change_pct": 49.2,
+        "trend": "louder",
+        "voiced_frames": 48
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.39,
+        "change_db": 1.46,
+        "trend": "similar",
+        "compared_to_ms": [
+          2540,
+          5220
+        ],
+        "window_ms": [
+          5740,
+          7320
+        ],
+        "overlap_ms": 510,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 2,
+        "duration_ms": 522,
+        "chars_per_sec": 3.83,
+        "baseline_chars_per_sec": 4.75,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.92
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 5,
+        "usable_frames": 5,
+        "ambiguous_frames": 0,
+        "coverage": 0.83,
+        "baseline_pitch_deg": -1.3,
+        "peak_pitch_delta_deg": 2.1,
+        "peak_gaze_down_delta": 0.42,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              5312,
+              5728
+            ],
+            "detail": "句前停顿 416 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "还有苗族、侗族等其他少数民族。",
+      "start_ms": 6250,
+      "end_ms": 9755,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.494,
+        "change_pct": -51.5,
+        "trend": "quieter",
+        "voiced_frames": 320
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -22.05,
+        "change_db": -2.66,
+        "trend": "quieter",
+        "compared_to_ms": [
+          5740,
+          7320
+        ],
+        "window_ms": [
+          7580,
+          9740
+        ],
+        "overlap_ms": 2160,
+        "overlap_ratio": 0.62,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 3505,
+        "chars_per_sec": 3.71,
+        "baseline_chars_per_sec": 4.75,
+        "rate_change_pct": -21.9,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.91
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 35,
+        "usable_frames": 35,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -1.6,
+        "peak_pitch_delta_deg": 5.3,
+        "peak_gaze_down_delta": 0.342,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_quieter",
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "quieter",
+          "slower"
+        ],
+        "cooccurrence": "multimodal_withdrawal_cluster",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              7580,
+              9740
+            ],
+            "detail": "相对前窗音量变轻（-2.66 dB）",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              6250,
+              9755
+            ],
+            "detail": "语速放缓（3.71 字/秒，-21.9%）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03",
+      "turn-0001-s04"
+    ],
+    "multimodal_clusters": [
+      {
+        "segment_id": "turn-0001-s04",
+        "text": "还有苗族、侗族等其他少数民族。",
+        "pattern": "multimodal_withdrawal_cluster",
+        "dimensions": [
+          "quieter",
+          "slower"
+        ],
+        "cues": [
+          "voice_quieter",
+          "speech_slower"
+        ]
+      }
+    ],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          2560,
+          5312
+        ],
+        "text": "每个支系都有其独特的文化表现。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“每个支系都有其独特的文化表现。”）：句前停顿 224 ms"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          5728,
+          6250
+        ],
+        "text": "此外，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“此外，”）：句前停顿 416 ms"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          6250,
+          9755
+        ],
+        "text": "还有苗族、侗族等其他少数民族。",
+        "cooccurrence": "multimodal_withdrawal_cluster",
+        "summary": "turn-0001-s04（“还有苗族、侗族等其他少数民族。”）：相对前窗音量变轻（-2.66 dB）；语速放缓（3.71 字/秒，-21.9%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 3,
+      "nonverbal_coverage_ratio": 0.75,
+      "verifiable_cue_count": 4,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 1,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

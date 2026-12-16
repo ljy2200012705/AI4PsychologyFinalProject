@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": "Part3 · 助人策略与回复",
+      "path": "AI4PsychologyFinalProject-Part3"
+    }
+  ],
+  "settings": {
+    "git.openRepositoryInParentFolders": "always",
+    "terminal.integrated.cwd": "${workspaceFolder}",
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv"
+  }
+}

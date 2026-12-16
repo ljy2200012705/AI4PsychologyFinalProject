@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "media": "../../../../data/acceptance/media/speaker3_quieter.mp4",
+  "mode": "replay",
+  "timing_origin": "scheduled_media_pts_zero",
+  "turns": [
+    {
+      "turn_id": "turn-0001",
+      "ready_ms": 7087.0,
+      "endpoint_to_record_ms": 383.9,
+      "processing_ms": 383.0
+    }
+  ],
+  "video_enabled": true,
+  "audio_blocks": 365,
+  "interrupted": false,
+  "input_through_us": 7296000,
+  "stopped_at_cutoff": false,
+  "endpoint_policy": "adaptive",
+  "acoustics": "refined",
+  "vision_mode": "adaptive"
+}

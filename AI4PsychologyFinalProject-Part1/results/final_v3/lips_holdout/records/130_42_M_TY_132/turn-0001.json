@@ -1,0 +1,738 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/130_42_M_TY_132.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      200,
+      2240
+    ],
+    [
+      2720,
+      3300
+    ],
+    [
+      3940,
+      4800
+    ],
+    [
+      5280,
+      5320
+    ],
+    [
+      5380,
+      5600
+    ],
+    [
+      5780,
+      6480
+    ],
+    [
+      6500,
+      6520
+    ],
+    [
+      6540,
+      6580
+    ],
+    [
+      7640,
+      9000
+    ],
+    [
+      9120,
+      9800
+    ],
+    [
+      10080,
+      10360
+    ],
+    [
+      10580,
+      11220
+    ],
+    [
+      11240,
+      11380
+    ],
+    [
+      11420,
+      11540
+    ]
+  ],
+  "decision_ms": 11712,
+  "speech_end_vad_ms": 11540,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 2340,
+        "end_ms": 2756,
+        "duration_ms": 416
+      },
+      {
+        "start_ms": 3364,
+        "end_ms": 3940,
+        "duration_ms": 576
+      },
+      {
+        "start_ms": 4868,
+        "end_ms": 5412,
+        "duration_ms": 544
+      },
+      {
+        "start_ms": 6660,
+        "end_ms": 7652,
+        "duration_ms": 992
+      },
+      {
+        "start_ms": 9892,
+        "end_ms": 10116,
+        "duration_ms": 224
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 11712000,
+    "speech_intervals_ms": [
+      [
+        228,
+        2340
+      ],
+      [
+        2756,
+        3364
+      ],
+      [
+        3940,
+        4868
+      ],
+      [
+        5412,
+        5668
+      ],
+      [
+        5796,
+        6660
+      ],
+      [
+        7652,
+        9060
+      ],
+      [
+        9124,
+        9892
+      ],
+      [
+        10116,
+        10436
+      ],
+      [
+        10596,
+        11588
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 200,
+        "end_ms": 2240,
+        "rms_dbfs": -19.3,
+        "k_weighted_dbfs": -20.82,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2720,
+        "end_ms": 3260,
+        "rms_dbfs": -25.67,
+        "k_weighted_dbfs": -27.11,
+        "compared_to_ms": [
+          200,
+          2240
+        ],
+        "change_db": -6.29,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 3940,
+        "end_ms": 4760,
+        "rms_dbfs": -23.58,
+        "k_weighted_dbfs": -24.84,
+        "compared_to_ms": [
+          2720,
+          3260
+        ],
+        "change_db": 2.28,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 5780,
+        "end_ms": 6560,
+        "rms_dbfs": -27.95,
+        "k_weighted_dbfs": -23.89,
+        "compared_to_ms": [
+          3940,
+          4760
+        ],
+        "change_db": 0.94,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 7640,
+        "end_ms": 9780,
+        "rms_dbfs": -21.45,
+        "k_weighted_dbfs": -22.85,
+        "compared_to_ms": [
+          5780,
+          6560
+        ],
+        "change_db": 1.04,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s05"
+        ]
+      },
+      {
+        "start_ms": 10580,
+        "end_ms": 11500,
+        "rms_dbfs": -28.99,
+        "k_weighted_dbfs": -24.8,
+        "compared_to_ms": [
+          7640,
+          9780
+        ],
+        "change_db": -1.95,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s05"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 11712000,
+    "alignment_audio_through_us": 11712000,
+    "vision_through_us": 11666667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 5.934119058541462,
+  "clauses": [
+    {
+      "text": "根据腾空和入水的不同，",
+      "start_ms": 210,
+      "end_ms": 2340,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.5206,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 211
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.82,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          200,
+          2240
+        ],
+        "overlap_ms": 2030,
+        "overlap_ratio": 0.95,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 10,
+        "duration_ms": 2130,
+        "chars_per_sec": 4.69,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.99
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 21,
+        "usable_frames": 21,
+        "ambiguous_frames": 0,
+        "coverage": 0.95,
+        "baseline_pitch_deg": 5.32,
+        "peak_pitch_delta_deg": 2.1,
+        "peak_gaze_down_delta": 0.572,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "可分为",
+      "start_ms": 2756,
+      "end_ms": 3364,
+      "pause_before_ms": 416,
+      "pause_before": {
+        "start_ms": 2340,
+        "end_ms": 2756
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.6167,
+        "change_pct": 18.4,
+        "trend": "similar",
+        "voiced_frames": 61
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -27.11,
+        "change_db": -6.29,
+        "trend": "quieter",
+        "compared_to_ms": [
+          200,
+          2240
+        ],
+        "window_ms": [
+          2720,
+          3260
+        ],
+        "overlap_ms": 504,
+        "overlap_ratio": 0.83,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 3,
+        "duration_ms": 608,
+        "chars_per_sec": 4.93,
+        "baseline_chars_per_sec": 4.69,
+        "rate_change_pct": 5.1,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 6,
+        "usable_frames": 6,
+        "ambiguous_frames": 0,
+        "coverage": 0.86,
+        "baseline_pitch_deg": 5.77,
+        "peak_pitch_delta_deg": 0.2,
+        "peak_gaze_down_delta": 0.038,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause",
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "quieter"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              2340,
+              2756
+            ],
+            "detail": "句前停顿 416 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              2720,
+              3260
+            ],
+            "detail": "相对前窗音量变轻（-6.29 dB）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "平式入水",
+      "start_ms": 3940,
+      "end_ms": 4868,
+      "pause_before_ms": 576,
+      "pause_before": {
+        "start_ms": 3364,
+        "end_ms": 3940
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.5111,
+        "change_pct": -17.1,
+        "trend": "similar",
+        "voiced_frames": 93
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -24.84,
+        "change_db": 2.28,
+        "trend": "similar",
+        "compared_to_ms": [
+          2720,
+          3260
+        ],
+        "window_ms": [
+          3940,
+          4760
+        ],
+        "overlap_ms": 820,
+        "overlap_ratio": 0.88,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 928,
+        "chars_per_sec": 4.31,
+        "baseline_chars_per_sec": 4.81,
+        "rate_change_pct": -10.4,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 9,
+        "usable_frames": 9,
+        "ambiguous_frames": 0,
+        "coverage": 0.9,
+        "baseline_pitch_deg": 5.46,
+        "peak_pitch_delta_deg": 1.2,
+        "peak_gaze_down_delta": 0.597,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              3364,
+              3940
+            ],
+            "detail": "句前停顿 576 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "和动式入水。",
+      "start_ms": 5412,
+      "end_ms": 6660,
+      "pause_before_ms": 544,
+      "pause_before": {
+        "start_ms": 4868,
+        "end_ms": 5412
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.3076,
+        "change_pct": -39.8,
+        "trend": "quieter",
+        "voiced_frames": 111
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -23.89,
+        "change_db": 0.94,
+        "trend": "similar",
+        "compared_to_ms": [
+          3940,
+          4760
+        ],
+        "window_ms": [
+          5780,
+          6560
+        ],
+        "overlap_ms": 780,
+        "overlap_ratio": 0.62,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 5,
+        "duration_ms": 1248,
+        "chars_per_sec": 4.01,
+        "baseline_chars_per_sec": 4.69,
+        "rate_change_pct": -14.5,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.9
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 12,
+        "usable_frames": 12,
+        "ambiguous_frames": 0,
+        "coverage": 0.92,
+        "baseline_pitch_deg": 5.29,
+        "peak_pitch_delta_deg": 0.7,
+        "peak_gaze_down_delta": 0.024,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              4868,
+              5412
+            ],
+            "detail": "句前停顿 544 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "目前最常见的触发技术啊是抓台式触发。",
+      "start_ms": 7652,
+      "end_ms": 11555,
+      "pause_before_ms": 992,
+      "pause_before": {
+        "start_ms": 6660,
+        "end_ms": 7652
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 0.5286,
+        "change_pct": 71.8,
+        "trend": "louder",
+        "voiced_frames": 345
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -22.85,
+        "change_db": 1.04,
+        "trend": "similar",
+        "compared_to_ms": [
+          5780,
+          6560
+        ],
+        "window_ms": [
+          7640,
+          9780
+        ],
+        "overlap_ms": 2128,
+        "overlap_ratio": 0.55,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 17,
+        "duration_ms": 3903,
+        "chars_per_sec": 4.36,
+        "baseline_chars_per_sec": 4.5,
+        "rate_change_pct": -3.1,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.89
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 39,
+        "usable_frames": 39,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": 5.54,
+        "peak_pitch_delta_deg": 4.3,
+        "peak_gaze_down_delta": 0.621,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s05",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              6660,
+              7652
+            ],
+            "detail": "句前停顿 992 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03",
+      "turn-0001-s04",
+      "turn-0001-s05"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          2756,
+          3364
+        ],
+        "text": "可分为",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“可分为”）：句前停顿 416 ms；相对前窗音量变轻（-6.29 dB）"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          3940,
+          4868
+        ],
+        "text": "平式入水",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“平式入水”）：句前停顿 576 ms"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          5412,
+          6660
+        ],
+        "text": "和动式入水。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“和动式入水。”）：句前停顿 544 ms"
+      },
+      {
+        "segment_id": "turn-0001-s05",
+        "time_range_ms": [
+          7652,
+          11555
+        ],
+        "text": "目前最常见的触发技术啊是抓台式触发。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s05（“目前最常见的触发技术啊是抓台式触发。”）：句前停顿 992 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 5,
+      "clauses_with_nonverbal_cues": 4,
+      "nonverbal_coverage_ratio": 0.8,
+      "verifiable_cue_count": 5,
+      "cues_by_dimension": {
+        "pause": 4,
+        "loudness": 1,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

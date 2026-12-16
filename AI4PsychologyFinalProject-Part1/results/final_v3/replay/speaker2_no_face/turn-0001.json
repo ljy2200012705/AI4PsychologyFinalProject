@@ -1,0 +1,289 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../data/acceptance/media/speaker2_no_face.mp4",
+  "trigger": "silence",
+  "vad_intervals_ms": [
+    [
+      740,
+      1800
+    ],
+    [
+      2360,
+      3440
+    ]
+  ],
+  "decision_ms": 5120,
+  "speech_end_vad_ms": 3440,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "predicted_end",
+    "checks": [
+      {
+        "speech_end_ms": 3440,
+        "input_through_us": 5120000,
+        "audio_through_us": 3648000,
+        "probability": 0.9829913973808289,
+        "threshold": 0.5,
+        "visual_hesitation": false
+      }
+    ],
+    "resumed_pauses": [
+      {
+        "start_ms": 1792,
+        "end_ms": 2432,
+        "duration_ms": 640
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 3648000,
+    "speech_intervals_ms": [
+      [
+        800,
+        1792
+      ],
+      [
+        2432,
+        3424
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 740,
+        "end_ms": 1800,
+        "rms_dbfs": -18.46,
+        "k_weighted_dbfs": -17.89,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2380,
+        "end_ms": 3440,
+        "rms_dbfs": -18.49,
+        "k_weighted_dbfs": -17.9,
+        "compared_to_ms": [
+          740,
+          1800
+        ],
+        "change_db": -0.01,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 5120000,
+    "alignment_audio_through_us": 3648000,
+    "vision_through_us": 5120000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 8.380693133629151,
+  "clauses": [
+    {
+      "text": "主持人摔倒了。",
+      "start_ms": 750,
+      "end_ms": 1792,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.2857,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 100
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.89,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          740,
+          1800
+        ],
+        "overlap_ms": 1042,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 6,
+        "duration_ms": 1042,
+        "chars_per_sec": 5.76,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.95
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 10,
+        "usable_frames": 10,
+        "ambiguous_frames": 0,
+        "coverage": 0.91,
+        "baseline_pitch_deg": 4.51,
+        "peak_pitch_delta_deg": 8.9,
+        "peak_gaze_down_delta": 0.002,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "主持人摔倒了。",
+      "start_ms": 2432,
+      "end_ms": 3335,
+      "pause_before_ms": 640,
+      "pause_before": {
+        "start_ms": 1792,
+        "end_ms": 2432
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 1.3628,
+        "change_pct": 6.0,
+        "trend": "similar",
+        "voiced_frames": 90
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.9,
+        "change_db": -0.01,
+        "trend": "similar",
+        "compared_to_ms": [
+          740,
+          1800
+        ],
+        "window_ms": [
+          2380,
+          3440
+        ],
+        "overlap_ms": 903,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 6,
+        "duration_ms": 903,
+        "chars_per_sec": 6.64,
+        "baseline_chars_per_sec": 5.76,
+        "rate_change_pct": 15.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "unknown",
+        "cue_kind": "unknown",
+        "frames": 9,
+        "usable_frames": 0,
+        "ambiguous_frames": 0,
+        "coverage": 0.0,
+        "baseline_pitch_deg": 8.38,
+        "peak_pitch_delta_deg": null,
+        "peak_gaze_down_delta": null,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": "insufficient_visible_frames"
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": false
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              1792,
+              2432
+            ],
+            "detail": "句前停顿 640 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "predicted_end",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 0.5,
+      "unavailable_video_segments": [
+        {
+          "segment_id": "turn-0001-s02",
+          "reason": "insufficient_visible_frames"
+        }
+      ],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          2432,
+          3335
+        ],
+        "text": "主持人摔倒了。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“主持人摔倒了。”）：句前停顿 640 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 2,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

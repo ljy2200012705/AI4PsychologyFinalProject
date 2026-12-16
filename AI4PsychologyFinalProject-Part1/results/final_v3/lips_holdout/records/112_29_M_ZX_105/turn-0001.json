@@ -1,0 +1,490 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/112_29_M_ZX_105.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      240,
+      1500
+    ],
+    [
+      1840,
+      2120
+    ],
+    [
+      2140,
+      3200
+    ],
+    [
+      3500,
+      4380
+    ],
+    [
+      4600,
+      5520
+    ],
+    [
+      5760,
+      5900
+    ],
+    [
+      5980,
+      7920
+    ],
+    [
+      7940,
+      8040
+    ],
+    [
+      8120,
+      8800
+    ],
+    [
+      8840,
+      9060
+    ],
+    [
+      9100,
+      10320
+    ]
+  ],
+  "decision_ms": 10624,
+  "speech_end_vad_ms": 10320,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 1580,
+        "end_ms": 1868,
+        "duration_ms": 288
+      },
+      {
+        "start_ms": 3244,
+        "end_ms": 3532,
+        "duration_ms": 288
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 10496000,
+    "speech_intervals_ms": [
+      [
+        300,
+        1580
+      ],
+      [
+        1868,
+        3244
+      ],
+      [
+        3532,
+        4460
+      ],
+      [
+        4620,
+        5580
+      ],
+      [
+        5772,
+        5932
+      ],
+      [
+        5996,
+        8012
+      ],
+      [
+        8172,
+        10412
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 280,
+        "end_ms": 1500,
+        "rms_dbfs": -17.49,
+        "k_weighted_dbfs": -19.15,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 1860,
+        "end_ms": 3160,
+        "rms_dbfs": -16.8,
+        "k_weighted_dbfs": -19.15,
+        "compared_to_ms": [
+          280,
+          1500
+        ],
+        "change_db": -0.0,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3500,
+        "end_ms": 4380,
+        "rms_dbfs": -15.49,
+        "k_weighted_dbfs": -17.67,
+        "compared_to_ms": [
+          1860,
+          3160
+        ],
+        "change_db": 1.49,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 4600,
+        "end_ms": 5520,
+        "rms_dbfs": -16.71,
+        "k_weighted_dbfs": -19.58,
+        "compared_to_ms": [
+          3500,
+          4380
+        ],
+        "change_db": -1.91,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 6000,
+        "end_ms": 10320,
+        "rms_dbfs": -17.14,
+        "k_weighted_dbfs": -18.4,
+        "compared_to_ms": [
+          4600,
+          5520
+        ],
+        "change_db": 1.18,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 10624000,
+    "alignment_audio_through_us": 10496000,
+    "vision_through_us": 10533334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 2.0676585594218926,
+  "clauses": [
+    {
+      "text": "从胶囊咖啡机到半自动咖啡机，",
+      "start_ms": 310,
+      "end_ms": 3244,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.7745,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 265
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.15,
+        "change_db": -0.0,
+        "trend": "similar",
+        "compared_to_ms": [
+          280,
+          1500
+        ],
+        "window_ms": [
+          1860,
+          3160
+        ],
+        "overlap_ms": 1300,
+        "overlap_ratio": 0.44,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2934,
+        "chars_per_sec": 4.43,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.9
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 29,
+        "usable_frames": 27,
+        "ambiguous_frames": 2,
+        "coverage": 0.9,
+        "baseline_pitch_deg": 0.12,
+        "peak_pitch_delta_deg": 3.8,
+        "peak_gaze_down_delta": 0.329,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "再到手冲和法压壶。",
+      "start_ms": 3532,
+      "end_ms": 5850,
+      "pause_before_ms": 288,
+      "pause_before": {
+        "start_ms": 3244,
+        "end_ms": 3532
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.7924,
+        "change_pct": 2.3,
+        "trend": "similar",
+        "voiced_frames": 196
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.58,
+        "change_db": -1.91,
+        "trend": "similar",
+        "compared_to_ms": [
+          3500,
+          4380
+        ],
+        "window_ms": [
+          4600,
+          5520
+        ],
+        "overlap_ms": 920,
+        "overlap_ratio": 0.4,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 8,
+        "duration_ms": 2318,
+        "chars_per_sec": 3.45,
+        "baseline_chars_per_sec": 4.43,
+        "rate_change_pct": -22.1,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.85
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 23,
+        "usable_frames": 21,
+        "ambiguous_frames": 2,
+        "coverage": 0.88,
+        "baseline_pitch_deg": 1.2,
+        "peak_pitch_delta_deg": 2.0,
+        "peak_gaze_down_delta": 0.087,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause",
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "slower"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              3244,
+              3532
+            ],
+            "detail": "句前停顿 288 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              3532,
+              5850
+            ],
+            "detail": "语速放缓（3.45 字/秒，-22.1%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "消费者可以根据自己的喜好和技能水平选择合适的设备。",
+      "start_ms": 5970,
+      "end_ms": 10305,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.8371,
+        "change_pct": 5.6,
+        "trend": "similar",
+        "voiced_frames": 415
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.4,
+        "change_db": 1.18,
+        "trend": "similar",
+        "compared_to_ms": [
+          4600,
+          5520
+        ],
+        "window_ms": [
+          6000,
+          10320
+        ],
+        "overlap_ms": 4305,
+        "overlap_ratio": 0.99,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 24,
+        "duration_ms": 4335,
+        "chars_per_sec": 5.54,
+        "baseline_chars_per_sec": 3.94,
+        "rate_change_pct": 40.6,
+        "rate_trend": "faster",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 44,
+        "usable_frames": 40,
+        "ambiguous_frames": 4,
+        "coverage": 0.91,
+        "baseline_pitch_deg": 1.27,
+        "peak_pitch_delta_deg": 4.2,
+        "peak_gaze_down_delta": 0.414,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_faster"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_faster",
+            "time_range_ms": [
+              5970,
+              10305
+            ],
+            "detail": "语速加快（5.54 字/秒，+40.6%）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3532,
+          5850
+        ],
+        "text": "再到手冲和法压壶。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“再到手冲和法压壶。”）：句前停顿 288 ms；语速放缓（3.45 字/秒，-22.1%）"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          5970,
+          10305
+        ],
+        "text": "消费者可以根据自己的喜好和技能水平选择合适的设备。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“消费者可以根据自己的喜好和技能水平选择合适的设备。”）：语速加快（5.54 字/秒，+40.6%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.67,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 2,
+        "vision": 0
+      }
+    }
+  }
+}

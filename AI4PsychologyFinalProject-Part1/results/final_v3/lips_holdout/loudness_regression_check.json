@@ -1,0 +1,26 @@
+{
+  "comparisons": 116,
+  "current_window_direction_correct": 115,
+  "paired_outcomes": {
+    "matched": 102,
+    "previous_window_misaligned": 13,
+    "direction_mismatch": 1
+  },
+  "previous_window_issues": {
+    "extra_detected_window_between": 13
+  },
+  "by_reference_trend": {
+    "louder": {
+      "matched": 3
+    },
+    "quieter": {
+      "matched": 8,
+      "previous_window_misaligned": 1
+    },
+    "similar": {
+      "matched": 91,
+      "previous_window_misaligned": 12,
+      "direction_mismatch": 1
+    }
+  }
+}

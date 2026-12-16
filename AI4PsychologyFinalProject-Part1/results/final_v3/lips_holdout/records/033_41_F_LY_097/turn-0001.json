@@ -1,0 +1,560 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/033_41_F_LY_097.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      240,
+      2860
+    ],
+    [
+      3640,
+      3660
+    ],
+    [
+      3680,
+      4280
+    ],
+    [
+      4300,
+      4540
+    ],
+    [
+      4560,
+      4740
+    ],
+    [
+      4760,
+      5120
+    ],
+    [
+      5220,
+      6280
+    ],
+    [
+      6740,
+      8300
+    ],
+    [
+      8320,
+      8740
+    ]
+  ],
+  "decision_ms": 8960,
+  "speech_end_vad_ms": 8740,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 2924,
+        "end_ms": 3692,
+        "duration_ms": 768
+      },
+      {
+        "start_ms": 6348,
+        "end_ms": 6764,
+        "duration_ms": 416
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 8960000,
+    "speech_intervals_ms": [
+      [
+        396,
+        2924
+      ],
+      [
+        3692,
+        5164
+      ],
+      [
+        5228,
+        6348
+      ],
+      [
+        6764,
+        8812
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 340,
+        "end_ms": 2840,
+        "rms_dbfs": -18.65,
+        "k_weighted_dbfs": -18.15,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 3700,
+        "end_ms": 6280,
+        "rms_dbfs": -19.27,
+        "k_weighted_dbfs": -19.03,
+        "compared_to_ms": [
+          340,
+          2840
+        ],
+        "change_db": -0.88,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03",
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 6740,
+        "end_ms": 8720,
+        "rms_dbfs": -20.05,
+        "k_weighted_dbfs": -20.63,
+        "compared_to_ms": [
+          3700,
+          6280
+        ],
+        "change_db": -1.6,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s05"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 8960000,
+    "alignment_audio_through_us": 8960000,
+    "vision_through_us": 8866667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -11.703765502203495,
+  "clauses": [
+    {
+      "text": "修建莫干山国家登山，",
+      "start_ms": 330,
+      "end_ms": 2230,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.2362,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 183
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.15,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          340,
+          2840
+        ],
+        "overlap_ms": 1890,
+        "overlap_ratio": 0.99,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 9,
+        "duration_ms": 1900,
+        "chars_per_sec": 4.74,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 19,
+        "usable_frames": 19,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -11.33,
+        "peak_pitch_delta_deg": 2.6,
+        "peak_gaze_down_delta": 0.048,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "建步",
+      "start_ms": 2230,
+      "end_ms": 2924,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.4753,
+        "change_pct": -61.5,
+        "trend": "quieter",
+        "voiced_frames": 70
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.15,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          340,
+          2840
+        ],
+        "overlap_ms": 610,
+        "overlap_ratio": 0.88,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 2,
+        "duration_ms": 694,
+        "chars_per_sec": 2.88,
+        "baseline_chars_per_sec": 4.74,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 7,
+        "usable_frames": 7,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -11.07,
+        "peak_pitch_delta_deg": 3.1,
+        "peak_gaze_down_delta": 0.04,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "健身步道，",
+      "start_ms": 3770,
+      "end_ms": 4570,
+      "pause_before_ms": 768,
+      "pause_before": {
+        "start_ms": 2924,
+        "end_ms": 3692
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 1.1622,
+        "change_pct": 144.5,
+        "trend": "louder",
+        "voiced_frames": 80
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.03,
+        "change_db": -0.88,
+        "trend": "similar",
+        "compared_to_ms": [
+          340,
+          2840
+        ],
+        "window_ms": [
+          3700,
+          6280
+        ],
+        "overlap_ms": 800,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 800,
+        "chars_per_sec": 5.0,
+        "baseline_chars_per_sec": 4.74,
+        "rate_change_pct": 5.5,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 8,
+        "usable_frames": 8,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -11.32,
+        "peak_pitch_delta_deg": 1.7,
+        "peak_gaze_down_delta": 0.267,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              2924,
+              3692
+            ],
+            "detail": "句前停顿 768 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "打造环莫干山游",
+      "start_ms": 4570,
+      "end_ms": 6348,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.8577,
+        "change_pct": -26.2,
+        "trend": "quieter",
+        "voiced_frames": 172
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.03,
+        "change_db": -0.88,
+        "trend": "similar",
+        "compared_to_ms": [
+          340,
+          2840
+        ],
+        "window_ms": [
+          3700,
+          6280
+        ],
+        "overlap_ms": 1710,
+        "overlap_ratio": 0.96,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1778,
+        "chars_per_sec": 3.94,
+        "baseline_chars_per_sec": 4.87,
+        "rate_change_pct": -19.1,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 18,
+        "usable_frames": 18,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -11.56,
+        "peak_pitch_delta_deg": 3.8,
+        "peak_gaze_down_delta": 0.269,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "串联莫干山周边旅游资源。",
+      "start_ms": 6764,
+      "end_ms": 8715,
+      "pause_before_ms": 416,
+      "pause_before": {
+        "start_ms": 6348,
+        "end_ms": 6764
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 0.875,
+        "change_pct": 2.0,
+        "trend": "similar",
+        "voiced_frames": 195
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.63,
+        "change_db": -1.6,
+        "trend": "similar",
+        "compared_to_ms": [
+          3700,
+          6280
+        ],
+        "window_ms": [
+          6740,
+          8720
+        ],
+        "overlap_ms": 1951,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 1951,
+        "chars_per_sec": 5.64,
+        "baseline_chars_per_sec": 4.74,
+        "rate_change_pct": 19.0,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 20,
+        "usable_frames": 20,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -11.83,
+        "peak_pitch_delta_deg": 2.2,
+        "peak_gaze_down_delta": 0.033,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s05",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              6348,
+              6764
+            ],
+            "detail": "句前停顿 416 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s03",
+      "turn-0001-s05"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          3770,
+          4570
+        ],
+        "text": "健身步道，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“健身步道，”）：句前停顿 768 ms"
+      },
+      {
+        "segment_id": "turn-0001-s05",
+        "time_range_ms": [
+          6764,
+          8715
+        ],
+        "text": "串联莫干山周边旅游资源。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s05（“串联莫干山周边旅游资源。”）：句前停顿 416 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 5,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.4,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

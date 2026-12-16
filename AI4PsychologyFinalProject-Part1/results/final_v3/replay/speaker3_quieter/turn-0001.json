@@ -1,0 +1,321 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../data/acceptance/media/speaker3_quieter.mp4",
+  "trigger": "silence",
+  "vad_intervals_ms": [
+    [
+      740,
+      2560
+    ],
+    [
+      3120,
+      4960
+    ]
+  ],
+  "decision_ms": 6520,
+  "speech_end_vad_ms": 4960,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "predicted_end",
+    "checks": [
+      {
+        "speech_end_ms": 4960,
+        "input_through_us": 6520000,
+        "audio_through_us": 5184000,
+        "probability": 0.9793655872344971,
+        "threshold": 0.5,
+        "visual_hesitation": false
+      }
+    ],
+    "resumed_pauses": [
+      {
+        "start_ms": 2528,
+        "end_ms": 3168,
+        "duration_ms": 640
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 5120000,
+    "speech_intervals_ms": [
+      [
+        800,
+        2528
+      ],
+      [
+        3168,
+        4864
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 740,
+        "end_ms": 2560,
+        "rms_dbfs": -17.87,
+        "k_weighted_dbfs": -18.84,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3120,
+        "end_ms": 4900,
+        "rms_dbfs": -29.75,
+        "k_weighted_dbfs": -30.79,
+        "compared_to_ms": [
+          740,
+          2560
+        ],
+        "change_db": -11.95,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 6520000,
+    "alignment_audio_through_us": 5120000,
+    "vision_through_us": 6520000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": null,
+  "clauses": [
+    {
+      "text": "你们是变形记派来的吗？",
+      "start_ms": 730,
+      "end_ms": 2528,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.1072,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 173
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.84,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          740,
+          2560
+        ],
+        "overlap_ms": 1788,
+        "overlap_ratio": 0.99,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 10,
+        "duration_ms": 1798,
+        "chars_per_sec": 5.56,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "unknown",
+        "cue_kind": "unknown",
+        "frames": 18,
+        "usable_frames": 1,
+        "ambiguous_frames": 0,
+        "coverage": 0.06,
+        "baseline_pitch_deg": null,
+        "peak_pitch_delta_deg": null,
+        "peak_gaze_down_delta": null,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": "insufficient_visible_frames"
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": false
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "你们是变形记派来的吗？",
+      "start_ms": 3168,
+      "end_ms": 4805,
+      "pause_before_ms": 640,
+      "pause_before": {
+        "start_ms": 2528,
+        "end_ms": 3168
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.4527,
+        "change_pct": -59.1,
+        "trend": "quieter",
+        "voiced_frames": 164
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -30.79,
+        "change_db": -11.95,
+        "trend": "quieter",
+        "compared_to_ms": [
+          740,
+          2560
+        ],
+        "window_ms": [
+          3120,
+          4900
+        ],
+        "overlap_ms": 1637,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 10,
+        "duration_ms": 1637,
+        "chars_per_sec": 6.11,
+        "baseline_chars_per_sec": 5.56,
+        "rate_change_pct": 9.9,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "unknown",
+        "cue_kind": "unknown",
+        "frames": 17,
+        "usable_frames": 0,
+        "ambiguous_frames": 0,
+        "coverage": 0.0,
+        "baseline_pitch_deg": null,
+        "peak_pitch_delta_deg": null,
+        "peak_gaze_down_delta": null,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": "insufficient_visible_frames"
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": false
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause",
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "pause",
+          "quieter"
+        ],
+        "cooccurrence": "multimodal_withdrawal_cluster",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              2528,
+              3168
+            ],
+            "detail": "句前停顿 640 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              3120,
+              4900
+            ],
+            "detail": "相对前窗音量变轻（-11.95 dB）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "predicted_end",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 0.0,
+      "unavailable_video_segments": [
+        {
+          "segment_id": "turn-0001-s01",
+          "reason": "insufficient_visible_frames"
+        },
+        {
+          "segment_id": "turn-0001-s02",
+          "reason": "insufficient_visible_frames"
+        }
+      ],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02"
+    ],
+    "multimodal_clusters": [
+      {
+        "segment_id": "turn-0001-s02",
+        "text": "你们是变形记派来的吗？",
+        "pattern": "multimodal_withdrawal_cluster",
+        "dimensions": [
+          "pause",
+          "quieter"
+        ],
+        "cues": [
+          "hesitation_pause",
+          "voice_quieter"
+        ]
+      }
+    ],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3168,
+          4805
+        ],
+        "text": "你们是变形记派来的吗？",
+        "cooccurrence": "multimodal_withdrawal_cluster",
+        "summary": "turn-0001-s02（“你们是变形记派来的吗？”）：句前停顿 640 ms；相对前窗音量变轻（-11.95 dB）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 2,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 1,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

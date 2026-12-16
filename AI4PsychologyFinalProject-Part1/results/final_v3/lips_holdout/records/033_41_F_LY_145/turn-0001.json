@@ -1,0 +1,693 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/033_41_F_LY_145.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      240,
+      2300
+    ],
+    [
+      2360,
+      2760
+    ],
+    [
+      3380,
+      4780
+    ],
+    [
+      5060,
+      5440
+    ],
+    [
+      5460,
+      6420
+    ],
+    [
+      6720,
+      7480
+    ],
+    [
+      8860,
+      8900
+    ],
+    [
+      9100,
+      10800
+    ]
+  ],
+  "decision_ms": 11008,
+  "speech_end_vad_ms": 10800,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 2860,
+        "end_ms": 3372,
+        "duration_ms": 512
+      },
+      {
+        "start_ms": 4844,
+        "end_ms": 5068,
+        "duration_ms": 224
+      },
+      {
+        "start_ms": 6508,
+        "end_ms": 6732,
+        "duration_ms": 224
+      },
+      {
+        "start_ms": 7564,
+        "end_ms": 8876,
+        "duration_ms": 1312
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 11008000,
+    "speech_intervals_ms": [
+      [
+        268,
+        2860
+      ],
+      [
+        3372,
+        4844
+      ],
+      [
+        5068,
+        6508
+      ],
+      [
+        6732,
+        7564
+      ],
+      [
+        8876,
+        8972
+      ],
+      [
+        9132,
+        10924
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 240,
+        "end_ms": 2760,
+        "rms_dbfs": -23.56,
+        "k_weighted_dbfs": -23.72,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3380,
+        "end_ms": 4780,
+        "rms_dbfs": -22.09,
+        "k_weighted_dbfs": -22.57,
+        "compared_to_ms": [
+          240,
+          2760
+        ],
+        "change_db": 1.15,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02",
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 5060,
+        "end_ms": 6400,
+        "rms_dbfs": -24.54,
+        "k_weighted_dbfs": -25.57,
+        "compared_to_ms": [
+          3380,
+          4780
+        ],
+        "change_db": -3.0,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 6720,
+        "end_ms": 7460,
+        "rms_dbfs": -23.48,
+        "k_weighted_dbfs": -25.14,
+        "compared_to_ms": [
+          5060,
+          6400
+        ],
+        "change_db": 0.43,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 9100,
+        "end_ms": 10780,
+        "rms_dbfs": -24.24,
+        "k_weighted_dbfs": -23.05,
+        "compared_to_ms": [
+          6720,
+          7460
+        ],
+        "change_db": 2.09,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s05"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 11008000,
+    "alignment_audio_through_us": 11008000,
+    "vision_through_us": 10933334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -9.680642671853295,
+  "clauses": [
+    {
+      "text": "民宿的这个名字也是营销的一部分。",
+      "start_ms": 270,
+      "end_ms": 2860,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.6967,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 260
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -23.72,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          240,
+          2760
+        ],
+        "overlap_ms": 2490,
+        "overlap_ratio": 0.96,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 15,
+        "duration_ms": 2590,
+        "chars_per_sec": 5.79,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 26,
+        "usable_frames": 26,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -12.54,
+        "peak_pitch_delta_deg": 2.9,
+        "peak_gaze_down_delta": 0.045,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "嗯，",
+      "start_ms": 3372,
+      "end_ms": 3770,
+      "pause_before_ms": 512,
+      "pause_before": {
+        "start_ms": 2860,
+        "end_ms": 3372
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.8329,
+        "change_pct": 19.5,
+        "trend": "similar",
+        "voiced_frames": 39
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -22.57,
+        "change_db": 1.15,
+        "trend": "similar",
+        "compared_to_ms": [
+          240,
+          2760
+        ],
+        "window_ms": [
+          3380,
+          4780
+        ],
+        "overlap_ms": 390,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 1,
+        "duration_ms": 398,
+        "chars_per_sec": 2.51,
+        "baseline_chars_per_sec": 5.79,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 4,
+        "usable_frames": 4,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -11.71,
+        "peak_pitch_delta_deg": 1.0,
+        "peak_gaze_down_delta": -0.009,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              2860,
+              3372
+            ],
+            "detail": "句前停顿 512 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "比方说哈一个好听的名字，",
+      "start_ms": 3770,
+      "end_ms": 6508,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.5892,
+        "change_pct": -29.3,
+        "trend": "quieter",
+        "voiced_frames": 252
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -25.57,
+        "change_db": -3.0,
+        "trend": "quieter",
+        "compared_to_ms": [
+          3380,
+          4780
+        ],
+        "window_ms": [
+          5060,
+          6400
+        ],
+        "overlap_ms": 1340,
+        "overlap_ratio": 0.49,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 2738,
+        "chars_per_sec": 4.02,
+        "baseline_chars_per_sec": 5.79,
+        "rate_change_pct": -30.6,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.92
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 28,
+        "usable_frames": 28,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -11.38,
+        "peak_pitch_delta_deg": 2.5,
+        "peak_gaze_down_delta": 0.038,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_quieter",
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "quieter",
+          "slower"
+        ],
+        "cooccurrence": "multimodal_withdrawal_cluster",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              5060,
+              6400
+            ],
+            "detail": "相对前窗音量变轻（-3.0 dB）",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              3770,
+              6508
+            ],
+            "detail": "语速放缓（4.02 字/秒，-30.6%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "然后能够",
+      "start_ms": 6732,
+      "end_ms": 7564,
+      "pause_before_ms": 224,
+      "pause_before": {
+        "start_ms": 6508,
+        "end_ms": 6732
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.5445,
+        "change_pct": -7.6,
+        "trend": "similar",
+        "voiced_frames": 83
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -25.14,
+        "change_db": 0.43,
+        "trend": "similar",
+        "compared_to_ms": [
+          5060,
+          6400
+        ],
+        "window_ms": [
+          6720,
+          7460
+        ],
+        "overlap_ms": 728,
+        "overlap_ratio": 0.88,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 832,
+        "chars_per_sec": 4.81,
+        "baseline_chars_per_sec": 4.9,
+        "rate_change_pct": -1.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 8,
+        "usable_frames": 8,
+        "ambiguous_frames": 0,
+        "coverage": 0.89,
+        "baseline_pitch_deg": -10.77,
+        "peak_pitch_delta_deg": 1.2,
+        "peak_gaze_down_delta": 0.092,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              6508,
+              6732
+            ],
+            "detail": "句前停顿 224 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "传达出一些信息来哈。",
+      "start_ms": 9010,
+      "end_ms": 10755,
+      "pause_before_ms": 1312,
+      "pause_before": {
+        "start_ms": 7564,
+        "end_ms": 8876
+      },
+      "pause_grade": "long_hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 0.7226,
+        "change_pct": 32.7,
+        "trend": "louder",
+        "voiced_frames": 162
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -23.05,
+        "change_db": 2.09,
+        "trend": "similar",
+        "compared_to_ms": [
+          6720,
+          7460
+        ],
+        "window_ms": [
+          9100,
+          10780
+        ],
+        "overlap_ms": 1655,
+        "overlap_ratio": 0.95,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 9,
+        "duration_ms": 1745,
+        "chars_per_sec": 5.16,
+        "baseline_chars_per_sec": 4.81,
+        "rate_change_pct": 7.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.93
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 17,
+        "usable_frames": 17,
+        "ambiguous_frames": 0,
+        "coverage": 0.94,
+        "baseline_pitch_deg": -9.86,
+        "peak_pitch_delta_deg": 3.2,
+        "peak_gaze_down_delta": 0.034,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "long_hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s05",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "long_hesitation_pause",
+            "time_range_ms": [
+              7564,
+              8876
+            ],
+            "detail": "句前停顿 1312 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03",
+      "turn-0001-s04",
+      "turn-0001-s05"
+    ],
+    "multimodal_clusters": [
+      {
+        "segment_id": "turn-0001-s03",
+        "text": "比方说哈一个好听的名字，",
+        "pattern": "multimodal_withdrawal_cluster",
+        "dimensions": [
+          "quieter",
+          "slower"
+        ],
+        "cues": [
+          "voice_quieter",
+          "speech_slower"
+        ]
+      }
+    ],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3372,
+          3770
+        ],
+        "text": "嗯，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“嗯，”）：句前停顿 512 ms"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          3770,
+          6508
+        ],
+        "text": "比方说哈一个好听的名字，",
+        "cooccurrence": "multimodal_withdrawal_cluster",
+        "summary": "turn-0001-s03（“比方说哈一个好听的名字，”）：相对前窗音量变轻（-3.0 dB）；语速放缓（4.02 字/秒，-30.6%）"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          6732,
+          7564
+        ],
+        "text": "然后能够",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“然后能够”）：句前停顿 224 ms"
+      },
+      {
+        "segment_id": "turn-0001-s05",
+        "time_range_ms": [
+          9010,
+          10755
+        ],
+        "text": "传达出一些信息来哈。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s05（“传达出一些信息来哈。”）：句前停顿 1312 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 5,
+      "clauses_with_nonverbal_cues": 4,
+      "nonverbal_coverage_ratio": 0.8,
+      "verifiable_cue_count": 5,
+      "cues_by_dimension": {
+        "pause": 3,
+        "loudness": 1,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

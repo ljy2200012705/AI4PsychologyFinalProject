@@ -1,0 +1,756 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/078_29_F_RWLS_081.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      240,
+      3520
+    ],
+    [
+      3660,
+      5560
+    ],
+    [
+      6080,
+      7620
+    ],
+    [
+      8160,
+      10200
+    ],
+    [
+      10800,
+      11440
+    ],
+    [
+      11620,
+      13580
+    ]
+  ],
+  "decision_ms": 13824,
+  "speech_end_vad_ms": 13580,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 5612,
+        "end_ms": 6092,
+        "duration_ms": 480
+      },
+      {
+        "start_ms": 7660,
+        "end_ms": 8172,
+        "duration_ms": 512
+      },
+      {
+        "start_ms": 10220,
+        "end_ms": 10828,
+        "duration_ms": 608
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 13760000,
+    "speech_intervals_ms": [
+      [
+        236,
+        3596
+      ],
+      [
+        3660,
+        5612
+      ],
+      [
+        6092,
+        7660
+      ],
+      [
+        8172,
+        10220
+      ],
+      [
+        10828,
+        11436
+      ],
+      [
+        11628,
+        13548
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 220,
+        "end_ms": 5520,
+        "rms_dbfs": -13.55,
+        "k_weighted_dbfs": -15.24,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 6080,
+        "end_ms": 7580,
+        "rms_dbfs": -13.09,
+        "k_weighted_dbfs": -14.97,
+        "compared_to_ms": [
+          220,
+          5520
+        ],
+        "change_db": 0.28,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 8180,
+        "end_ms": 10160,
+        "rms_dbfs": -13.94,
+        "k_weighted_dbfs": -14.49,
+        "compared_to_ms": [
+          6080,
+          7580
+        ],
+        "change_db": 0.48,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04",
+          "turn-0001-s05"
+        ]
+      },
+      {
+        "start_ms": 10800,
+        "end_ms": 11340,
+        "rms_dbfs": -15.51,
+        "k_weighted_dbfs": -16.55,
+        "compared_to_ms": [
+          8180,
+          10160
+        ],
+        "change_db": -2.06,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s06"
+        ]
+      },
+      {
+        "start_ms": 11640,
+        "end_ms": 13480,
+        "rms_dbfs": -13.37,
+        "k_weighted_dbfs": -15.43,
+        "compared_to_ms": [
+          10800,
+          11340
+        ],
+        "change_db": 1.11,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s07"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 13824000,
+    "alignment_audio_through_us": 13760000,
+    "vision_through_us": 13666667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -2.3994005217135914,
+  "clauses": [
+    {
+      "text": "西城墙位于三星堆遗址，",
+      "start_ms": 270,
+      "end_ms": 2310,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.1617,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 204
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.24,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          220,
+          5520
+        ],
+        "overlap_ms": 2040,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 10,
+        "duration_ms": 2040,
+        "chars_per_sec": 4.9,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 21,
+        "usable_frames": 21,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -3.92,
+        "peak_pitch_delta_deg": 2.9,
+        "peak_gaze_down_delta": 0.221,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "西北部鸭子河与马木河之间的高台地上",
+      "start_ms": 2310,
+      "end_ms": 5612,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.8898,
+        "change_pct": -23.4,
+        "trend": "similar",
+        "voiced_frames": 324
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.24,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          220,
+          5520
+        ],
+        "overlap_ms": 3210,
+        "overlap_ratio": 0.97,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 17,
+        "duration_ms": 3302,
+        "chars_per_sec": 5.15,
+        "baseline_chars_per_sec": 4.9,
+        "rate_change_pct": 5.1,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 33,
+        "usable_frames": 33,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -2.68,
+        "peak_pitch_delta_deg": 1.2,
+        "peak_gaze_down_delta": 0.354,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "呈东北西南走向",
+      "start_ms": 6092,
+      "end_ms": 7660,
+      "pause_before_ms": 480,
+      "pause_before": {
+        "start_ms": 5612,
+        "end_ms": 6092
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.9087,
+        "change_pct": 2.1,
+        "trend": "similar",
+        "voiced_frames": 156
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -14.97,
+        "change_db": 0.28,
+        "trend": "similar",
+        "compared_to_ms": [
+          220,
+          5520
+        ],
+        "window_ms": [
+          6080,
+          7580
+        ],
+        "overlap_ms": 1488,
+        "overlap_ratio": 0.95,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1568,
+        "chars_per_sec": 4.46,
+        "baseline_chars_per_sec": 5.03,
+        "rate_change_pct": -11.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 16,
+        "usable_frames": 16,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -3.09,
+        "peak_pitch_delta_deg": 2.8,
+        "peak_gaze_down_delta": 0.317,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              5612,
+              6092
+            ],
+            "detail": "句前停顿 480 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "地面，",
+      "start_ms": 8172,
+      "end_ms": 8490,
+      "pause_before_ms": 512,
+      "pause_before": {
+        "start_ms": 7660,
+        "end_ms": 8172
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.9729,
+        "change_pct": 7.1,
+        "trend": "similar",
+        "voiced_frames": 31
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -14.49,
+        "change_db": 0.48,
+        "trend": "similar",
+        "compared_to_ms": [
+          6080,
+          7580
+        ],
+        "window_ms": [
+          8180,
+          10160
+        ],
+        "overlap_ms": 310,
+        "overlap_ratio": 0.97,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 2,
+        "duration_ms": 318,
+        "chars_per_sec": 6.29,
+        "baseline_chars_per_sec": 4.9,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 3,
+        "usable_frames": 3,
+        "ambiguous_frames": 0,
+        "coverage": 0.75,
+        "baseline_pitch_deg": -3.06,
+        "peak_pitch_delta_deg": 0.6,
+        "peak_gaze_down_delta": 0.294,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              7660,
+              8172
+            ],
+            "detail": "句前停顿 512 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "现存部分约长约",
+      "start_ms": 8490,
+      "end_ms": 10220,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 1.0345,
+        "change_pct": 6.3,
+        "trend": "similar",
+        "voiced_frames": 173
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -14.49,
+        "change_db": 0.48,
+        "trend": "similar",
+        "compared_to_ms": [
+          6080,
+          7580
+        ],
+        "window_ms": [
+          8180,
+          10160
+        ],
+        "overlap_ms": 1670,
+        "overlap_ratio": 0.97,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1730,
+        "chars_per_sec": 4.05,
+        "baseline_chars_per_sec": 4.9,
+        "rate_change_pct": -17.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 18,
+        "usable_frames": 18,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -2.86,
+        "peak_pitch_delta_deg": 2.2,
+        "peak_gaze_down_delta": 0.102,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "六百米，",
+      "start_ms": 10828,
+      "end_ms": 11510,
+      "pause_before_ms": 608,
+      "pause_before": {
+        "start_ms": 10220,
+        "end_ms": 10828
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s06",
+      "loudness": {
+        "egemaps_loudness_median": 0.7033,
+        "change_pct": -32.0,
+        "trend": "quieter",
+        "voiced_frames": 61
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.55,
+        "change_db": -2.06,
+        "trend": "similar",
+        "compared_to_ms": [
+          8180,
+          10160
+        ],
+        "window_ms": [
+          10800,
+          11340
+        ],
+        "overlap_ms": 512,
+        "overlap_ratio": 0.75,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 3,
+        "duration_ms": 682,
+        "chars_per_sec": 4.4,
+        "baseline_chars_per_sec": 4.68,
+        "rate_change_pct": -6.0,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.89
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 7,
+        "usable_frames": 7,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -2.11,
+        "peak_pitch_delta_deg": 0.6,
+        "peak_gaze_down_delta": 0.054,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s06",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              10220,
+              10828
+            ],
+            "detail": "句前停顿 608 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "顶宽约十到三十米。",
+      "start_ms": 11510,
+      "end_ms": 13545,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s07",
+      "loudness": {
+        "egemaps_loudness_median": 1.0318,
+        "change_pct": 46.7,
+        "trend": "louder",
+        "voiced_frames": 192
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.43,
+        "change_db": 1.11,
+        "trend": "similar",
+        "compared_to_ms": [
+          10800,
+          11340
+        ],
+        "window_ms": [
+          11640,
+          13480
+        ],
+        "overlap_ms": 1840,
+        "overlap_ratio": 0.9,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 8,
+        "duration_ms": 2035,
+        "chars_per_sec": 3.93,
+        "baseline_chars_per_sec": 4.46,
+        "rate_change_pct": -11.9,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.94
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 20,
+        "usable_frames": 20,
+        "ambiguous_frames": 0,
+        "coverage": 0.95,
+        "baseline_pitch_deg": -2.13,
+        "peak_pitch_delta_deg": 1.3,
+        "peak_gaze_down_delta": 0.328,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s03",
+      "turn-0001-s04",
+      "turn-0001-s06"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          6092,
+          7660
+        ],
+        "text": "呈东北西南走向",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“呈东北西南走向”）：句前停顿 480 ms"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          8172,
+          8490
+        ],
+        "text": "地面，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“地面，”）：句前停顿 512 ms"
+      },
+      {
+        "segment_id": "turn-0001-s06",
+        "time_range_ms": [
+          10828,
+          11510
+        ],
+        "text": "六百米，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s06（“六百米，”）：句前停顿 608 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 7,
+      "clauses_with_nonverbal_cues": 3,
+      "nonverbal_coverage_ratio": 0.43,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 3,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

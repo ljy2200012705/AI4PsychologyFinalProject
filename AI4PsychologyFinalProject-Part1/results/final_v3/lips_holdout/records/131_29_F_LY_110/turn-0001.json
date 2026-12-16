@@ -1,0 +1,421 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/131_29_F_LY_110.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      80,
+      1720
+    ],
+    [
+      1740,
+      2980
+    ],
+    [
+      3040,
+      4200
+    ],
+    [
+      4260,
+      5100
+    ],
+    [
+      5640,
+      8380
+    ],
+    [
+      8780,
+      9640
+    ],
+    [
+      9660,
+      11260
+    ],
+    [
+      11300,
+      11340
+    ]
+  ],
+  "decision_ms": 11392,
+  "speech_end_vad_ms": 11340,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 5184,
+        "end_ms": 5632,
+        "duration_ms": 448
+      },
+      {
+        "start_ms": 8448,
+        "end_ms": 8800,
+        "duration_ms": 352
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 11392000,
+    "speech_intervals_ms": [
+      [
+        128,
+        3008
+      ],
+      [
+        3072,
+        5184
+      ],
+      [
+        5632,
+        8448
+      ],
+      [
+        8800,
+        11360
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 100,
+        "end_ms": 5080,
+        "rms_dbfs": -15.52,
+        "k_weighted_dbfs": -16.67,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 5640,
+        "end_ms": 8360,
+        "rms_dbfs": -14.29,
+        "k_weighted_dbfs": -16.04,
+        "compared_to_ms": [
+          100,
+          5080
+        ],
+        "change_db": 0.63,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 8800,
+        "end_ms": 11240,
+        "rms_dbfs": -14.83,
+        "k_weighted_dbfs": -16.13,
+        "compared_to_ms": [
+          5640,
+          8360
+        ],
+        "change_db": -0.1,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 11392000,
+    "alignment_audio_through_us": 11392000,
+    "vision_through_us": 11266667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 13.162213414365645,
+  "clauses": [
+    {
+      "text": "接下来请允许我带领大家一起走进这座城市的独特魅力之中。",
+      "start_ms": 130,
+      "end_ms": 5184,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.9624,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 499
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.67,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          100,
+          5080
+        ],
+        "overlap_ms": 4950,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 26,
+        "duration_ms": 5054,
+        "chars_per_sec": 5.14,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.99
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 50,
+        "usable_frames": 50,
+        "ambiguous_frames": 0,
+        "coverage": 0.98,
+        "baseline_pitch_deg": 14.47,
+        "peak_pitch_delta_deg": 1.9,
+        "peak_gaze_down_delta": 0.533,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "南京自古以来就是中国的文化重镇之一，",
+      "start_ms": 5632,
+      "end_ms": 8448,
+      "pause_before_ms": 448,
+      "pause_before": {
+        "start_ms": 5184,
+        "end_ms": 5632
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.9606,
+        "change_pct": -0.2,
+        "trend": "similar",
+        "voiced_frames": 281
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.04,
+        "change_db": 0.63,
+        "trend": "similar",
+        "compared_to_ms": [
+          100,
+          5080
+        ],
+        "window_ms": [
+          5640,
+          8360
+        ],
+        "overlap_ms": 2720,
+        "overlap_ratio": 0.97,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 17,
+        "duration_ms": 2816,
+        "chars_per_sec": 6.04,
+        "baseline_chars_per_sec": 5.14,
+        "rate_change_pct": 17.5,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 28,
+        "usable_frames": 28,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": 13.33,
+        "peak_pitch_delta_deg": 0.8,
+        "peak_gaze_down_delta": 0.408,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              5184,
+              5632
+            ],
+            "detail": "句前停顿 448 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "拥有超过两千五百年的建成史。",
+      "start_ms": 8800,
+      "end_ms": 11245,
+      "pause_before_ms": 352,
+      "pause_before": {
+        "start_ms": 8448,
+        "end_ms": 8800
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.9653,
+        "change_pct": 0.5,
+        "trend": "similar",
+        "voiced_frames": 245
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.13,
+        "change_db": -0.1,
+        "trend": "similar",
+        "compared_to_ms": [
+          5640,
+          8360
+        ],
+        "window_ms": [
+          8800,
+          11240
+        ],
+        "overlap_ms": 2440,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2445,
+        "chars_per_sec": 5.32,
+        "baseline_chars_per_sec": 5.59,
+        "rate_change_pct": -4.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 25,
+        "usable_frames": 25,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 13.01,
+        "peak_pitch_delta_deg": 1.5,
+        "peak_gaze_down_delta": 0.011,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              8448,
+              8800
+            ],
+            "detail": "句前停顿 352 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          5632,
+          8448
+        ],
+        "text": "南京自古以来就是中国的文化重镇之一，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“南京自古以来就是中国的文化重镇之一，”）：句前停顿 448 ms"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          8800,
+          11245
+        ],
+        "text": "拥有超过两千五百年的建成史。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“拥有超过两千五百年的建成史。”）：句前停顿 352 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.67,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

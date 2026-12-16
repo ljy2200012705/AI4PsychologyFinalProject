@@ -1,0 +1,510 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/158_29_F_JKYS_001.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      0,
+      80
+    ],
+    [
+      420,
+      1540
+    ],
+    [
+      1680,
+      2780
+    ],
+    [
+      2920,
+      3080
+    ],
+    [
+      3160,
+      6120
+    ],
+    [
+      6340,
+      6880
+    ],
+    [
+      7120,
+      7240
+    ],
+    [
+      7340,
+      9200
+    ],
+    [
+      9240,
+      11420
+    ],
+    [
+      11440,
+      11640
+    ],
+    [
+      11660,
+      12000
+    ]
+  ],
+  "decision_ms": 12224,
+  "speech_end_vad_ms": 12000,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 6912,
+        "end_ms": 7328,
+        "duration_ms": 416
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 12160000,
+    "speech_intervals_ms": [
+      [
+        352,
+        1600
+      ],
+      [
+        1696,
+        2880
+      ],
+      [
+        2976,
+        3104
+      ],
+      [
+        3168,
+        6176
+      ],
+      [
+        6336,
+        6912
+      ],
+      [
+        7328,
+        12064
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 280,
+        "end_ms": 2760,
+        "rms_dbfs": -15.73,
+        "k_weighted_dbfs": -16.53,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 2980,
+        "end_ms": 6080,
+        "rms_dbfs": -19.5,
+        "k_weighted_dbfs": -20.49,
+        "compared_to_ms": [
+          280,
+          2760
+        ],
+        "change_db": -3.97,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 7340,
+        "end_ms": 11960,
+        "rms_dbfs": -16.95,
+        "k_weighted_dbfs": -17.54,
+        "compared_to_ms": [
+          2980,
+          6080
+        ],
+        "change_db": 2.95,
+        "trend": "louder",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 12224000,
+    "alignment_audio_through_us": 12160000,
+    "vision_through_us": 12066667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 3.452980247202906,
+  "clauses": [
+    {
+      "text": "尊敬的家长们，",
+      "start_ms": 350,
+      "end_ms": 1690,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.2792,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 124
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.53,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          280,
+          2760
+        ],
+        "overlap_ms": 1340,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 6,
+        "duration_ms": 1340,
+        "chars_per_sec": 4.48,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.93
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 13,
+        "usable_frames": 13,
+        "ambiguous_frames": 0,
+        "coverage": 0.93,
+        "baseline_pitch_deg": 2.92,
+        "peak_pitch_delta_deg": 1.3,
+        "peak_gaze_down_delta": 0.035,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "教育工作者们以及所有关心儿童健康的同仁们，",
+      "start_ms": 1690,
+      "end_ms": 6270,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.844,
+        "change_pct": -34.0,
+        "trend": "quieter",
+        "voiced_frames": 432
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.49,
+        "change_db": -3.97,
+        "trend": "quieter",
+        "compared_to_ms": [
+          280,
+          2760
+        ],
+        "window_ms": [
+          2980,
+          6080
+        ],
+        "overlap_ms": 3100,
+        "overlap_ratio": 0.68,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 20,
+        "duration_ms": 4580,
+        "chars_per_sec": 4.37,
+        "baseline_chars_per_sec": 4.48,
+        "rate_change_pct": -2.5,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.94
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 46,
+        "usable_frames": 46,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 3.06,
+        "peak_pitch_delta_deg": 2.4,
+        "peak_gaze_down_delta": 0.556,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "quieter"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              2980,
+              6080
+            ],
+            "detail": "相对前窗音量变轻（-3.97 dB）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "大家好，",
+      "start_ms": 6270,
+      "end_ms": 6912,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.9837,
+        "change_pct": 16.6,
+        "trend": "similar",
+        "voiced_frames": 58
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": null,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": null,
+        "overlap_ms": 0,
+        "overlap_ratio": 0.0,
+        "source": "unavailable"
+      },
+      "prosody": {
+        "char_count": 3,
+        "duration_ms": 642,
+        "chars_per_sec": 4.67,
+        "baseline_chars_per_sec": 4.43,
+        "rate_change_pct": 5.4,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.9
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 7,
+        "usable_frames": 7,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 3.04,
+        "peak_pitch_delta_deg": -2.6,
+        "peak_gaze_down_delta": 0.501,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "今天我们聚集在这里共同探讨一个至关重要的话题。",
+      "start_ms": 7328,
+      "end_ms": 11935,
+      "pause_before_ms": 416,
+      "pause_before": {
+        "start_ms": 6912,
+        "end_ms": 7328
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.931,
+        "change_pct": -5.4,
+        "trend": "similar",
+        "voiced_frames": 461
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.54,
+        "change_db": 2.95,
+        "trend": "louder",
+        "compared_to_ms": [
+          2980,
+          6080
+        ],
+        "window_ms": [
+          7340,
+          11960
+        ],
+        "overlap_ms": 4595,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 22,
+        "duration_ms": 4607,
+        "chars_per_sec": 4.78,
+        "baseline_chars_per_sec": 4.48,
+        "rate_change_pct": 6.7,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 46,
+        "usable_frames": 46,
+        "ambiguous_frames": 0,
+        "coverage": 0.98,
+        "baseline_pitch_deg": 2.91,
+        "peak_pitch_delta_deg": 3.6,
+        "peak_gaze_down_delta": 0.555,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause",
+          "voice_louder"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              6912,
+              7328
+            ],
+            "detail": "句前停顿 416 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_louder",
+            "time_range_ms": [
+              7340,
+              11960
+            ],
+            "detail": "相对前窗音量变响（+2.95 dB）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s04"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          1690,
+          6270
+        ],
+        "text": "教育工作者们以及所有关心儿童健康的同仁们，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“教育工作者们以及所有关心儿童健康的同仁们，”）：相对前窗音量变轻（-3.97 dB）"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          7328,
+          11935
+        ],
+        "text": "今天我们聚集在这里共同探讨一个至关重要的话题。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“今天我们聚集在这里共同探讨一个至关重要的话题。”）：句前停顿 416 ms；相对前窗音量变响（+2.95 dB）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 2,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

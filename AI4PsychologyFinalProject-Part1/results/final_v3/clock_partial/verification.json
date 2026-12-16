@@ -1,0 +1,19 @@
+{
+  "source": "/home/ym/private/daily/psychology/data/chinese_lips/holdout/media/019_24_F_LY_085.mp4",
+  "cutoff_ms": 6400,
+  "changed_suffix_start_ms": 6450,
+  "identical_prefix_audio_blocks": 320,
+  "identical_prefix_video_frames": 65,
+  "different_suffix_in_both_modalities": true,
+  "identical_endpoint_checks_transcripts_and_cues": true,
+  "identical_refined_pauses_and_level_windows": true,
+  "identical_level_comparisons": 1,
+  "endpoint_states": [
+    "partial"
+  ],
+  "turn_input_audit": {
+    "input_through_us": 6400000,
+    "alignment_audio_through_us": 6400000,
+    "vision_through_us": 6400000
+  }
+}

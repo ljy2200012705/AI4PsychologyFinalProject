@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../data/chsims/media/video_0020_0006.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      20,
+      1500
+    ],
+    [
+      1900,
+      3420
+    ]
+  ],
+  "decision_ms": 4737,
+  "speech_end_vad_ms": 3420,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 1536,
+        "end_ms": 1920,
+        "duration_ms": 384
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 3584000,
+    "speech_intervals_ms": [
+      [
+        128,
+        1536
+      ],
+      [
+        1920,
+        3424
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 100,
+        "end_ms": 1280,
+        "rms_dbfs": -17.35,
+        "k_weighted_dbfs": -18.43,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 1920,
+        "end_ms": 3220,
+        "rms_dbfs": -16.73,
+        "k_weighted_dbfs": -18.68,
+        "compared_to_ms": [
+          100,
+          1280
+        ],
+        "change_db": -0.25,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 4736001,
+    "alignment_audio_through_us": 3584000,
+    "vision_through_us": 4713042
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 5.1258710348268375,
+  "clauses": [
+    {
+      "text": "没有选物理小组，",
+      "start_ms": 110,
+      "end_ms": 1536,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.8224,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 141
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.43,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          100,
+          1280
+        ],
+        "overlap_ms": 1170,
+        "overlap_ratio": 0.82,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1426,
+        "chars_per_sec": 4.91,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.99
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 15,
+        "usable_frames": 15,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 6.75,
+        "peak_pitch_delta_deg": 2.2,
+        "peak_gaze_down_delta": 0.1,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "也可以参加物理竞赛嘛。",
+      "start_ms": 1920,
+      "end_ms": 3355,
+      "pause_before_ms": 384,
+      "pause_before": {
+        "start_ms": 1536,
+        "end_ms": 1920
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.8389,
+        "change_pct": 2.0,
+        "trend": "similar",
+        "voiced_frames": 144
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.68,
+        "change_db": -0.25,
+        "trend": "similar",
+        "compared_to_ms": [
+          100,
+          1280
+        ],
+        "window_ms": [
+          1920,
+          3220
+        ],
+        "overlap_ms": 1300,
+        "overlap_ratio": 0.91,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 10,
+        "duration_ms": 1435,
+        "chars_per_sec": 6.97,
+        "baseline_chars_per_sec": 4.91,
+        "rate_change_pct": 42.0,
+        "rate_trend": "faster",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 14,
+        "usable_frames": 14,
+        "ambiguous_frames": 0,
+        "coverage": 0.93,
+        "baseline_pitch_deg": 6.26,
+        "peak_pitch_delta_deg": 0.6,
+        "peak_gaze_down_delta": 0.371,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause",
+          "speech_faster"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              1536,
+              1920
+            ],
+            "detail": "句前停顿 384 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_faster",
+            "time_range_ms": [
+              1920,
+              3355
+            ],
+            "detail": "语速加快（6.97 字/秒，+42.0%）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          1920,
+          3355
+        ],
+        "text": "也可以参加物理竞赛嘛。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“也可以参加物理竞赛嘛。”）：句前停顿 384 ms；语速加快（6.97 字/秒，+42.0%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 2,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

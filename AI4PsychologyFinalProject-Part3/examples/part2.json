@@ -1,0 +1,21 @@
+{
+  "session_id": "cn-02",
+  "turn_id": "turn-0001",
+  "history": [
+    {
+      "role": "user",
+      "content": "妈妈住院两周了，我在外地上学。"
+    }
+  ],
+  "current_text": "她叫我好好上课，可我总觉得，我该在医院。",
+  "observations": [
+    {
+      "text": "我该在医院。",
+      "segment_id": "turn-0001-s02",
+      "pause_before_ms": 1200
+    }
+  ],
+  "understanding": {
+    "confirmed_needs": []
+  }
+}

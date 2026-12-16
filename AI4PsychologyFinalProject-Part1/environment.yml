@@ -1,0 +1,21 @@
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - ffmpeg
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - scipy==1.17.1
+      - soundfile==0.14.0
+      - funasr-onnx==0.4.11
+      - onnxruntime>=1.20,<2
+      - mediapipe==0.10.32
+      - opencv-contrib-python==4.11.0.86
+      - av==16.1.0
+      - opensmile==2.6.0
+      - pyarrow==20.0.0
+      - webrtcvad-wheels==2.0.14
+variables:
+  PYTHONNOUSERSITE: "1"
+

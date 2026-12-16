@@ -1,0 +1,547 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/078_29_F_RWLS_041.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      260,
+      1020
+    ],
+    [
+      1320,
+      2760
+    ],
+    [
+      3240,
+      4840
+    ],
+    [
+      4980,
+      7020
+    ],
+    [
+      7380,
+      10180
+    ],
+    [
+      10540,
+      12960
+    ]
+  ],
+  "decision_ms": 13184,
+  "speech_end_vad_ms": 12960,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 1056,
+        "end_ms": 1312,
+        "duration_ms": 256
+      },
+      {
+        "start_ms": 2816,
+        "end_ms": 3264,
+        "duration_ms": 448
+      },
+      {
+        "start_ms": 7072,
+        "end_ms": 7392,
+        "duration_ms": 320
+      },
+      {
+        "start_ms": 10272,
+        "end_ms": 10560,
+        "duration_ms": 288
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 13120000,
+    "speech_intervals_ms": [
+      [
+        288,
+        1056
+      ],
+      [
+        1312,
+        2816
+      ],
+      [
+        3264,
+        4864
+      ],
+      [
+        5024,
+        7072
+      ],
+      [
+        7392,
+        10272
+      ],
+      [
+        10560,
+        12992
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 280,
+        "end_ms": 980,
+        "rms_dbfs": -11.99,
+        "k_weighted_dbfs": -13.84,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 1320,
+        "end_ms": 2720,
+        "rms_dbfs": -13.15,
+        "k_weighted_dbfs": -15.14,
+        "compared_to_ms": [
+          280,
+          980
+        ],
+        "change_db": -1.31,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3240,
+        "end_ms": 4760,
+        "rms_dbfs": -14.84,
+        "k_weighted_dbfs": -15.78,
+        "compared_to_ms": [
+          1320,
+          2720
+        ],
+        "change_db": -0.64,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 5000,
+        "end_ms": 7000,
+        "rms_dbfs": -13.08,
+        "k_weighted_dbfs": -15.24,
+        "compared_to_ms": [
+          3240,
+          4760
+        ],
+        "change_db": 0.53,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 7380,
+        "end_ms": 10160,
+        "rms_dbfs": -14.75,
+        "k_weighted_dbfs": -16.16,
+        "compared_to_ms": [
+          5000,
+          7000
+        ],
+        "change_db": -0.92,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03",
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 10540,
+        "end_ms": 12860,
+        "rms_dbfs": -15.64,
+        "k_weighted_dbfs": -17.73,
+        "compared_to_ms": [
+          7380,
+          10160
+        ],
+        "change_db": -1.56,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 13184000,
+    "alignment_audio_through_us": 13120000,
+    "vision_through_us": 13000000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -1.4375548496673076,
+  "clauses": [
+    {
+      "text": "根据董董鲁仪提供的线索，",
+      "start_ms": 290,
+      "end_ms": 2816,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.8784,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 227
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.14,
+        "change_db": -1.31,
+        "trend": "similar",
+        "compared_to_ms": [
+          280,
+          980
+        ],
+        "window_ms": [
+          1320,
+          2720
+        ],
+        "overlap_ms": 1400,
+        "overlap_ratio": 0.55,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 2526,
+        "chars_per_sec": 4.35,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.9
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 26,
+        "usable_frames": 26,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -1.02,
+        "peak_pitch_delta_deg": 1.8,
+        "peak_gaze_down_delta": 0.377,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "华西大学博物馆馆长葛维汉和助理黎明军",
+      "start_ms": 3264,
+      "end_ms": 7072,
+      "pause_before_ms": 448,
+      "pause_before": {
+        "start_ms": 2816,
+        "end_ms": 3264
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.8998,
+        "change_pct": 2.4,
+        "trend": "similar",
+        "voiced_frames": 365
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.24,
+        "change_db": 0.53,
+        "trend": "similar",
+        "compared_to_ms": [
+          3240,
+          4760
+        ],
+        "window_ms": [
+          5000,
+          7000
+        ],
+        "overlap_ms": 2000,
+        "overlap_ratio": 0.53,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 18,
+        "duration_ms": 3808,
+        "chars_per_sec": 4.73,
+        "baseline_chars_per_sec": 4.35,
+        "rate_change_pct": 8.7,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 38,
+        "usable_frames": 38,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -2.05,
+        "peak_pitch_delta_deg": 2.4,
+        "peak_gaze_down_delta": 0.304,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              2816,
+              3264
+            ],
+            "detail": "句前停顿 448 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "于一九三四年春天组成。",
+      "start_ms": 7392,
+      "end_ms": 9590,
+      "pause_before_ms": 320,
+      "pause_before": {
+        "start_ms": 7072,
+        "end_ms": 7392
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.7909,
+        "change_pct": -12.1,
+        "trend": "similar",
+        "voiced_frames": 219
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.16,
+        "change_db": -0.92,
+        "trend": "similar",
+        "compared_to_ms": [
+          5000,
+          7000
+        ],
+        "window_ms": [
+          7380,
+          10160
+        ],
+        "overlap_ms": 2198,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 10,
+        "duration_ms": 2198,
+        "chars_per_sec": 4.55,
+        "baseline_chars_per_sec": 4.54,
+        "rate_change_pct": 0.2,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 22,
+        "usable_frames": 22,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -2.05,
+        "peak_pitch_delta_deg": 2.1,
+        "peak_gaze_down_delta": 0.364,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              7072,
+              7392
+            ],
+            "detail": "句前停顿 320 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "考古队由广汉县县长罗宇仓主持。",
+      "start_ms": 9590,
+      "end_ms": 12875,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.7361,
+        "change_pct": -6.9,
+        "trend": "similar",
+        "voiced_frames": 301
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.73,
+        "change_db": -1.56,
+        "trend": "similar",
+        "compared_to_ms": [
+          7380,
+          10160
+        ],
+        "window_ms": [
+          10540,
+          12860
+        ],
+        "overlap_ms": 2320,
+        "overlap_ratio": 0.71,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 14,
+        "duration_ms": 3285,
+        "chars_per_sec": 4.26,
+        "baseline_chars_per_sec": 4.55,
+        "rate_change_pct": -6.4,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.91
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 33,
+        "usable_frames": 33,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -1.39,
+        "peak_pitch_delta_deg": 0.6,
+        "peak_gaze_down_delta": 0.324,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3264,
+          7072
+        ],
+        "text": "华西大学博物馆馆长葛维汉和助理黎明军",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“华西大学博物馆馆长葛维汉和助理黎明军”）：句前停顿 448 ms"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          7392,
+          9590
+        ],
+        "text": "于一九三四年春天组成。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“于一九三四年春天组成。”）：句前停顿 320 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

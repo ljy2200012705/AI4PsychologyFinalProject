@@ -1,0 +1,336 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0002",
+  "media": "../../../../data/chsims/media/video_0022_0019.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      3560,
+      3880
+    ],
+    [
+      3920,
+      4380
+    ],
+    [
+      4440,
+      4460
+    ],
+    [
+      4520,
+      4540
+    ],
+    [
+      4640,
+      4740
+    ],
+    [
+      4940,
+      5080
+    ],
+    [
+      5180,
+      5280
+    ],
+    [
+      5480,
+      5600
+    ],
+    [
+      6660,
+      6920
+    ],
+    [
+      6940,
+      7560
+    ],
+    [
+      7600,
+      7660
+    ],
+    [
+      7700,
+      7820
+    ],
+    [
+      7860,
+      7880
+    ],
+    [
+      7900,
+      7920
+    ],
+    [
+      8000,
+      8360
+    ],
+    [
+      8580,
+      8620
+    ]
+  ],
+  "decision_ms": 8662,
+  "speech_end_vad_ms": 8620,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 4516,
+        "end_ms": 6660,
+        "duration_ms": 2144
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 8661334,
+    "speech_intervals_ms": [
+      [
+        3716,
+        4516
+      ],
+      [
+        6660,
+        8516
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 3660,
+        "end_ms": 4280,
+        "rms_dbfs": -35.48,
+        "k_weighted_dbfs": -37.31,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0002-s01"
+        ]
+      },
+      {
+        "start_ms": 6660,
+        "end_ms": 8340,
+        "rms_dbfs": -37.27,
+        "k_weighted_dbfs": -38.1,
+        "compared_to_ms": [
+          3660,
+          4280
+        ],
+        "change_db": -0.79,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0002-s02"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 8661334,
+    "alignment_audio_through_us": 8661334,
+    "vision_through_us": 8625000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 1.4805140376033257,
+  "clauses": [
+    {
+      "text": "反而都是温暖的，",
+      "start_ms": 3510,
+      "end_ms": 4516,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0002-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.1707,
+        "change_pct": -27.1,
+        "trend": "quieter",
+        "voiced_frames": 80
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -37.31,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          3660,
+          4280
+        ],
+        "overlap_ms": 620,
+        "overlap_ratio": 0.62,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1006,
+        "chars_per_sec": 6.96,
+        "baseline_chars_per_sec": 7.33,
+        "rate_change_pct": -5.0,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.8
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 10,
+        "usable_frames": 10,
+        "ambiguous_frames": 0,
+        "coverage": 0.91,
+        "baseline_pitch_deg": -0.34,
+        "peak_pitch_delta_deg": 3.3,
+        "peak_gaze_down_delta": 0.273,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "我也把这些带入到我的作品当中了。",
+      "start_ms": 6660,
+      "end_ms": 8495,
+      "pause_before_ms": 2144,
+      "pause_before": {
+        "start_ms": 4516,
+        "end_ms": 6660
+      },
+      "pause_grade": "long_hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0002-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.1867,
+        "change_pct": 9.3,
+        "trend": "similar",
+        "voiced_frames": 184
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -38.1,
+        "change_db": -0.79,
+        "trend": "similar",
+        "compared_to_ms": [
+          3660,
+          4280
+        ],
+        "window_ms": [
+          6660,
+          8340
+        ],
+        "overlap_ms": 1680,
+        "overlap_ratio": 0.92,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 15,
+        "duration_ms": 1835,
+        "chars_per_sec": 8.17,
+        "baseline_chars_per_sec": 7.14,
+        "rate_change_pct": 14.4,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "unknown",
+        "cue_kind": "unknown",
+        "frames": 18,
+        "usable_frames": 11,
+        "ambiguous_frames": 0,
+        "coverage": 0.58,
+        "baseline_pitch_deg": 1.48,
+        "peak_pitch_delta_deg": null,
+        "peak_gaze_down_delta": null,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": "insufficient_visible_frames"
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": false
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "long_hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0002-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "long_hesitation_pause",
+            "time_range_ms": [
+              4516,
+              6660
+            ],
+            "detail": "句前停顿 2144 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0002",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 0.5,
+      "unavailable_video_segments": [
+        {
+          "segment_id": "turn-0002-s02",
+          "reason": "insufficient_visible_frames"
+        }
+      ],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0002-s02"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0002-s02",
+        "time_range_ms": [
+          6660,
+          8495
+        ],
+        "text": "我也把这些带入到我的作品当中了。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0002-s02（“我也把这些带入到我的作品当中了。”）：句前停顿 2144 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 2,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

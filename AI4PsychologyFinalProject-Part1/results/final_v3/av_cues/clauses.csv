@@ -1,0 +1,17 @@
+﻿sample,reference_text,detected_text,reference_kind,reference_start_ms,reference_end_ms,detected_start_ms,detected_end_ms,turn,segment,boundary_source,start_error_ms,end_error_ms,reference_pause_ms,detected_pause_ms,reference_loudness,detected_loudness,detected_egemaps_loudness,reference_head,detected_head,detected_head_cue_kind
+right_early,,说实话，,observation_window,1170,1660,1110,1744,turn-0001,turn-0001-s01,paraformer,60,84,,,,unknown,unknown,no_down_observed,no_down_observed,none
+right_early,,那个项目延期的理由根本不值一提，,observation_window,2280,3580,2288,5040,turn-0001,turn-0001-s02,paraformer,8,1460,620,544,,similar,similar,no_down_observed,no_down_observed,none
+right_early,,,observation_window,3920,4920,,,,,,,,340,,,,,no_down_observed,,
+right_early,,是不是以为大家都傻啊？,observation_window,5620,6820,5584,6855,turn-0001,turn-0001-s03,paraformer,36,35,700,544,,similar,louder,no_down_observed,no_down_observed,none
+left_middle,,每次都是说再等等，,observation_window,1230,2350,1230,3630,turn-0001,turn-0001-s01,paraformer,0,1280,,,,unknown,unknown,no_down_observed,no_down_observed,none
+left_middle,,,observation_window,2640,3410,,,,,,,,,,louder,,,no_down_observed,,
+left_middle,,,observation_window,3700,4600,,,,,,,,,,,,,no_down_observed,,
+left_middle,,但结果就是大家一直在等，,observation_window,4710,5770,3630,5950,turn-0001,turn-0001-s02,paraformer,1080,180,,0,louder,similar,louder,no_down_observed,no_down_observed,none
+left_middle,,没完没了。,observation_window,6030,6770,5950,6835,turn-0001,turn-0001-s03,paraformer,80,65,,0,quieter,similar,louder,no_down_observed,no_down_observed,none
+right_middle,,项目延期,observation_window,940,1740,970,1812,turn-0001,turn-0001-s01,paraformer,30,72,,,,unknown,unknown,no_down_observed,no_down_observed,none
+right_middle,,大家都在翻，,observation_window,2120,2820,2132,2868,turn-0001,turn-0001-s02,paraformer,12,48,380,320,,similar,similar,no_down_observed,no_down_observed,none
+right_middle,,结果他们居然还能找到理由解释。,observation_window,3340,5500,3348,5495,turn-0001,turn-0001-s03,paraformer,8,5,520,480,,similar,louder,no_down_observed,no_down_observed,none
+two_faces,,项目延期,observation_window,940,1740,970,1812,turn-0001,turn-0001-s01,paraformer,30,72,,,,unknown,unknown,unknown,unknown,unknown
+two_faces,,大家都在翻，,observation_window,2120,2820,2132,2868,turn-0001,turn-0001-s02,paraformer,12,48,,320,,similar,similar,unknown,unknown,unknown
+two_faces,,结果他们居然还能找到理由解释。,observation_window,3340,5500,3348,5495,turn-0001,turn-0001-s03,paraformer,8,5,,480,,similar,louder,unknown,unknown,unknown
+visible_head_down,我感觉我看到这个四位数的数字都已经好多天以前了,我感觉我看到这个四位数的数字都已经好多天以前了。,clause,58,3040,110,3055,turn-0001,turn-0001-s01,paraformer,52,15,,,,unknown,unknown,down,down,head_down

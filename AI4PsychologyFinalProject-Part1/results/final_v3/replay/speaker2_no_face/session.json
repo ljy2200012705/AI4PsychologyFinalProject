@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "media": "../../../../data/acceptance/media/speaker2_no_face.mp4",
+  "mode": "replay",
+  "timing_origin": "scheduled_media_pts_zero",
+  "turns": [
+    {
+      "turn_id": "turn-0001",
+      "ready_ms": 5470.4,
+      "endpoint_to_record_ms": 221.1,
+      "processing_ms": 220.6
+    }
+  ],
+  "video_enabled": true,
+  "audio_blocks": 288,
+  "interrupted": false,
+  "input_through_us": 5760000,
+  "stopped_at_cutoff": false,
+  "endpoint_policy": "adaptive",
+  "acoustics": "refined",
+  "vision_mode": "adaptive"
+}

@@ -1,0 +1,685 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/078_29_F_RWLS_125.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      280,
+      3100
+    ],
+    [
+      3480,
+      6320
+    ],
+    [
+      6360,
+      6500
+    ],
+    [
+      6580,
+      7060
+    ],
+    [
+      7200,
+      8480
+    ],
+    [
+      8760,
+      8820
+    ],
+    [
+      9100,
+      13080
+    ]
+  ],
+  "decision_ms": 13312,
+  "speech_end_vad_ms": 13080,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 3156,
+        "end_ms": 3508,
+        "duration_ms": 352
+      },
+      {
+        "start_ms": 8532,
+        "end_ms": 9108,
+        "duration_ms": 576
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 13248000,
+    "speech_intervals_ms": [
+      [
+        276,
+        3156
+      ],
+      [
+        3508,
+        6484
+      ],
+      [
+        6580,
+        7124
+      ],
+      [
+        7220,
+        8532
+      ],
+      [
+        9108,
+        13108
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 220,
+        "end_ms": 3080,
+        "rms_dbfs": -14.01,
+        "k_weighted_dbfs": -14.89,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3480,
+        "end_ms": 7040,
+        "rms_dbfs": -15.09,
+        "k_weighted_dbfs": -16.92,
+        "compared_to_ms": [
+          220,
+          3080
+        ],
+        "change_db": -2.04,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02",
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 7240,
+        "end_ms": 8440,
+        "rms_dbfs": -14.74,
+        "k_weighted_dbfs": -16.11,
+        "compared_to_ms": [
+          3480,
+          7040
+        ],
+        "change_db": 0.81,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 9100,
+        "end_ms": 13040,
+        "rms_dbfs": -13.3,
+        "k_weighted_dbfs": -15.14,
+        "compared_to_ms": [
+          7240,
+          8440
+        ],
+        "change_db": 0.97,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04",
+          "turn-0001-s05",
+          "turn-0001-s06"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 13312000,
+    "alignment_audio_through_us": 13248000,
+    "vision_through_us": 13133334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -1.7504952896093329,
+  "clauses": [
+    {
+      "text": "清光山遗址位于鸭子河南岸的台地上，",
+      "start_ms": 250,
+      "end_ms": 3156,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.1907,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 288
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -14.89,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          220,
+          3080
+        ],
+        "overlap_ms": 2830,
+        "overlap_ratio": 0.97,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 16,
+        "duration_ms": 2906,
+        "chars_per_sec": 5.51,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.99
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 29,
+        "usable_frames": 29,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -3.21,
+        "peak_pitch_delta_deg": 2.0,
+        "peak_gaze_down_delta": 0.349,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "经考古发掘，",
+      "start_ms": 3508,
+      "end_ms": 4670,
+      "pause_before_ms": 352,
+      "pause_before": {
+        "start_ms": 3156,
+        "end_ms": 3508
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.915,
+        "change_pct": -23.2,
+        "trend": "similar",
+        "voiced_frames": 116
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.92,
+        "change_db": -2.04,
+        "trend": "similar",
+        "compared_to_ms": [
+          220,
+          3080
+        ],
+        "window_ms": [
+          3480,
+          7040
+        ],
+        "overlap_ms": 1162,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 5,
+        "duration_ms": 1162,
+        "chars_per_sec": 4.3,
+        "baseline_chars_per_sec": 5.51,
+        "rate_change_pct": -22.0,
+        "rate_trend": "slower",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 11,
+        "usable_frames": 11,
+        "ambiguous_frames": 0,
+        "coverage": 0.92,
+        "baseline_pitch_deg": -2.75,
+        "peak_pitch_delta_deg": 1.0,
+        "peak_gaze_down_delta": 0.189,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause",
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "slower"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              3156,
+              3508
+            ],
+            "detail": "句前停顿 352 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              3508,
+              4670
+            ],
+            "detail": "语速放缓（4.3 字/秒，-22.0%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "发现大型红烧土房屋基址一座",
+      "start_ms": 4670,
+      "end_ms": 8532,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.707,
+        "change_pct": -22.7,
+        "trend": "similar",
+        "voiced_frames": 369
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.92,
+        "change_db": -2.04,
+        "trend": "similar",
+        "compared_to_ms": [
+          220,
+          3080
+        ],
+        "window_ms": [
+          3480,
+          7040
+        ],
+        "overlap_ms": 2370,
+        "overlap_ratio": 0.61,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 3862,
+        "chars_per_sec": 3.37,
+        "baseline_chars_per_sec": 4.9,
+        "rate_change_pct": -31.2,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.95
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 39,
+        "usable_frames": 39,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -2.43,
+        "peak_pitch_delta_deg": 1.4,
+        "peak_gaze_down_delta": 0.376,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "slower"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              4670,
+              8532
+            ],
+            "detail": "语速放缓（3.37 字/秒，-31.2%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "从现场揭露，",
+      "start_ms": 9108,
+      "end_ms": 10490,
+      "pause_before_ms": 576,
+      "pause_before": {
+        "start_ms": 8532,
+        "end_ms": 9108
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 1.119,
+        "change_pct": 58.3,
+        "trend": "louder",
+        "voiced_frames": 138
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.14,
+        "change_db": 0.97,
+        "trend": "similar",
+        "compared_to_ms": [
+          7240,
+          8440
+        ],
+        "window_ms": [
+          9100,
+          13040
+        ],
+        "overlap_ms": 1382,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 5,
+        "duration_ms": 1382,
+        "chars_per_sec": 3.62,
+        "baseline_chars_per_sec": 4.3,
+        "rate_change_pct": -15.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 13,
+        "usable_frames": 13,
+        "ambiguous_frames": 0,
+        "coverage": 0.93,
+        "baseline_pitch_deg": -2.42,
+        "peak_pitch_delta_deg": 2.2,
+        "peak_gaze_down_delta": 0.351,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              8532,
+              9108
+            ],
+            "detail": "句前停顿 576 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "部分推测，",
+      "start_ms": 10490,
+      "end_ms": 11370,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 0.737,
+        "change_pct": -34.1,
+        "trend": "quieter",
+        "voiced_frames": 88
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.14,
+        "change_db": 0.97,
+        "trend": "similar",
+        "compared_to_ms": [
+          7240,
+          8440
+        ],
+        "window_ms": [
+          9100,
+          13040
+        ],
+        "overlap_ms": 880,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 880,
+        "chars_per_sec": 4.55,
+        "baseline_chars_per_sec": 3.96,
+        "rate_change_pct": 14.9,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 9,
+        "usable_frames": 9,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -2.31,
+        "peak_pitch_delta_deg": 1.4,
+        "peak_gaze_down_delta": 0.375,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "其平面呈长方形。",
+      "start_ms": 11370,
+      "end_ms": 13045,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s06",
+      "loudness": {
+        "egemaps_loudness_median": 0.8067,
+        "change_pct": 9.5,
+        "trend": "similar",
+        "voiced_frames": 168
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.14,
+        "change_db": 0.97,
+        "trend": "similar",
+        "compared_to_ms": [
+          7240,
+          8440
+        ],
+        "window_ms": [
+          9100,
+          13040
+        ],
+        "overlap_ms": 1670,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1675,
+        "chars_per_sec": 4.18,
+        "baseline_chars_per_sec": 4.3,
+        "rate_change_pct": -2.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 17,
+        "usable_frames": 17,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -2.02,
+        "peak_pitch_delta_deg": 3.0,
+        "peak_gaze_down_delta": 0.403,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03",
+      "turn-0001-s04"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3508,
+          4670
+        ],
+        "text": "经考古发掘，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“经考古发掘，”）：句前停顿 352 ms；语速放缓（4.3 字/秒，-22.0%）"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          4670,
+          8532
+        ],
+        "text": "发现大型红烧土房屋基址一座",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“发现大型红烧土房屋基址一座”）：语速放缓（3.37 字/秒，-31.2%）"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          9108,
+          10490
+        ],
+        "text": "从现场揭露，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“从现场揭露，”）：句前停顿 576 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 6,
+      "clauses_with_nonverbal_cues": 3,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 4,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 2,
+        "vision": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "known": [
+    {
+      "id": "turn-0001/known/1",
+      "kind": "fact",
+      "text": "本人最近天天做实习笔试题，下周有三场。",
+      "refs": [
+        "turn-0001-s01"
+      ]
+    },
+    {
+      "id": "turn-0001/known/2",
+      "kind": "fact",
+      "text": "跟本人一起投简历的室友昨天签约了。",
+      "refs": [
+        "turn-0001-s02"
+      ]
+    },
+    {
+      "id": "turn-0001/known/3",
+      "kind": "fact",
+      "text": "本人还有一套题没刷完。",
+      "refs": [
+        "turn-0001-s03"
+      ]
+    },
+    {
+      "id": "turn-0002/known/2",
+      "kind": "fact",
+      "text": "本人一做计时题就停在那儿。",
+      "refs": [
+        "turn-0002-s02"
+      ]
+    },
+    {
+      "id": "turn-0003/known/1",
+      "kind": "fact",
+      "text": "昨天本人刚点开模拟卷，室友在旁边跟家里报喜，本人就把计时器按停了。",
+      "refs": [
+        "turn-0003-s01",
+        "turn-0003-s02"
+      ]
+    },
+    {
+      "id": "turn-0004/known/1",
+      "kind": "feeling",
+      "text": "本人确实很在意室友先签约了。",
+      "refs": [
+        "turn-0004-s01"
+      ],
+      "resolves": "turn-0001/hypotheses/1",
+      "resolved_text": "本人可能在意自己与室友求职进展的差距。",
+      "resolution": "confirmed"
+    },
+    {
+      "id": "turn-0004/known/2",
+      "kind": "feeling",
+      "text": "本人怕自己怎么练也赶不上室友。",
+      "refs": [
+        "turn-0004-s02"
+      ]
+    },
+    {
+      "id": "turn-0005/known/1",
+      "kind": "need",
+      "text": "本人今晚不想先被安排做题计划。",
+      "refs": [
+        "turn-0005-s01"
+      ]
+    },
+    {
+      "id": "turn-0005/known/2",
+      "kind": "need",
+      "text": "本人想讲讲老拿自己跟室友比有多累。",
+      "refs": [
+        "turn-0005-s02"
+      ]
+    },
+    {
+      "id": "turn-0005/known/3",
+      "kind": "feeling",
+      "text": "本人觉得老拿自己跟室友比很累。",
+      "refs": [
+        "turn-0005-s02"
+      ]
+    }
+  ],
+  "focus": {
+    "text": "本人想倾诉反复拿自己和室友比较带来的疲累，今晚暂不想被安排做题计划。",
+    "refs": [
+      "turn-0005-s01",
+      "turn-0005-s02"
+    ]
+  },
+  "observations": [
+    {
+      "segment_id": "turn-0001-s01",
+      "current": false,
+      "text": "我最近天天做实习笔试题，下周有三场。",
+      "time_ms": [
+        2000,
+        5400
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s02",
+      "current": false,
+      "text": "跟我一起投简历的室友昨天签约了。",
+      "time_ms": [
+        6900,
+        10300
+      ],
+      "cues": [
+        {
+          "id": "turn-0001-s02#pause",
+          "modality": "audio",
+          "time_ms": [
+            5400,
+            6900
+          ],
+          "detail": "句前停顿 1500 ms"
+        },
+        {
+          "id": "turn-0001-s02#loudness",
+          "modality": "audio",
+          "time_ms": [
+            6900,
+            9600
+          ],
+          "detail": "声音变轻"
+        },
+        {
+          "id": "turn-0001-s02#vision",
+          "modality": "video",
+          "time_ms": [
+            7150,
+            8650
+          ],
+          "detail": "头部短暂下移"
+        }
+      ],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s03",
+      "current": false,
+      "text": "我还有一套题没刷完。",
+      "time_ms": [
+        10300,
+        13700
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0002-s02",
+      "current": false,
+      "text": "我一做计时题就停在那儿。",
+      "time_ms": [
+        23400,
+        26800
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0003-s01",
+      "current": false,
+      "text": "昨天我刚点开模拟卷。",
+      "time_ms": [
+        38000,
+        41400
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0003-s02",
+      "current": false,
+      "text": "室友在旁边跟家里报喜，我就把计时器按停了。",
+      "time_ms": [
+        41400,
+        44800
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0004-s01",
+      "current": false,
+      "text": "我确实很在意她先签了。",
+      "time_ms": [
+        56000,
+        59400
+      ],
+      "cues": [],
+      "reported_feelings": [
+        "本人确实很在意室友先签约了。"
+      ]
+    },
+    {
+      "segment_id": "turn-0004-s02",
+      "current": false,
+      "text": "我怕自己怎么练也赶不上她。",
+      "time_ms": [
+        59400,
+        62800
+      ],
+      "cues": [],
+      "reported_feelings": [
+        "本人怕自己怎么练也赶不上室友。"
+      ]
+    },
+    {
+      "segment_id": "turn-0005-s01",
+      "current": true,
+      "text": "今晚先别给我安排做题计划。",
+      "time_ms": [
+        74000,
+        77400
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0005-s02",
+      "current": true,
+      "text": "我想讲讲老拿自己跟她比有多累。",
+      "time_ms": [
+        77400,
+        80800
+      ],
+      "cues": [],
+      "reported_feelings": [
+        "本人觉得老拿自己跟室友比很累。"
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "turn-0003/hypotheses/1",
+      "status": "deferred",
+      "text": "本人可能因室友在旁边通话而分了注意，按停计时器未必与求职进展比较有关。",
+      "refs": [
+        "turn-0003-s02"
+      ]
+    }
+  ],
+  "direction": {
+    "mode": "support",
+    "text": "给本人倾诉反复比较带来的疲累留出空间，暂缓做题计划和追问。",
+    "refs": [
+      "turn-0005-s01",
+      "turn-0005-s02"
+    ]
+  }
+}

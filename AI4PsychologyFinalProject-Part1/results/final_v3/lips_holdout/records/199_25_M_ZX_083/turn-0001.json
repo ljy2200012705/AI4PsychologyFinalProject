@@ -1,0 +1,553 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/199_25_M_ZX_083.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      280,
+      1540
+    ],
+    [
+      1560,
+      2340
+    ],
+    [
+      3040,
+      3900
+    ],
+    [
+      4120,
+      5320
+    ],
+    [
+      5640,
+      7940
+    ],
+    [
+      7960,
+      8780
+    ],
+    [
+      9080,
+      9580
+    ],
+    [
+      9620,
+      10360
+    ]
+  ],
+  "decision_ms": 10624,
+  "speech_end_vad_ms": 10360,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 2388,
+        "end_ms": 3028,
+        "duration_ms": 640
+      },
+      {
+        "start_ms": 5364,
+        "end_ms": 5652,
+        "duration_ms": 288
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 10560000,
+    "speech_intervals_ms": [
+      [
+        276,
+        2388
+      ],
+      [
+        3028,
+        3956
+      ],
+      [
+        4116,
+        5364
+      ],
+      [
+        5652,
+        8884
+      ],
+      [
+        9076,
+        10420
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 280,
+        "end_ms": 2320,
+        "rms_dbfs": -17.4,
+        "k_weighted_dbfs": -18.57,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3040,
+        "end_ms": 3880,
+        "rms_dbfs": -13.79,
+        "k_weighted_dbfs": -14.98,
+        "compared_to_ms": [
+          280,
+          2320
+        ],
+        "change_db": 3.59,
+        "trend": "louder",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 4120,
+        "end_ms": 5280,
+        "rms_dbfs": -16.82,
+        "k_weighted_dbfs": -18.18,
+        "compared_to_ms": [
+          3040,
+          3880
+        ],
+        "change_db": -3.2,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 5660,
+        "end_ms": 8740,
+        "rms_dbfs": -17.53,
+        "k_weighted_dbfs": -19.18,
+        "compared_to_ms": [
+          4120,
+          5280
+        ],
+        "change_db": -1.0,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03",
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 9080,
+        "end_ms": 10340,
+        "rms_dbfs": -16.89,
+        "k_weighted_dbfs": -19.23,
+        "compared_to_ms": [
+          5660,
+          8740
+        ],
+        "change_db": -0.05,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 10624000,
+    "alignment_audio_through_us": 10560000,
+    "vision_through_us": 10466667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -3.6071248779609415,
+  "clauses": [
+    {
+      "text": "衣柜、梳妆台等家具的布置。",
+      "start_ms": 290,
+      "end_ms": 2388,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.7708,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 210
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.57,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          280,
+          2320
+        ],
+        "overlap_ms": 2030,
+        "overlap_ratio": 0.97,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 2098,
+        "chars_per_sec": 5.24,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 21,
+        "usable_frames": 21,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -3.83,
+        "peak_pitch_delta_deg": 2.0,
+        "peak_gaze_down_delta": 0.366,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "衣柜作为储物的主力军，",
+      "start_ms": 3028,
+      "end_ms": 5364,
+      "pause_before_ms": 640,
+      "pause_before": {
+        "start_ms": 2388,
+        "end_ms": 3028
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.8455,
+        "change_pct": 9.7,
+        "trend": "similar",
+        "voiced_frames": 218
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.18,
+        "change_db": -3.2,
+        "trend": "quieter",
+        "compared_to_ms": [
+          3040,
+          3880
+        ],
+        "window_ms": [
+          4120,
+          5280
+        ],
+        "overlap_ms": 1160,
+        "overlap_ratio": 0.5,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 10,
+        "duration_ms": 2336,
+        "chars_per_sec": 4.28,
+        "baseline_chars_per_sec": 5.24,
+        "rate_change_pct": -18.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.93
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 23,
+        "usable_frames": 23,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -3.83,
+        "peak_pitch_delta_deg": 2.3,
+        "peak_gaze_down_delta": 0.32,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause",
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "pause",
+          "quieter"
+        ],
+        "cooccurrence": "multimodal_withdrawal_cluster",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              2388,
+              3028
+            ],
+            "detail": "句前停顿 640 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              4120,
+              5280
+            ],
+            "detail": "相对前窗音量变轻（-3.2 dB）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "其位置应选择在方便取用衣物，",
+      "start_ms": 5652,
+      "end_ms": 7910,
+      "pause_before_ms": 288,
+      "pause_before": {
+        "start_ms": 5364,
+        "end_ms": 5652
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.8311,
+        "change_pct": -1.7,
+        "trend": "similar",
+        "voiced_frames": 225
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.18,
+        "change_db": -1.0,
+        "trend": "similar",
+        "compared_to_ms": [
+          4120,
+          5280
+        ],
+        "window_ms": [
+          5660,
+          8740
+        ],
+        "overlap_ms": 2250,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2258,
+        "chars_per_sec": 5.76,
+        "baseline_chars_per_sec": 4.76,
+        "rate_change_pct": 21.0,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 23,
+        "usable_frames": 23,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -3.49,
+        "peak_pitch_delta_deg": 1.7,
+        "peak_gaze_down_delta": 0.118,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              5364,
+              5652
+            ],
+            "detail": "句前停顿 288 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "且不影响卧室动静的地方。",
+      "start_ms": 7910,
+      "end_ms": 10345,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.72,
+        "change_pct": -13.4,
+        "trend": "similar",
+        "voiced_frames": 225
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.23,
+        "change_db": -0.05,
+        "trend": "similar",
+        "compared_to_ms": [
+          5660,
+          8740
+        ],
+        "window_ms": [
+          9080,
+          10340
+        ],
+        "overlap_ms": 1260,
+        "overlap_ratio": 0.52,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 2435,
+        "chars_per_sec": 4.52,
+        "baseline_chars_per_sec": 5.24,
+        "rate_change_pct": -13.7,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.92
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 24,
+        "usable_frames": 24,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -3.59,
+        "peak_pitch_delta_deg": 3.1,
+        "peak_gaze_down_delta": 0.275,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [
+      {
+        "segment_id": "turn-0001-s02",
+        "text": "衣柜作为储物的主力军，",
+        "pattern": "multimodal_withdrawal_cluster",
+        "dimensions": [
+          "pause",
+          "quieter"
+        ],
+        "cues": [
+          "hesitation_pause",
+          "voice_quieter"
+        ]
+      }
+    ],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3028,
+          5364
+        ],
+        "text": "衣柜作为储物的主力军，",
+        "cooccurrence": "multimodal_withdrawal_cluster",
+        "summary": "turn-0001-s02（“衣柜作为储物的主力军，”）：句前停顿 640 ms；相对前窗音量变轻（-3.2 dB）"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          5652,
+          7910
+        ],
+        "text": "其位置应选择在方便取用衣物，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“其位置应选择在方便取用衣物，”）：句前停顿 288 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 1,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

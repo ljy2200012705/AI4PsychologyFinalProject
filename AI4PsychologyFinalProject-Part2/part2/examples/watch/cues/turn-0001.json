@@ -1,0 +1,98 @@
+{
+  "known": [
+    {
+      "id": "turn-0001/known/1",
+      "kind": "fact",
+      "text": "本人在练习毕业答辩，规定时间为八分钟，但总是讲到十分钟。",
+      "refs": [
+        "turn-0001-s01"
+      ]
+    },
+    {
+      "id": "turn-0001/known/2",
+      "kind": "fact",
+      "text": "本人刚低头看手表确认时间。",
+      "refs": [
+        "turn-0001-s02"
+      ]
+    },
+    {
+      "id": "turn-0001/known/3",
+      "kind": "fact",
+      "text": "本人练习答辩时后面两页总是讲不完。",
+      "refs": [
+        "turn-0001-s03"
+      ]
+    }
+  ],
+  "focus": {
+    "text": "毕业答辩练习总超出八分钟，后面两页讲不完。",
+    "refs": [
+      "turn-0001-s01",
+      "turn-0001-s03"
+    ]
+  },
+  "observations": [
+    {
+      "segment_id": "turn-0001-s01",
+      "current": true,
+      "text": "我在练毕业答辩，规定八分钟，我总讲到十分钟。",
+      "time_ms": [
+        2000,
+        5400
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s02",
+      "current": true,
+      "text": "我刚低头看了下手表，确认一下时间。",
+      "time_ms": [
+        6350,
+        9750
+      ],
+      "cues": [
+        {
+          "id": "turn-0001-s02#pause",
+          "modality": "audio",
+          "time_ms": [
+            5400,
+            6350
+          ],
+          "detail": "句前停顿 950 ms"
+        },
+        {
+          "id": "turn-0001-s02#vision",
+          "modality": "video",
+          "time_ms": [
+            6450,
+            7800
+          ],
+          "detail": "头部短暂下移"
+        }
+      ],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s03",
+      "current": true,
+      "text": "后面两页总是讲不完。",
+      "time_ms": [
+        9750,
+        13150
+      ],
+      "cues": [],
+      "reported_feelings": []
+    }
+  ],
+  "hypotheses": [],
+  "direction": {
+    "mode": "explore",
+    "text": "了解答辩练习中时间主要花在了哪些部分。",
+    "refs": [
+      "turn-0001-s01",
+      "turn-0001-s03"
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "known": [
+    {
+      "id": "turn-0001/known/1",
+      "kind": "fact",
+      "text": "本人所在小组周五要做汇报，幻灯片还在修改。",
+      "refs": [
+        "turn-0001-s01"
+      ]
+    },
+    {
+      "id": "turn-0001/known/2",
+      "kind": "fact",
+      "text": "交上去的那版幻灯片封面没有写本人的名字。",
+      "refs": [
+        "turn-0001-s02"
+      ]
+    },
+    {
+      "id": "turn-0001/known/3",
+      "kind": "fact",
+      "text": "小组明天还要再排练一遍。",
+      "refs": [
+        "turn-0001-s03"
+      ]
+    }
+  ],
+  "focus": {
+    "text": "小组汇报临近，已提交的幻灯片封面却没有本人的名字。",
+    "refs": [
+      "turn-0001-s01",
+      "turn-0001-s02",
+      "turn-0001-s02#loudness",
+      "turn-0001-s02#prosody"
+    ]
+  },
+  "observations": [
+    {
+      "segment_id": "turn-0001-s01",
+      "current": true,
+      "text": "我们周五要做小组汇报，幻灯片还在改。",
+      "time_ms": [
+        2000,
+        5400
+      ],
+      "cues": [],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s02",
+      "current": true,
+      "text": "交上去的那版封面没写我的名字。",
+      "time_ms": [
+        5400,
+        8800
+      ],
+      "cues": [
+        {
+          "id": "turn-0001-s02#loudness",
+          "modality": "audio",
+          "time_ms": [
+            5400,
+            8000
+          ],
+          "detail": "声音变响"
+        },
+        {
+          "id": "turn-0001-s02#prosody",
+          "modality": "audio",
+          "time_ms": [
+            5400,
+            8800
+          ],
+          "detail": "语速加快"
+        }
+      ],
+      "reported_feelings": []
+    },
+    {
+      "segment_id": "turn-0001-s03",
+      "current": true,
+      "text": "明天还得再排练一遍。",
+      "time_ms": [
+        8800,
+        12200
+      ],
+      "cues": [],
+      "reported_feelings": []
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "turn-0001/hypotheses/1",
+      "status": "active",
+      "text": "本人可能在意封面漏名意味着自己的参与没有得到认可。",
+      "refs": [
+        "turn-0001-s02",
+        "turn-0001-s02#loudness",
+        "turn-0001-s02#prosody"
+      ]
+    }
+  ],
+  "direction": {
+    "mode": "verify",
+    "text": "分清漏名对本人而言是否关乎参与得到认可，还是主要在意更正封面或其他方面。",
+    "target": "turn-0001/hypotheses/1",
+    "refs": [
+      "turn-0001-s02",
+      "turn-0001-s02#loudness",
+      "turn-0001-s02#prosody"
+    ]
+  }
+}

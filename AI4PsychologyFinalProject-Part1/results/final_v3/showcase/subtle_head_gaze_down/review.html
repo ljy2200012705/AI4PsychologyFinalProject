@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短句回放与标注</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; padding: 32px 22px; max-width: 1100px; background: #f3f5f4;
+         color: #202b29; font: 16px/1.55 system-ui, sans-serif; }
+  h1 { margin: 0 0 18px; font-size: clamp(24px, 5vw, 38px); }
+  h2 { font-size: 20px; margin: 8px 0; }
+  section, details { margin: 16px 0; padding: 16px; background: white;
+                     border: 1px solid #d7dfdb; border-radius: 10px; }
+  video { display: block; width: 100%; max-height: 55vh; background: #182322; border-radius: 8px; }
+  button, input, select { font: inherit; }
+  button { cursor: pointer; padding: 6px 10px; border-radius: 6px; border: 1px solid #77918c;
+           background: #f4f9f7; color: #183a34; }
+  button:hover { background: #e0eee8; }
+  button.primary { color: white; background: #236458; }
+  input, select { min-width: 0; width: 100%; padding: 6px; border: 1px solid #9badab; border-radius: 5px; }
+  input[type=file] { width: auto; max-width: 100%; padding: 4px; }
+  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+         gap: 10px; border-top: 1px solid #d7dfdb; padding: 12px 0; align-items: end; }
+  .row label { display: block; }
+  .row .transcript { grid-column: 1 / -1; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }
+  .row .controls { grid-column: 1 / -1; margin-top: 0; }
+  .results { list-style: none; padding: 0; }
+  .results li { padding: 9px 0; border-top: 1px solid #d7dfdb; }
+  .hint, #time { color: #49645f; }
+  :focus-visible { outline: 2px solid #216458; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<h1>短句回放与标注</h1>
+<section>
+  <video id="media" controls playsinline preload="metadata"></video>
+  <div class="controls">
+    <output id="time">0 ms</output>
+    <button type="button" id="slower">0.5×</button>
+    <button type="button" id="normal">1×</button>
+    <label>重新打开同一媒体 <input id="local" type="file" accept="video/*,audio/*"></label>
+  </div>
+</section>
+<section>
+  <h2>人工标注</h2>
+  <p class="hint">播放媒体并记录每句起止。视频线索可标为未知。把导出的 JSON 保存到本页面所在目录，或调整 <code>media</code> 路径。</p>
+  <form id="form">
+    <div id="rows"></div>
+    <div class="controls">
+      <button type="button" id="add">添加短句</button>
+      <button type="submit" class="primary">导出标注 JSON</button>
+    </div>
+  </form>
+</section>
+<details>
+  <summary>查看机器结果</summary>
+  <div id="turn-status"></div>
+  <ul id="predictions" class="results"></ul>
+  <ul id="level-windows" class="results"></ul>
+</details>
+<template id="row">
+  <div class="row">
+    <label class="transcript">原话 <input name="text" required autocomplete="off"></label>
+    <label>起点（ms） <input name="start_ms" type="number" min="0" required></label>
+    <label>终点（ms） <input name="end_ms" type="number" min="1" required></label>
+    <label>轮次 <input name="turn" type="number" min="1" value="1" required></label>
+    <label>句前停顿（ms） <input name="pause_before_ms" type="number" min="1"></label>
+    <label>头部动作 <select name="head">
+      <option value="">留空</option><option value="down">低头</option>
+      <option value="no_down_observed">未观察到低头</option><option value="unknown">未知</option>
+    </select></label>
+    <label>相对响度 <select name="loudness">
+      <option value="">留空</option><option value="quieter">变轻</option>
+      <option value="similar">相近</option><option value="louder">变响</option>
+    </select></label>
+    <div class="controls">
+      <button type="button" data-stamp="start_ms">设为起点</button>
+      <button type="button" data-stamp="end_ms">设为终点</button>
+      <button type="button" data-play>回放此句</button>
+      <button type="button" data-remove>移除</button>
+    </div>
+  </div>
+</template>
+<script id="payload" type="application/json">{"file": "review-preview.webm", "filename": "video_0038_0015.mp4", "manifest_path": "../../../../data/chsims/media/video_0038_0015.mp4", "id": "video_0038_0015", "turns": [{"schema_version": 2, "turn_id": "turn-0001", "media": "../../../../data/chsims/media/video_0038_0015.mp4", "trigger": "eof", "vad_intervals_ms": [[20, 100], [160, 2040], [2120, 2923]], "decision_ms": 2923, "speech_end_vad_ms": 2923, "endpoint": {"policy": "adaptive", "state": "partial", "checks": [], "resumed_pauses": []}, "acoustic": {"speech_source": "silero_v6_2_1", "input_through_us": 2922688, "speech_intervals_ms": [[160, 2923]], "level_basis": "k_weighted_dbfs", "level_windows": [{"start_ms": 160, "end_ms": 1840, "rms_dbfs": -18.32, "k_weighted_dbfs": -19.98, "compared_to_ms": null, "change_db": null, "trend": "unknown", "segment_ids": ["turn-0001-s01"]}, {"start_ms": 2220, "end_ms": 2900, "rms_dbfs": -19.16, "k_weighted_dbfs": -20.86, "compared_to_ms": [160, 1840], "change_db": -0.87, "trend": "similar", "segment_ids": ["turn-0001-s02"]}]}, "vision_mode": "adaptive", "causal": {"input_through_us": 2922688, "alignment_audio_through_us": 2922688, "vision_through_us": 2875000}, "transcript_status": "ok", "head_reference_pitch_deg": 1.1114365173780065, "clauses": [{"text": "你们那个电视台钱没发多少，", "start_ms": 170, "end_ms": 2150, "pause_before_ms": null, "pause_before": null, "pause_grade": null, "boundary_source": "paraformer", "segment_id": "turn-0001-s01", "loudness": {"egemaps_loudness_median": 0.7905, "change_pct": null, "trend": "unknown", "voiced_frames": 197}, "refined_loudness": {"basis": "k_weighted_dbfs", "level_dbfs": -19.98, "change_db": null, "trend": "unknown", "compared_to_ms": null, "window_ms": [160, 1840], "overlap_ms": 1670, "overlap_ratio": 0.84, "source": "acoustic_level_window"}, "prosody": {"char_count": 12, "duration_ms": 1980, "chars_per_sec": 6.06, "baseline_chars_per_sec": null, "rate_change_pct": null, "rate_trend": "unknown", "voiced_ratio": 1.0}, "head": {"state": "no_down_observed", "cue_kind": "none", "frames": 20, "usable_frames": 20, "ambiguous_frames": 0, "coverage": 1.0, "baseline_pitch_deg": 2.36, "peak_pitch_delta_deg": 4.3, "peak_gaze_down_delta": 0.744, "down_duration_ms": 0, "events": [], "reason": null}, "available": {"text": true, "audio": true, "video": true}, "nonverbal_summary": {"salient_cues": [], "withdrawal_dimensions": [], "cooccurrence": "neutral", "evidence": []}}, {"text": "整天就让你加班。", "start_ms": 2150, "end_ms": 2923, "pause_before_ms": 0, "pause_before": null, "pause_grade": "none", "boundary_source": "paraformer", "segment_id": "turn-0001-s02", "loudness": {"egemaps_loudness_median": 0.6245, "change_pct": -21.0, "trend": "similar", "voiced_frames": 74}, "refined_loudness": {"basis": "k_weighted_dbfs", "level_dbfs": -20.86, "change_db": -0.87, "trend": "similar", "compared_to_ms": [160, 1840], "window_ms": [2220, 2900], "overlap_ms": 680, "overlap_ratio": 0.88, "source": "acoustic_level_window"}, "prosody": {"char_count": 7, "duration_ms": 773, "chars_per_sec": 9.06, "baseline_chars_per_sec": 6.06, "rate_change_pct": 49.5, "rate_trend": "faster", "voiced_ratio": 1.0}, "head": {"state": "down", "cue_kind": "head_and_gaze_down", "frames": 7, "usable_frames": 7, "ambiguous_frames": 0, "coverage": 0.88, "baseline_pitch_deg": 1.11, "peak_pitch_delta_deg": 11.3, "peak_gaze_down_delta": 0.775, "down_duration_ms": 715, "events": [{"label": "head_and_gaze_down", "start_ms": 2208, "end_ms": 2923, "peak_pitch_delta_deg": 11.3, "peak_gaze_down_delta": 0.775}], "reason": null}, "available": {"text": true, "audio": true, "video": true}, "nonverbal_summary": {"salient_cues": ["speech_faster", "head_and_gaze_down"], "withdrawal_dimensions": ["vision_down"], "cooccurrence": "single_modality_cue", "evidence": [{"segment_id": "turn-0001-s02", "modality": "audio", "dimension": "prosody", "cue": "speech_faster", "time_range_ms": [2150, 2923], "detail": "语速加快（9.06 字/秒，+49.5%）", "available": true}, {"segment_id": "turn-0001-s02", "modality": "video", "dimension": "vision", "cue": "head_and_gaze_down", "time_range_ms": [2208, 2923], "detail": "轻度低头伴视线向下（俯仰 +11.3°，视线 +0.78，持续 715 ms）", "available": true}]}}], "handoff": {"schema": "part1_to_part2_v1", "turn_id": "turn-0001", "endpoint_state": "partial", "modality_availability": {"text_ratio": 1.0, "audio_ratio": 1.0, "video_ratio": 1.0, "unavailable_video_segments": [], "unavailable_audio_segments": []}, "salient_segments": ["turn-0001-s02"], "multimodal_clusters": [], "observations": [{"segment_id": "turn-0001-s02", "time_range_ms": [2150, 2923], "text": "整天就让你加班。", "cooccurrence": "single_modality_cue", "summary": "turn-0001-s02（“整天就让你加班。”）：语速加快（9.06 字/秒，+49.5%）；轻度低头伴视线向下（俯仰 +11.3°，视线 +0.78，持续 715 ms）"}], "information_gain": {"total_clauses": 2, "clauses_with_nonverbal_cues": 1, "nonverbal_coverage_ratio": 0.5, "verifiable_cue_count": 2, "cues_by_dimension": {"pause": 0, "loudness": 0, "prosody": 1, "vision": 1}}}}]}</script>
+<script>
+  const payload = JSON.parse(document.querySelector("#payload").textContent);
+  const media = document.querySelector("#media");
+  const rows = document.querySelector("#rows");
+  const currentTime = document.querySelector("#time");
+  let stopAt = null;
+  let localURL = null;
+  media.src = payload.file;
+  const now = () => Math.round(media.currentTime * 1000);
+
+  function tick() {
+    currentTime.value = `${now()} ms`;
+    if (stopAt !== null && now() >= stopAt) {
+      media.pause();
+      stopAt = null;
+    }
+    if (!media.paused && !media.ended) requestAnimationFrame(tick);
+  }
+  media.addEventListener("play", tick);
+  media.addEventListener("seeked", () => { currentTime.value = `${now()} ms`; });
+  media.addEventListener("ended", () => { stopAt = null; });
+
+  function play(start, end) {
+    if (!(end > start)) return;
+    media.currentTime = start / 1000;
+    stopAt = end;
+    media.play().catch(() => { stopAt = null; });
+  }
+
+  document.querySelector("#slower").onclick = () => { media.playbackRate = 0.5; };
+  document.querySelector("#normal").onclick = () => { media.playbackRate = 1; };
+  document.querySelector("#local").onchange = (event) => {
+    const file = event.target.files[0];
+    if (!file) return;
+    if (file.name !== payload.filename) {
+      alert(`请选择 ${payload.filename}。`);
+      return;
+    }
+    if (localURL) URL.revokeObjectURL(localURL);
+    localURL = URL.createObjectURL(file);
+    media.src = localURL;
+    stopAt = null;
+  };
+  function addRow() {
+    rows.append(document.querySelector("#row").content.cloneNode(true));
+    rows.lastElementChild.querySelector('[name="text"]').focus();
+  }
+  document.querySelector("#add").onclick = addRow;
+  rows.addEventListener("click", (event) => {
+    const button = event.target.closest("button");
+    if (!button) return;
+    const row = button.closest(".row");
+    const value = (name) => Number(row.querySelector(`[name="${name}"]`).value);
+    if (button.dataset.stamp) row.querySelector(`[name="${button.dataset.stamp}"]`).value = now();
+    if ("play" in button.dataset) play(value("start_ms"), value("end_ms"));
+    if ("remove" in button.dataset) row.remove();
+  });
+  document.querySelector("#form").onsubmit = (event) => {
+    event.preventDefault();
+    const clauses = [...rows.children].map((row) => {
+      const label = {};
+      for (const control of row.querySelectorAll("input,select")) {
+        if (control.value !== "") label[control.name] =
+          control.type === "number" ? Number(control.value) : control.value.trim();
+      }
+      return label;
+    }).sort((left, right) => left.start_ms - right.start_ms);
+    if (!clauses.length || clauses.some((c) => !c.text || c.end_ms <= c.start_ms)) {
+      alert("请添加有效的原话及起止时间。");
+      return;
+    }
+    const turns = new Set(clauses.map((c) => c.turn));
+    const output = {provenance: "manual_review", samples: [
+      {id: payload.id, media: payload.manifest_path, expected_turns: turns.size, clauses}
+    ]};
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(new Blob([JSON.stringify(output, null, 2)], {type: "application/json"}));
+    link.download = `${payload.id}-annotations.json`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+  };
+  const motion = {down: "低头/视线向下", no_down_observed: "未观察到低头", unknown: "未知"};
+  const cueKind = {head_down: "明显低头", head_and_gaze_down: "轻度低头+视线向下", gaze_down: "持续视线向下", none: "无明显低头", unknown: "未知"};
+  const loudness = {quieter: "变轻", similar: "相近", louder: "变响", unknown: "未知"};
+  const rateTrend = {slower: "语速放缓", faster: "语速加快", normal: "语速平稳", unknown: "语速未知"};
+  const endStatus = {predicted_end: "模型判断结束", fixed_silence_end: "达到固定静音阈值",
+                     uncertain_timeout: "等到超时，结束仍不确定", manual: "手动提交", partial: "媒体结束或截断时仍待判定"};
+  for (const turn of payload.turns) {
+    if (turn.endpoint) {
+      const status = document.createElement("p");
+      const pauses = turn.endpoint.resumed_pauses.map((item) => `${item.duration_ms} ms`).join("、");
+      status.textContent = `${turn.turn_id} · ${endStatus[turn.endpoint.state]}（${turn.endpoint.policy}）` +
+        (pauses ? ` · 停顿后继续发言 ${pauses}` : "");
+      document.querySelector("#turn-status").append(status);
+    }
+    if (turn.handoff?.observations?.length) {
+      for (const obs of turn.handoff.observations) {
+        const note = document.createElement("p");
+        note.className = "hint";
+        note.textContent = `【交接线索】${obs.summary}`;
+        document.querySelector("#turn-status").append(note);
+      }
+    }
+    for (const clause of turn.clauses) {
+      const li = document.createElement("li");
+      const button = document.createElement("button");
+      button.textContent = `回放 ${clause.segment_id}`;
+      button.onclick = () => play(clause.start_ms, clause.end_ms);
+      const text = clause.text ?? "转写不可用";
+      const gap = clause.pause_before_ms ?? "—";
+      const refLoud = clause.refined_loudness;
+      const loudText = refLoud && refLoud.trend !== "unknown"
+        ? `K加权响度${loudness[refLoud.trend]}（${refLoud.change_db > 0 ? "+" : ""}${refLoud.change_db} dB）`
+        : `eGeMAPS 响度${loudness[clause.loudness.trend]}`;
+      const rateText = clause.prosody?.chars_per_sec
+        ? ` · ${clause.prosody.chars_per_sec} 字/秒（${rateTrend[clause.prosody.rate_trend]}）`
+        : "";
+      const visText = clause.head.cue_kind ? cueKind[clause.head.cue_kind] : motion[clause.head.state];
+      li.append(button, ` ${text} · ${clause.start_ms}–${clause.end_ms} ms · 停顿 ${gap} ms · ${loudText}${rateText} · ${visText}`);
+      document.querySelector("#predictions").append(li);
+    }
+    for (const window of turn.acoustic?.level_windows ?? []) {
+      const li = document.createElement("li");
+      const button = document.createElement("button");
+      button.textContent = "回放声学窗";
+      button.onclick = () => play(window.start_ms, window.end_ms);
+      const change = window.change_db === null ? "" : ` · 相邻窗变化 ${window.change_db} dB`;
+      const basis = turn.acoustic.level_basis ?? "rms_dbfs";
+      const level = basis === "k_weighted_dbfs" ? "K 加权能量" : "RMS";
+      const prior = window.compared_to_ms ? ` · 前窗 ${window.compared_to_ms.join("–")} ms` : "";
+      li.append(button, ` ${window.start_ms}–${window.end_ms} ms · ${level} ${window[basis]} dBFS${prior}${change} · ${loudness[window.trend]}`);
+      document.querySelector("#level-windows").append(li);
+    }
+  }
+  addRow();
+</script>
+</body>
+</html>

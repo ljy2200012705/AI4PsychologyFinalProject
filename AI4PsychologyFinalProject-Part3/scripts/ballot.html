@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TITLE_HERE</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f5ed;margin:4% auto;padding:0 18px;max-width:840px;font:16px/1.7 system-ui;color:#183e3e}section{background:white;border:1px solid #dadfd6;border-radius:16px;margin:22px auto;padding:24px}h1{font-size:24px}h2{font-size:16px;color:#426963}article{background:#edf5f4;padding:14px;margin:8px 0;border-radius:10px}label{margin-right:18px;white-space:nowrap}textarea{display:block;border:1px solid #ccc;border-radius:7px;width:100%;font:inherit;padding:6px}button{padding:12px 32px;border:0;background:#185951;color:white;font:inherit;border-radius:9px}input{accent-color:#24554d}
+</style><h1>TITLE_HERE</h1><p>请回忆扮演时的需要，比较两种回应。两句同样合适或同样不合适，可以选持平。完成后下载答案，交给负责汇总的同学。所有内容仅保存在此页面和你下载的文件里。</p>
+<form id="ballot"><button>下载匿名答案</button></form>
+<script>
+const qs=QUESTIONS_HERE, form=document.querySelector('form');
+for (const [i,q] of qs.entries()) {
+ const section=document.createElement('section');form.insertBefore(section,form.lastElementChild);
+ const add=(tag,text)=>{let c=document.createElement(tag);c.textContent=text;section.append(c);return c};
+ add('h2',String(i+1).padStart(2,'0')+' / 08　'+q.history);add('b','“'+q.text+'”');add('article','甲　'+q.left);add('article','乙　'+q.right);
+ for(const [k,question] of [['fit','哪一句更符合你当时的需要？'],['heard','哪一句更让你感到被理解？'],['error','哪一句存在误解或过早给建议？']]){
+ add('p',question);
+ for(const [v,t] of [['left','甲'],['right','乙'],...(k==='error'?[['both','都有'],['neither','都没有']]:[['tie','持平']])]){
+ let label=add('label',t),r=document.createElement('input');r.type='radio';r.name=q.code+k;r.value=v;r.required=true;label.prepend(r)}
+ }
+ add('p','简短理由（可选，请勿填写个人信息）');add('textarea','').name=q.code+'note';
+}
+form.onsubmit=e=>{e.preventDefault();const data=new FormData(form),answers=qs.map(q=>({code:q.code,...Object.fromEntries(['fit','heard','error','note'].map(k=>[k,data.get(q.code+k)]))}));const url=URL.createObjectURL(new Blob([JSON.stringify(answers)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='response-ACTOR_ID.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)};
+</script></html>

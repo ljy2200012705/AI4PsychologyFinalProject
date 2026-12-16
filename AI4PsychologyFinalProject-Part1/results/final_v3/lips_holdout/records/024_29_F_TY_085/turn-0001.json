@@ -1,0 +1,443 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/024_29_F_TY_085.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      80,
+      3440
+    ],
+    [
+      3500,
+      4920
+    ],
+    [
+      4940,
+      5060
+    ],
+    [
+      5160,
+      5700
+    ],
+    [
+      5760,
+      6040
+    ],
+    [
+      6120,
+      6300
+    ],
+    [
+      6320,
+      7140
+    ],
+    [
+      7260,
+      8100
+    ],
+    [
+      8120,
+      8680
+    ],
+    [
+      8720,
+      9280
+    ],
+    [
+      9400,
+      9920
+    ],
+    [
+      9940,
+      10140
+    ],
+    [
+      10160,
+      10400
+    ]
+  ],
+  "decision_ms": 10496,
+  "speech_end_vad_ms": 10400,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": []
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 10496000,
+    "speech_intervals_ms": [
+      [
+        128,
+        5120
+      ],
+      [
+        5152,
+        7168
+      ],
+      [
+        7264,
+        9344
+      ],
+      [
+        9408,
+        10496
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 80,
+        "end_ms": 3200,
+        "rms_dbfs": -16.91,
+        "k_weighted_dbfs": -17.41,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3520,
+        "end_ms": 4860,
+        "rms_dbfs": -19.86,
+        "k_weighted_dbfs": -18.32,
+        "compared_to_ms": [
+          80,
+          3200
+        ],
+        "change_db": -0.91,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 5160,
+        "end_ms": 6980,
+        "rms_dbfs": -21.77,
+        "k_weighted_dbfs": -21.21,
+        "compared_to_ms": [
+          3520,
+          4860
+        ],
+        "change_db": -2.9,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 7260,
+        "end_ms": 10340,
+        "rms_dbfs": -20.7,
+        "k_weighted_dbfs": -19.41,
+        "compared_to_ms": [
+          5160,
+          6980
+        ],
+        "change_db": 1.81,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 10496000,
+    "alignment_audio_through_us": 10496000,
+    "vision_through_us": 10333334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -7.8123805852685315,
+  "clauses": [
+    {
+      "text": "中国队继一九八一年囊括冠军之后，",
+      "start_ms": 110,
+      "end_ms": 3470,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.7309,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 335
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.41,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          80,
+          3200
+        ],
+        "overlap_ms": 3090,
+        "overlap_ratio": 0.92,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 15,
+        "duration_ms": 3360,
+        "chars_per_sec": 4.46,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.99
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 33,
+        "usable_frames": 33,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -9.16,
+        "peak_pitch_delta_deg": 3.9,
+        "peak_gaze_down_delta": 0.208,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "历时十四年又一次从低谷奋起，",
+      "start_ms": 3470,
+      "end_ms": 7210,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.5823,
+        "change_pct": -20.3,
+        "trend": "similar",
+        "voiced_frames": 365
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.21,
+        "change_db": -2.9,
+        "trend": "quieter",
+        "compared_to_ms": [
+          3520,
+          4860
+        ],
+        "window_ms": [
+          5160,
+          6980
+        ],
+        "overlap_ms": 1820,
+        "overlap_ratio": 0.49,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 3740,
+        "chars_per_sec": 3.48,
+        "baseline_chars_per_sec": 4.46,
+        "rate_change_pct": -22.0,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 38,
+        "usable_frames": 38,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -8.9,
+        "peak_pitch_delta_deg": 9.6,
+        "peak_gaze_down_delta": 0.367,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_quieter",
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "quieter",
+          "slower"
+        ],
+        "cooccurrence": "multimodal_withdrawal_cluster",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              5160,
+              6980
+            ],
+            "detail": "相对前窗音量变轻（-2.9 dB）",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              3470,
+              7210
+            ],
+            "detail": "语速放缓（3.48 字/秒，-22.0%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "夺得男团全部比赛的七项冠军。",
+      "start_ms": 7210,
+      "end_ms": 10315,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.5818,
+        "change_pct": -0.1,
+        "trend": "similar",
+        "voiced_frames": 299
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.41,
+        "change_db": 1.81,
+        "trend": "similar",
+        "compared_to_ms": [
+          5160,
+          6980
+        ],
+        "window_ms": [
+          7260,
+          10340
+        ],
+        "overlap_ms": 3055,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 3105,
+        "chars_per_sec": 4.19,
+        "baseline_chars_per_sec": 3.97,
+        "rate_change_pct": 5.5,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 31,
+        "usable_frames": 31,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -8.16,
+        "peak_pitch_delta_deg": 6.0,
+        "peak_gaze_down_delta": 0.097,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02"
+    ],
+    "multimodal_clusters": [
+      {
+        "segment_id": "turn-0001-s02",
+        "text": "历时十四年又一次从低谷奋起，",
+        "pattern": "multimodal_withdrawal_cluster",
+        "dimensions": [
+          "quieter",
+          "slower"
+        ],
+        "cues": [
+          "voice_quieter",
+          "speech_slower"
+        ]
+      }
+    ],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3470,
+          7210
+        ],
+        "text": "历时十四年又一次从低谷奋起，",
+        "cooccurrence": "multimodal_withdrawal_cluster",
+        "summary": "turn-0001-s02（“历时十四年又一次从低谷奋起，”）：相对前窗音量变轻（-2.9 dB）；语速放缓（3.48 字/秒，-22.0%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.33,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 0,
+        "loudness": 1,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

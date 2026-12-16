@@ -1,0 +1,623 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/158_29_F_JKYS_148.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      300,
+      1040
+    ],
+    [
+      1320,
+      2060
+    ],
+    [
+      2120,
+      3380
+    ],
+    [
+      3520,
+      3580
+    ],
+    [
+      3700,
+      4960
+    ],
+    [
+      5060,
+      6640
+    ],
+    [
+      6940,
+      7820
+    ],
+    [
+      8060,
+      10160
+    ]
+  ],
+  "decision_ms": 10304,
+  "speech_end_vad_ms": 10160,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 3400,
+        "end_ms": 3688,
+        "duration_ms": 288
+      },
+      {
+        "start_ms": 6696,
+        "end_ms": 6952,
+        "duration_ms": 256
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 10304000,
+    "speech_intervals_ms": [
+      [
+        296,
+        1128
+      ],
+      [
+        1320,
+        3400
+      ],
+      [
+        3688,
+        4968
+      ],
+      [
+        5064,
+        6696
+      ],
+      [
+        6952,
+        7848
+      ],
+      [
+        8040,
+        10216
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 300,
+        "end_ms": 1020,
+        "rms_dbfs": -14.8,
+        "k_weighted_dbfs": -15.05,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 1340,
+        "end_ms": 3340,
+        "rms_dbfs": -16.54,
+        "k_weighted_dbfs": -16.34,
+        "compared_to_ms": [
+          300,
+          1020
+        ],
+        "change_db": -1.29,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3700,
+        "end_ms": 6600,
+        "rms_dbfs": -17.93,
+        "k_weighted_dbfs": -18.24,
+        "compared_to_ms": [
+          1340,
+          3340
+        ],
+        "change_db": -1.9,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02",
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 6940,
+        "end_ms": 7760,
+        "rms_dbfs": -18.68,
+        "k_weighted_dbfs": -19.26,
+        "compared_to_ms": [
+          3700,
+          6600
+        ],
+        "change_db": -1.02,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 8060,
+        "end_ms": 10140,
+        "rms_dbfs": -15.61,
+        "k_weighted_dbfs": -16.38,
+        "compared_to_ms": [
+          6940,
+          7760
+        ],
+        "change_db": 2.88,
+        "trend": "louder",
+        "segment_ids": [
+          "turn-0001-s05"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 10304000,
+    "alignment_audio_through_us": 10304000,
+    "vision_through_us": 10166667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -1.7228352635725819,
+  "clauses": [
+    {
+      "text": "呕吐护理呕吐后暂时进食，",
+      "start_ms": 330,
+      "end_ms": 3400,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.035,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 288
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.34,
+        "change_db": -1.29,
+        "trend": "similar",
+        "compared_to_ms": [
+          300,
+          1020
+        ],
+        "window_ms": [
+          1340,
+          3340
+        ],
+        "overlap_ms": 2000,
+        "overlap_ratio": 0.65,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 3070,
+        "chars_per_sec": 3.58,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.94
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 30,
+        "usable_frames": 30,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -1.3,
+        "peak_pitch_delta_deg": 2.1,
+        "peak_gaze_down_delta": 0.069,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "待症状缓解后，",
+      "start_ms": 3688,
+      "end_ms": 5070,
+      "pause_before_ms": 288,
+      "pause_before": {
+        "start_ms": 3400,
+        "end_ms": 3688
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 1.048,
+        "change_pct": 1.3,
+        "trend": "similar",
+        "voiced_frames": 128
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.24,
+        "change_db": -1.9,
+        "trend": "similar",
+        "compared_to_ms": [
+          1340,
+          3340
+        ],
+        "window_ms": [
+          3700,
+          6600
+        ],
+        "overlap_ms": 1370,
+        "overlap_ratio": 0.99,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 6,
+        "duration_ms": 1382,
+        "chars_per_sec": 4.34,
+        "baseline_chars_per_sec": 3.58,
+        "rate_change_pct": 21.2,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.93
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 14,
+        "usable_frames": 14,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -1.6,
+        "peak_pitch_delta_deg": 1.6,
+        "peak_gaze_down_delta": 0.059,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              3400,
+              3688
+            ],
+            "detail": "句前停顿 288 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "再逐渐恢复饮食。",
+      "start_ms": 5070,
+      "end_ms": 6696,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.9167,
+        "change_pct": -12.5,
+        "trend": "similar",
+        "voiced_frames": 163
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.24,
+        "change_db": -1.9,
+        "trend": "similar",
+        "compared_to_ms": [
+          1340,
+          3340
+        ],
+        "window_ms": [
+          3700,
+          6600
+        ],
+        "overlap_ms": 1530,
+        "overlap_ratio": 0.94,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1626,
+        "chars_per_sec": 4.31,
+        "baseline_chars_per_sec": 3.96,
+        "rate_change_pct": 8.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 16,
+        "usable_frames": 16,
+        "ambiguous_frames": 0,
+        "coverage": 0.94,
+        "baseline_pitch_deg": -1.63,
+        "peak_pitch_delta_deg": 2.7,
+        "peak_gaze_down_delta": 0.026,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "小口慢饮，",
+      "start_ms": 6952,
+      "end_ms": 7970,
+      "pause_before_ms": 256,
+      "pause_before": {
+        "start_ms": 6696,
+        "end_ms": 6952
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.8592,
+        "change_pct": -6.3,
+        "trend": "similar",
+        "voiced_frames": 89
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.26,
+        "change_db": -1.02,
+        "trend": "similar",
+        "compared_to_ms": [
+          3700,
+          6600
+        ],
+        "window_ms": [
+          6940,
+          7760
+        ],
+        "overlap_ms": 808,
+        "overlap_ratio": 0.79,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 1018,
+        "chars_per_sec": 3.93,
+        "baseline_chars_per_sec": 4.31,
+        "rate_change_pct": -8.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.88
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 10,
+        "usable_frames": 10,
+        "ambiguous_frames": 0,
+        "coverage": 0.91,
+        "baseline_pitch_deg": -1.72,
+        "peak_pitch_delta_deg": -0.1,
+        "peak_gaze_down_delta": 0.1,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              6696,
+              6952
+            ],
+            "detail": "句前停顿 256 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "避免一次性摄入过多液体。",
+      "start_ms": 7970,
+      "end_ms": 10125,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 0.9001,
+        "change_pct": 4.8,
+        "trend": "similar",
+        "voiced_frames": 209
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.38,
+        "change_db": 2.88,
+        "trend": "louder",
+        "compared_to_ms": [
+          6940,
+          7760
+        ],
+        "window_ms": [
+          8060,
+          10140
+        ],
+        "overlap_ms": 2065,
+        "overlap_ratio": 0.96,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 2155,
+        "chars_per_sec": 5.1,
+        "baseline_chars_per_sec": 4.12,
+        "rate_change_pct": 23.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 22,
+        "usable_frames": 22,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -1.79,
+        "peak_pitch_delta_deg": 2.0,
+        "peak_gaze_down_delta": 0.065,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_louder"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s05",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_louder",
+            "time_range_ms": [
+              8060,
+              10140
+            ],
+            "detail": "相对前窗音量变响（+2.88 dB）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s04",
+      "turn-0001-s05"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3688,
+          5070
+        ],
+        "text": "待症状缓解后，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“待症状缓解后，”）：句前停顿 288 ms"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          6952,
+          7970
+        ],
+        "text": "小口慢饮，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“小口慢饮，”）：句前停顿 256 ms"
+      },
+      {
+        "segment_id": "turn-0001-s05",
+        "time_range_ms": [
+          7970,
+          10125
+        ],
+        "text": "避免一次性摄入过多液体。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s05（“避免一次性摄入过多液体。”）：相对前窗音量变响（+2.88 dB）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 5,
+      "clauses_with_nonverbal_cues": 3,
+      "nonverbal_coverage_ratio": 0.6,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 1,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

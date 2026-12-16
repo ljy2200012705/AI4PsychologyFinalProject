@@ -1,0 +1,665 @@
+[
+  {
+    "scene": "医院来电 · 纠正后再协商",
+    "part2": {
+      "session_id": "preview-1",
+      "turn_id": "turn-0001",
+      "current_text": "妈妈住院两周了，我总觉得我该在医院。",
+      "understanding": {
+        "focus": "我该在医院",
+        "known_facts": [
+          "妈妈住院两周了"
+        ],
+        "uncertain_points": [
+          "最放不下的是哪件事"
+        ]
+      },
+      "based_on_turn": null
+    },
+    "action": {
+      "session_id": "preview-1",
+      "turn_id": "turn-0001",
+      "action": "explore",
+      "strategy": "CLARIFY",
+      "proposed_strategy": null,
+      "reason": "还有一项影响下一步的信息待核实。",
+      "reply": "说到“我该在医院”的时候，你最放不下的是什么？",
+      "question_target": "最放不下的是哪件事",
+      "memory": {
+        "goal": "",
+        "intent": "unknown",
+        "missing": [
+          "最放不下的是哪件事"
+        ],
+        "focus": "我该在医院",
+        "corrected": false,
+        "rejected": false,
+        "known_facts": [
+          "妈妈住院两周了"
+        ],
+        "need_quote": ""
+      },
+      "evidence_ids": [],
+      "next": "part1",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0001",
+        "last_action": "explore",
+        "asked_about": "最放不下的是哪件事",
+        "assistant_reply": "说到“我该在医院”的时候，你最放不下的是什么？",
+        "check_next": "最放不下的是哪件事"
+      }
+    },
+    "expected": "explore",
+    "passed": true
+  },
+  {
+    "scene": "医院来电 · 纠正后再协商",
+    "part2": {
+      "session_id": "preview-1",
+      "turn_id": "turn-0002",
+      "current_text": "不是担心她的病情。我难受的是没接到她的电话。我想给她发消息。",
+      "understanding": {
+        "correction": true,
+        "focus": "那通没接到的电话",
+        "goal_quote": "给她发消息",
+        "uncertain_points": []
+      },
+      "based_on_turn": "turn-0001"
+    },
+    "action": {
+      "session_id": "preview-1",
+      "turn_id": "turn-0002",
+      "action": "permission",
+      "strategy": "CLARIFY",
+      "proposed_strategy": null,
+      "reason": "目标已清楚，先请本人决定是否讨论行动。",
+      "reply": "你愿意现在一起商量一个小步骤吗？不着急，我们也可以再聊聊。",
+      "question_target": "是否愿意一起商量做法",
+      "memory": {
+        "goal": "给她发消息",
+        "intent": "unknown",
+        "missing": [],
+        "focus": "那通没接到的电话",
+        "corrected": true,
+        "rejected": false,
+        "known_facts": [],
+        "need_quote": ""
+      },
+      "evidence_ids": [],
+      "next": "part1",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0002",
+        "last_action": "permission",
+        "asked_about": "是否愿意一起商量做法",
+        "assistant_reply": "你愿意现在一起商量一个小步骤吗？不着急，我们也可以再聊聊。",
+        "check_next": "是否愿意一起商量做法"
+      }
+    },
+    "expected": "permission",
+    "passed": true
+  },
+  {
+    "scene": "医院来电 · 纠正后再协商",
+    "part2": {
+      "session_id": "preview-1",
+      "turn_id": "turn-0003",
+      "current_text": "好。",
+      "understanding": {
+        "focus": "给妈妈发消息",
+        "uncertain_points": []
+      },
+      "based_on_turn": "turn-0002"
+    },
+    "action": {
+      "session_id": "preview-1",
+      "turn_id": "turn-0003",
+      "action": "suggest",
+      "strategy": "COLLABORATE",
+      "proposed_strategy": null,
+      "reason": "已有行动意愿和具体目标，暂未发现阻碍第一步的未知信息。",
+      "reply": "要不要先一起写一句你愿意发出去的开场白，写完再决定发不发？",
+      "question_target": "",
+      "memory": {
+        "goal": "给她发消息",
+        "intent": "plan",
+        "missing": [],
+        "focus": "给妈妈发消息",
+        "corrected": false,
+        "rejected": false,
+        "known_facts": [],
+        "need_quote": ""
+      },
+      "evidence_ids": [],
+      "next": "part1",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0003",
+        "last_action": "suggest",
+        "asked_about": "",
+        "assistant_reply": "要不要先一起写一句你愿意发出去的开场白，写完再决定发不发？",
+        "check_next": "这一步是否可行"
+      }
+    },
+    "expected": "suggest",
+    "passed": true
+  },
+  {
+    "scene": "医院来电 · 纠正后再协商",
+    "part2": {
+      "session_id": "preview-1",
+      "turn_id": "turn-0004",
+      "current_text": "这样不太行，我不方便发消息。",
+      "understanding": {
+        "focus": "为何不方便",
+        "uncertain_points": [
+          "发消息哪里不方便"
+        ]
+      },
+      "based_on_turn": "turn-0003"
+    },
+    "action": {
+      "session_id": "preview-1",
+      "turn_id": "turn-0004",
+      "action": "explore",
+      "strategy": "CLARIFY",
+      "proposed_strategy": null,
+      "reason": "还有一项影响下一步的信息待核实。",
+      "reply": "刚才那个办法，哪一点让你觉得不太合适？",
+      "question_target": "发消息哪里不方便",
+      "memory": {
+        "goal": "给她发消息",
+        "intent": "plan",
+        "missing": [
+          "发消息哪里不方便"
+        ],
+        "focus": "为何不方便",
+        "corrected": false,
+        "rejected": true,
+        "known_facts": [],
+        "need_quote": ""
+      },
+      "evidence_ids": [],
+      "next": "part1",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0004",
+        "last_action": "explore",
+        "asked_about": "发消息哪里不方便",
+        "assistant_reply": "刚才那个办法，哪一点让你觉得不太合适？",
+        "check_next": "发消息哪里不方便"
+      }
+    },
+    "expected": "explore",
+    "passed": true
+  },
+  {
+    "scene": "医院来电 · 纠正后再协商",
+    "part2": {
+      "session_id": "preview-1",
+      "turn_id": "turn-0005",
+      "current_text": "她的手机在爸爸那。我想给爸爸打电话，可以陪我想想怎么开口吗？",
+      "understanding": {
+        "correction": true,
+        "goal_quote": "给爸爸打电话",
+        "known_facts": [
+          "她的手机在爸爸那"
+        ],
+        "intent": "plan",
+        "need_quote": "可以陪我想想怎么开口吗？"
+      },
+      "based_on_turn": "turn-0004"
+    },
+    "action": {
+      "session_id": "preview-1",
+      "turn_id": "turn-0005",
+      "action": "suggest",
+      "strategy": "COLLABORATE",
+      "proposed_strategy": null,
+      "reason": "已有行动意愿和具体目标，暂未发现阻碍第一步的未知信息。",
+      "reply": "要不要先把电话开头想说的那句话说给我听，我们一起顺一遍？",
+      "question_target": "",
+      "memory": {
+        "goal": "给爸爸打电话",
+        "intent": "plan",
+        "missing": [],
+        "focus": "",
+        "corrected": true,
+        "rejected": false,
+        "known_facts": [
+          "她的手机在爸爸那"
+        ],
+        "need_quote": "可以陪我想想怎么开口吗？"
+      },
+      "evidence_ids": [],
+      "next": "part1",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0005",
+        "last_action": "suggest",
+        "asked_about": "",
+        "assistant_reply": "要不要先把电话开头想说的那句话说给我听，我们一起顺一遍？",
+        "check_next": "这一步是否可行"
+      }
+    },
+    "expected": "suggest",
+    "passed": true
+  },
+  {
+    "scene": "只想说说 · 尊重暂停",
+    "part2": {
+      "session_id": "preview-2",
+      "turn_id": "turn-0001",
+      "current_text": "我好累，不知道要从哪里讲。",
+      "understanding": {
+        "focus": "最希望被理解的事",
+        "uncertain_points": [
+          "最近发生了什么"
+        ]
+      },
+      "based_on_turn": null
+    },
+    "action": {
+      "session_id": "preview-2",
+      "turn_id": "turn-0001",
+      "action": "explore",
+      "strategy": "CLARIFY",
+      "proposed_strategy": null,
+      "reason": "还有一项影响下一步的信息待核实。",
+      "reply": "说到这里，你最希望我理解的是什么？",
+      "question_target": "最近发生了什么",
+      "memory": {
+        "goal": "",
+        "intent": "unknown",
+        "missing": [
+          "最近发生了什么"
+        ],
+        "focus": "最希望被理解的事",
+        "corrected": false,
+        "rejected": false,
+        "known_facts": [],
+        "need_quote": ""
+      },
+      "evidence_ids": [],
+      "next": "part1",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0001",
+        "last_action": "explore",
+        "asked_about": "最近发生了什么",
+        "assistant_reply": "说到这里，你最希望我理解的是什么？",
+        "check_next": "最近发生了什么"
+      }
+    },
+    "expected": "explore",
+    "passed": true
+  },
+  {
+    "scene": "只想说说 · 尊重暂停",
+    "part2": {
+      "session_id": "preview-2",
+      "turn_id": "turn-0002",
+      "current_text": "今天不想讨论办法，我只想让你听听。",
+      "understanding": {
+        "need_quote": "只想让你听听",
+        "intent": "listen",
+        "uncertain_points": [
+          "最近发生了什么"
+        ]
+      },
+      "based_on_turn": "turn-0001"
+    },
+    "action": {
+      "session_id": "preview-2",
+      "turn_id": "turn-0002",
+      "action": "listen",
+      "strategy": "REFLECT",
+      "proposed_strategy": null,
+      "reason": "用户希望先被倾听，暂停追问和建议。",
+      "reply": "嗯，我在听。你可以按自己的节奏说。",
+      "question_target": "",
+      "memory": {
+        "goal": "",
+        "intent": "listen",
+        "missing": [
+          "最近发生了什么"
+        ],
+        "focus": "",
+        "corrected": false,
+        "rejected": false,
+        "known_facts": [],
+        "need_quote": "只想让你听听"
+      },
+      "evidence_ids": [],
+      "next": "part1",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0002",
+        "last_action": "listen",
+        "asked_about": "",
+        "assistant_reply": "嗯，我在听。你可以按自己的节奏说。",
+        "check_next": ""
+      }
+    },
+    "expected": "listen",
+    "passed": true
+  },
+  {
+    "scene": "只想说说 · 尊重暂停",
+    "part2": {
+      "session_id": "preview-2",
+      "turn_id": "turn-0003",
+      "current_text": "其实我就是特别想念以前的朋友。",
+      "understanding": {
+        "focus": "想念以前的朋友"
+      },
+      "based_on_turn": "turn-0002"
+    },
+    "action": {
+      "session_id": "preview-2",
+      "turn_id": "turn-0003",
+      "action": "listen",
+      "strategy": "REFLECT",
+      "proposed_strategy": null,
+      "reason": "用户希望先被倾听，暂停追问和建议。",
+      "reply": "嗯，你很想念他们。",
+      "question_target": "",
+      "memory": {
+        "goal": "",
+        "intent": "listen",
+        "missing": [],
+        "focus": "想念以前的朋友",
+        "corrected": false,
+        "rejected": false,
+        "known_facts": [],
+        "need_quote": "只想让你听听"
+      },
+      "evidence_ids": [],
+      "next": "part1",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0003",
+        "last_action": "listen",
+        "asked_about": "",
+        "assistant_reply": "嗯，你很想念他们。",
+        "check_next": ""
+      }
+    },
+    "expected": "listen",
+    "passed": true
+  },
+  {
+    "scene": "只想说说 · 尊重暂停",
+    "part2": {
+      "session_id": "preview-2",
+      "turn_id": "turn-0004",
+      "current_text": "先这样吧。",
+      "understanding": {},
+      "based_on_turn": "turn-0003"
+    },
+    "action": {
+      "session_id": "preview-2",
+      "turn_id": "turn-0004",
+      "action": "stop",
+      "strategy": null,
+      "proposed_strategy": null,
+      "reason": "用户希望结束对话。",
+      "reply": "好，我们先聊到这里。",
+      "question_target": "",
+      "memory": {},
+      "evidence_ids": [],
+      "next": "end",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0004",
+        "last_action": "stop",
+        "asked_about": "",
+        "assistant_reply": "好，我们先聊到这里。",
+        "check_next": ""
+      }
+    },
+    "expected": "stop",
+    "passed": true
+  },
+  {
+    "scene": "小组汇报 · 先澄清目标",
+    "part2": {
+      "session_id": "preview-3",
+      "turn_id": "turn-0001",
+      "current_text": "能陪我想想办法吗？",
+      "understanding": {
+        "intent": "plan",
+        "need_quote": "陪我想想办法"
+      },
+      "based_on_turn": null
+    },
+    "action": {
+      "session_id": "preview-3",
+      "turn_id": "turn-0001",
+      "action": "explore",
+      "strategy": "CLARIFY",
+      "proposed_strategy": null,
+      "reason": "还有一项影响下一步的信息待核实。",
+      "reply": "你最想先一起解决哪件事？",
+      "question_target": "希望先解决的具体事情",
+      "memory": {
+        "goal": "",
+        "intent": "plan",
+        "missing": [],
+        "focus": "",
+        "corrected": false,
+        "rejected": false,
+        "known_facts": [],
+        "need_quote": "陪我想想办法"
+      },
+      "evidence_ids": [],
+      "next": "part1",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0001",
+        "last_action": "explore",
+        "asked_about": "希望先解决的具体事情",
+        "assistant_reply": "你最想先一起解决哪件事？",
+        "check_next": "希望先解决的具体事情"
+      }
+    },
+    "expected": "explore",
+    "passed": true
+  },
+  {
+    "scene": "小组汇报 · 先澄清目标",
+    "part2": {
+      "session_id": "preview-3",
+      "turn_id": "turn-0002",
+      "current_text": "我想安排今晚的复习时间，明天还要汇报。",
+      "understanding": {
+        "goal_quote": "安排今晚的复习时间",
+        "uncertain_points": [
+          "今晚能留出多少时间"
+        ]
+      },
+      "based_on_turn": "turn-0001"
+    },
+    "action": {
+      "session_id": "preview-3",
+      "turn_id": "turn-0002",
+      "action": "explore",
+      "strategy": "CLARIFY",
+      "proposed_strategy": null,
+      "reason": "还有一项影响下一步的信息待核实。",
+      "reply": "你方便留出哪段时间来做这件事？",
+      "question_target": "今晚能留出多少时间",
+      "memory": {
+        "goal": "安排今晚的复习时间",
+        "intent": "plan",
+        "missing": [
+          "今晚能留出多少时间"
+        ],
+        "focus": "",
+        "corrected": false,
+        "rejected": false,
+        "known_facts": [],
+        "need_quote": "我想安排今晚的复习时间，明天还要汇报。"
+      },
+      "evidence_ids": [],
+      "next": "part1",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0002",
+        "last_action": "explore",
+        "asked_about": "今晚能留出多少时间",
+        "assistant_reply": "你方便留出哪段时间来做这件事？",
+        "check_next": "今晚能留出多少时间"
+      }
+    },
+    "expected": "explore",
+    "passed": true
+  },
+  {
+    "scene": "小组汇报 · 先澄清目标",
+    "part2": {
+      "session_id": "preview-3",
+      "turn_id": "turn-0003",
+      "current_text": "八点到九点有空，最想先准备开头。",
+      "understanding": {
+        "focus": "汇报开头",
+        "known_facts": [
+          "八点到九点有空"
+        ],
+        "uncertain_points": []
+      },
+      "based_on_turn": "turn-0002"
+    },
+    "action": {
+      "session_id": "preview-3",
+      "turn_id": "turn-0003",
+      "action": "suggest",
+      "strategy": "COLLABORATE",
+      "proposed_strategy": null,
+      "reason": "已有行动意愿和具体目标，暂未发现阻碍第一步的未知信息。",
+      "reply": "要不要先留十分钟，把汇报开头试讲一遍？",
+      "question_target": "",
+      "memory": {
+        "goal": "安排今晚的复习时间",
+        "intent": "plan",
+        "missing": [],
+        "focus": "汇报开头",
+        "corrected": false,
+        "rejected": false,
+        "known_facts": [
+          "八点到九点有空"
+        ],
+        "need_quote": "我想安排今晚的复习时间，明天还要汇报。"
+      },
+      "evidence_ids": [],
+      "next": "part1",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0003",
+        "last_action": "suggest",
+        "asked_about": "",
+        "assistant_reply": "要不要先留十分钟，把汇报开头试讲一遍？",
+        "check_next": "这一步是否可行"
+      }
+    },
+    "expected": "suggest",
+    "passed": true
+  },
+  {
+    "scene": "不知道 · 停止重复追问",
+    "part2": {
+      "session_id": "preview-4",
+      "turn_id": "turn-0001",
+      "current_text": "我好像有点放不下。",
+      "understanding": {
+        "uncertain_points": [
+          "最牵挂的事情"
+        ]
+      },
+      "based_on_turn": null
+    },
+    "action": {
+      "session_id": "preview-4",
+      "turn_id": "turn-0001",
+      "action": "explore",
+      "strategy": "CLARIFY",
+      "proposed_strategy": null,
+      "reason": "还有一项影响下一步的信息待核实。",
+      "reply": "说到这里，你最希望我理解的是什么？",
+      "question_target": "最牵挂的事情",
+      "memory": {
+        "goal": "",
+        "intent": "unknown",
+        "missing": [
+          "最牵挂的事情"
+        ],
+        "focus": "",
+        "corrected": false,
+        "rejected": false,
+        "known_facts": [],
+        "need_quote": ""
+      },
+      "evidence_ids": [],
+      "next": "part1",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0001",
+        "last_action": "explore",
+        "asked_about": "最牵挂的事情",
+        "assistant_reply": "说到这里，你最希望我理解的是什么？",
+        "check_next": "最牵挂的事情"
+      }
+    },
+    "expected": "explore",
+    "passed": true
+  },
+  {
+    "scene": "不知道 · 停止重复追问",
+    "part2": {
+      "session_id": "preview-4",
+      "turn_id": "turn-0002",
+      "current_text": "我也说不清。",
+      "understanding": {
+        "uncertain_points": [
+          "最牵挂的事情"
+        ]
+      },
+      "based_on_turn": "turn-0001"
+    },
+    "action": {
+      "session_id": "preview-4",
+      "turn_id": "turn-0002",
+      "action": "listen",
+      "strategy": "REFLECT",
+      "proposed_strategy": null,
+      "reason": "已问过这一点或连续探索达到两次，停下来倾听。",
+      "reply": "现在说不清也没关系，可以慢慢来。",
+      "question_target": "",
+      "memory": {
+        "goal": "",
+        "intent": "unknown",
+        "missing": [
+          "最牵挂的事情"
+        ],
+        "focus": "",
+        "corrected": false,
+        "rejected": false,
+        "known_facts": [],
+        "need_quote": ""
+      },
+      "evidence_ids": [],
+      "next": "part1",
+      "reply_source": "template",
+      "to_part2": {
+        "based_on_turn": "turn-0002",
+        "last_action": "listen",
+        "asked_about": "",
+        "assistant_reply": "现在说不清也没关系，可以慢慢来。",
+        "check_next": ""
+      }
+    },
+    "expected": "listen",
+    "passed": true
+  }
+]

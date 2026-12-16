@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "legacy": {
+      "total": 12,
+      "correct": 8,
+      "accuracy": 0.6667,
+      "by_expected_state": {
+        "down": {
+          "total": 5,
+          "correct": 1
+        },
+        "no_down_observed": {
+          "total": 5,
+          "correct": 5
+        },
+        "unknown": {
+          "total": 2,
+          "correct": 2
+        }
+      }
+    },
+    "adaptive": {
+      "total": 12,
+      "correct": 12,
+      "accuracy": 1.0,
+      "by_expected_state": {
+        "down": {
+          "total": 5,
+          "correct": 5
+        },
+        "no_down_observed": {
+          "total": 5,
+          "correct": 5
+        },
+        "unknown": {
+          "total": 2,
+          "correct": 2
+        }
+      }
+    }
+  }
+}

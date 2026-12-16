@@ -1,0 +1,362 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/081_24_F_JKYS_094.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      120,
+      3120
+    ],
+    [
+      3380,
+      3460
+    ],
+    [
+      3620,
+      4360
+    ],
+    [
+      4440,
+      7340
+    ],
+    [
+      7380,
+      7820
+    ],
+    [
+      7940,
+      8300
+    ]
+  ],
+  "decision_ms": 8576,
+  "speech_end_vad_ms": 8300,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 3188,
+        "end_ms": 3604,
+        "duration_ms": 416
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 8512000,
+    "speech_intervals_ms": [
+      [
+        148,
+        3188
+      ],
+      [
+        3604,
+        4372
+      ],
+      [
+        4436,
+        7892
+      ],
+      [
+        7924,
+        8372
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 120,
+        "end_ms": 3080,
+        "rms_dbfs": -15.29,
+        "k_weighted_dbfs": -16.56,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 3620,
+        "end_ms": 8260,
+        "rms_dbfs": -16.36,
+        "k_weighted_dbfs": -16.93,
+        "compared_to_ms": [
+          120,
+          3080
+        ],
+        "change_db": -0.36,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 8576000,
+    "alignment_audio_through_us": 8512000,
+    "vision_through_us": 8466667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 0.25568296677126856,
+  "clauses": [
+    {
+      "text": "可以通过心率检测来控制运动，",
+      "start_ms": 150,
+      "end_ms": 2750,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.124,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 260
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.56,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          120,
+          3080
+        ],
+        "overlap_ms": 2600,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2600,
+        "chars_per_sec": 5.0,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 26,
+        "usable_frames": 20,
+        "ambiguous_frames": 2,
+        "coverage": 0.77,
+        "baseline_pitch_deg": 2.08,
+        "peak_pitch_delta_deg": 3.5,
+        "peak_gaze_down_delta": 0.048,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "强度，",
+      "start_ms": 2750,
+      "end_ms": 3188,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.5668,
+        "change_pct": -49.6,
+        "trend": "quieter",
+        "voiced_frames": 44
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.56,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          120,
+          3080
+        ],
+        "overlap_ms": 330,
+        "overlap_ratio": 0.75,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 2,
+        "duration_ms": 438,
+        "chars_per_sec": 4.57,
+        "baseline_chars_per_sec": 5.0,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 4,
+        "usable_frames": 4,
+        "ambiguous_frames": 0,
+        "coverage": 0.8,
+        "baseline_pitch_deg": 2.13,
+        "peak_pitch_delta_deg": 1.3,
+        "peak_gaze_down_delta": -0.039,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "保持在最大心率的百分之六十至百分之八十之间。",
+      "start_ms": 3604,
+      "end_ms": 8295,
+      "pause_before_ms": 416,
+      "pause_before": {
+        "start_ms": 3188,
+        "end_ms": 3604
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 1.2676,
+        "change_pct": 123.6,
+        "trend": "louder",
+        "voiced_frames": 460
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.93,
+        "change_db": -0.36,
+        "trend": "similar",
+        "compared_to_ms": [
+          120,
+          3080
+        ],
+        "window_ms": [
+          3620,
+          8260
+        ],
+        "overlap_ms": 4640,
+        "overlap_ratio": 0.99,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 21,
+        "duration_ms": 4691,
+        "chars_per_sec": 4.48,
+        "baseline_chars_per_sec": 5.0,
+        "rate_change_pct": -10.4,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 46,
+        "usable_frames": 35,
+        "ambiguous_frames": 3,
+        "coverage": 0.74,
+        "baseline_pitch_deg": 1.29,
+        "peak_pitch_delta_deg": 5.8,
+        "peak_gaze_down_delta": 0.173,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              3188,
+              3604
+            ],
+            "detail": "句前停顿 416 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          3604,
+          8295
+        ],
+        "text": "保持在最大心率的百分之六十至百分之八十之间。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“保持在最大心率的百分之六十至百分之八十之间。”）：句前停顿 416 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.33,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

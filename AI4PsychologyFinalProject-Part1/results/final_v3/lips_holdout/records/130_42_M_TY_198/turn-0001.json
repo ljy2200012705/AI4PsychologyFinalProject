@@ -1,0 +1,434 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/130_42_M_TY_198.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      180,
+      2640
+    ],
+    [
+      2700,
+      2960
+    ],
+    [
+      3140,
+      3180
+    ],
+    [
+      3260,
+      5900
+    ],
+    [
+      6060,
+      6660
+    ],
+    [
+      6780,
+      7400
+    ],
+    [
+      7440,
+      7920
+    ],
+    [
+      8140,
+      8680
+    ],
+    [
+      8920,
+      10600
+    ]
+  ],
+  "decision_ms": 10816,
+  "speech_end_vad_ms": 10600,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 3056,
+        "end_ms": 3280,
+        "duration_ms": 224
+      },
+      {
+        "start_ms": 8720,
+        "end_ms": 8944,
+        "duration_ms": 224
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 10816000,
+    "speech_intervals_ms": [
+      [
+        176,
+        3056
+      ],
+      [
+        3280,
+        5968
+      ],
+      [
+        6064,
+        6736
+      ],
+      [
+        6832,
+        7984
+      ],
+      [
+        8144,
+        8720
+      ],
+      [
+        8944,
+        10608
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 180,
+        "end_ms": 2940,
+        "rms_dbfs": -17.85,
+        "k_weighted_dbfs": -18.58,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3280,
+        "end_ms": 5880,
+        "rms_dbfs": -18.82,
+        "k_weighted_dbfs": -19.19,
+        "compared_to_ms": [
+          180,
+          2940
+        ],
+        "change_db": -0.62,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 6080,
+        "end_ms": 7880,
+        "rms_dbfs": -21.5,
+        "k_weighted_dbfs": -21.63,
+        "compared_to_ms": [
+          3280,
+          5880
+        ],
+        "change_db": -2.44,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 8140,
+        "end_ms": 8640,
+        "rms_dbfs": -16.46,
+        "k_weighted_dbfs": -17.05,
+        "compared_to_ms": [
+          6080,
+          7880
+        ],
+        "change_db": 4.59,
+        "trend": "louder",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 8960,
+        "end_ms": 10580,
+        "rms_dbfs": -20.98,
+        "k_weighted_dbfs": -22.14,
+        "compared_to_ms": [
+          8140,
+          8640
+        ],
+        "change_db": -5.1,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 10816000,
+    "alignment_audio_through_us": 10816000,
+    "vision_through_us": 10600000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 4.378528573312927,
+  "clauses": [
+    {
+      "text": "游泳对调节情绪起到良好作用，",
+      "start_ms": 210,
+      "end_ms": 3056,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.8222,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 285
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.58,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          180,
+          2940
+        ],
+        "overlap_ms": 2730,
+        "overlap_ratio": 0.96,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2846,
+        "chars_per_sec": 4.57,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 28,
+        "usable_frames": 28,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": 4.8,
+        "peak_pitch_delta_deg": 6.1,
+        "peak_gaze_down_delta": 0.576,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "在紧张的学习或工作之余，",
+      "start_ms": 3280,
+      "end_ms": 6070,
+      "pause_before_ms": 224,
+      "pause_before": {
+        "start_ms": 3056,
+        "end_ms": 3280
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.7191,
+        "change_pct": -12.5,
+        "trend": "similar",
+        "voiced_frames": 269
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.19,
+        "change_db": -0.62,
+        "trend": "similar",
+        "compared_to_ms": [
+          180,
+          2940
+        ],
+        "window_ms": [
+          3280,
+          5880
+        ],
+        "overlap_ms": 2600,
+        "overlap_ratio": 0.93,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 11,
+        "duration_ms": 2790,
+        "chars_per_sec": 3.94,
+        "baseline_chars_per_sec": 4.57,
+        "rate_change_pct": -13.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 28,
+        "usable_frames": 28,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 5.68,
+        "peak_pitch_delta_deg": 3.5,
+        "peak_gaze_down_delta": 0.497,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              3056,
+              3280
+            ],
+            "detail": "句前停顿 224 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "情绪会处于焦虑、忧郁、浮躁不安等心理状态。",
+      "start_ms": 6070,
+      "end_ms": 10635,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.5927,
+        "change_pct": -17.6,
+        "trend": "similar",
+        "voiced_frames": 405
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.63,
+        "change_db": -2.44,
+        "trend": "similar",
+        "compared_to_ms": [
+          3280,
+          5880
+        ],
+        "window_ms": [
+          6080,
+          7880
+        ],
+        "overlap_ms": 1800,
+        "overlap_ratio": 0.39,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 18,
+        "duration_ms": 4565,
+        "chars_per_sec": 3.94,
+        "baseline_chars_per_sec": 4.25,
+        "rate_change_pct": -7.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.89
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 46,
+        "usable_frames": 46,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 4.64,
+        "peak_pitch_delta_deg": 3.1,
+        "peak_gaze_down_delta": 0.257,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3280,
+          6070
+        ],
+        "text": "在紧张的学习或工作之余，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“在紧张的学习或工作之余，”）：句前停顿 224 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.33,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

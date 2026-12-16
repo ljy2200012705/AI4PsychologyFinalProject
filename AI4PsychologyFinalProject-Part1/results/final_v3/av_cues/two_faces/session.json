@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "media": "../../../../data/emodialogcn_demo/two_faces.mp4",
+  "mode": "replay",
+  "timing_origin": "scheduled_media_pts_zero",
+  "turns": [
+    {
+      "turn_id": "turn-0001",
+      "ready_ms": 6502.8,
+      "endpoint_to_record_ms": 354.4,
+      "processing_ms": 353.9
+    }
+  ],
+  "video_enabled": true,
+  "audio_blocks": 308,
+  "interrupted": false,
+  "input_through_us": 6144438,
+  "stopped_at_cutoff": false,
+  "endpoint_policy": "adaptive",
+  "acoustics": "refined",
+  "vision_mode": "adaptive"
+}

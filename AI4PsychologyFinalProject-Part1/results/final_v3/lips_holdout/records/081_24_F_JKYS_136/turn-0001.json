@@ -1,0 +1,618 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/081_24_F_JKYS_136.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      300,
+      2820
+    ],
+    [
+      3060,
+      4500
+    ],
+    [
+      4800,
+      5760
+    ],
+    [
+      6120,
+      7660
+    ],
+    [
+      8120,
+      9920
+    ]
+  ],
+  "decision_ms": 10240,
+  "speech_end_vad_ms": 9920,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 5800,
+        "end_ms": 6120,
+        "duration_ms": 320
+      },
+      {
+        "start_ms": 7720,
+        "end_ms": 8136,
+        "duration_ms": 416
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 10112000,
+    "speech_intervals_ms": [
+      [
+        296,
+        2856
+      ],
+      [
+        3048,
+        4584
+      ],
+      [
+        4776,
+        5800
+      ],
+      [
+        6120,
+        7720
+      ],
+      [
+        8136,
+        9992
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 300,
+        "end_ms": 2780,
+        "rms_dbfs": -18.03,
+        "k_weighted_dbfs": -18.26,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3060,
+        "end_ms": 4480,
+        "rms_dbfs": -16.55,
+        "k_weighted_dbfs": -17.23,
+        "compared_to_ms": [
+          300,
+          2780
+        ],
+        "change_db": 1.02,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 4780,
+        "end_ms": 5720,
+        "rms_dbfs": -19.74,
+        "k_weighted_dbfs": -20.57,
+        "compared_to_ms": [
+          3060,
+          4480
+        ],
+        "change_db": -3.34,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 6120,
+        "end_ms": 7620,
+        "rms_dbfs": -20.68,
+        "k_weighted_dbfs": -21.27,
+        "compared_to_ms": [
+          4780,
+          5720
+        ],
+        "change_db": -0.7,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 8140,
+        "end_ms": 9900,
+        "rms_dbfs": -18.09,
+        "k_weighted_dbfs": -18.35,
+        "compared_to_ms": [
+          6120,
+          7620
+        ],
+        "change_db": 2.93,
+        "trend": "louder",
+        "segment_ids": [
+          "turn-0001-s05"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 10240000,
+    "alignment_audio_through_us": 10112000,
+    "vision_through_us": 10100000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -0.18714328624774762,
+  "clauses": [
+    {
+      "text": "营养补充品的正确选择与食用。",
+      "start_ms": 330,
+      "end_ms": 3010,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.0242,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 253
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.26,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          300,
+          2780
+        ],
+        "overlap_ms": 2450,
+        "overlap_ratio": 0.91,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2680,
+        "chars_per_sec": 4.85,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.94
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 27,
+        "usable_frames": 26,
+        "ambiguous_frames": 1,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -0.49,
+        "peak_pitch_delta_deg": 1.5,
+        "peak_gaze_down_delta": 0.453,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "我们需要做到了解。",
+      "start_ms": 3010,
+      "end_ms": 4730,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 1.0939,
+        "change_pct": 6.8,
+        "trend": "similar",
+        "voiced_frames": 154
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.23,
+        "change_db": 1.02,
+        "trend": "similar",
+        "compared_to_ms": [
+          300,
+          2780
+        ],
+        "window_ms": [
+          3060,
+          4480
+        ],
+        "overlap_ms": 1420,
+        "overlap_ratio": 0.83,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 8,
+        "duration_ms": 1720,
+        "chars_per_sec": 4.65,
+        "baseline_chars_per_sec": 4.85,
+        "rate_change_pct": -4.1,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.89
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 17,
+        "usable_frames": 14,
+        "ambiguous_frames": 3,
+        "coverage": 0.78,
+        "baseline_pitch_deg": -0.9,
+        "peak_pitch_delta_deg": 1.1,
+        "peak_gaze_down_delta": 0.075,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "营养补充品，",
+      "start_ms": 4730,
+      "end_ms": 5800,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.6129,
+        "change_pct": -44.0,
+        "trend": "quieter",
+        "voiced_frames": 102
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.57,
+        "change_db": -3.34,
+        "trend": "quieter",
+        "compared_to_ms": [
+          3060,
+          4480
+        ],
+        "window_ms": [
+          4780,
+          5720
+        ],
+        "overlap_ms": 940,
+        "overlap_ratio": 0.88,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 5,
+        "duration_ms": 1070,
+        "chars_per_sec": 4.67,
+        "baseline_chars_per_sec": 4.75,
+        "rate_change_pct": -1.7,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 10,
+        "usable_frames": 8,
+        "ambiguous_frames": 2,
+        "coverage": 0.73,
+        "baseline_pitch_deg": -0.71,
+        "peak_pitch_delta_deg": 1.4,
+        "peak_gaze_down_delta": 0.042,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "quieter"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              4780,
+              5720
+            ],
+            "detail": "相对前窗音量变轻（-3.34 dB）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "选择正规品牌，",
+      "start_ms": 6120,
+      "end_ms": 7720,
+      "pause_before_ms": 320,
+      "pause_before": {
+        "start_ms": 5800,
+        "end_ms": 6120
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.7834,
+        "change_pct": 27.8,
+        "trend": "louder",
+        "voiced_frames": 160
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.27,
+        "change_db": -0.7,
+        "trend": "similar",
+        "compared_to_ms": [
+          4780,
+          5720
+        ],
+        "window_ms": [
+          6120,
+          7620
+        ],
+        "overlap_ms": 1500,
+        "overlap_ratio": 0.94,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 6,
+        "duration_ms": 1600,
+        "chars_per_sec": 3.75,
+        "baseline_chars_per_sec": 4.67,
+        "rate_change_pct": -19.7,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 16,
+        "usable_frames": 14,
+        "ambiguous_frames": 2,
+        "coverage": 0.88,
+        "baseline_pitch_deg": -0.55,
+        "peak_pitch_delta_deg": 2.8,
+        "peak_gaze_down_delta": 0.097,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              5800,
+              6120
+            ],
+            "detail": "句前停顿 320 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "同时注意用量和用法。",
+      "start_ms": 8136,
+      "end_ms": 9915,
+      "pause_before_ms": 416,
+      "pause_before": {
+        "start_ms": 7720,
+        "end_ms": 8136
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 1.0537,
+        "change_pct": 34.5,
+        "trend": "louder",
+        "voiced_frames": 178
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -18.35,
+        "change_db": 2.93,
+        "trend": "louder",
+        "compared_to_ms": [
+          6120,
+          7620
+        ],
+        "window_ms": [
+          8140,
+          9900
+        ],
+        "overlap_ms": 1760,
+        "overlap_ratio": 0.99,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 9,
+        "duration_ms": 1779,
+        "chars_per_sec": 5.06,
+        "baseline_chars_per_sec": 4.66,
+        "rate_change_pct": 8.6,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 18,
+        "usable_frames": 18,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -0.36,
+        "peak_pitch_delta_deg": 1.2,
+        "peak_gaze_down_delta": 0.158,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause",
+          "voice_louder"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s05",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              7720,
+              8136
+            ],
+            "detail": "句前停顿 416 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s05",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_louder",
+            "time_range_ms": [
+              8140,
+              9900
+            ],
+            "detail": "相对前窗音量变响（+2.93 dB）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s03",
+      "turn-0001-s04",
+      "turn-0001-s05"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          4730,
+          5800
+        ],
+        "text": "营养补充品，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“营养补充品，”）：相对前窗音量变轻（-3.34 dB）"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          6120,
+          7720
+        ],
+        "text": "选择正规品牌，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“选择正规品牌，”）：句前停顿 320 ms"
+      },
+      {
+        "segment_id": "turn-0001-s05",
+        "time_range_ms": [
+          8136,
+          9915
+        ],
+        "text": "同时注意用量和用法。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s05（“同时注意用量和用法。”）：句前停顿 416 ms；相对前窗音量变响（+2.93 dB）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 5,
+      "clauses_with_nonverbal_cues": 3,
+      "nonverbal_coverage_ratio": 0.6,
+      "verifiable_cue_count": 4,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 2,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

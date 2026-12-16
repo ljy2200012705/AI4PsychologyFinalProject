@@ -1,0 +1,664 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/143_29_F_RWLS_084.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      120,
+      1200
+    ],
+    [
+      1340,
+      2220
+    ],
+    [
+      2420,
+      3260
+    ],
+    [
+      3520,
+      4140
+    ],
+    [
+      4340,
+      5040
+    ],
+    [
+      5300,
+      5320
+    ],
+    [
+      5400,
+      5440
+    ],
+    [
+      5460,
+      5500
+    ],
+    [
+      5880,
+      7280
+    ],
+    [
+      7300,
+      7980
+    ],
+    [
+      8020,
+      8340
+    ],
+    [
+      8440,
+      8940
+    ],
+    [
+      9060,
+      9460
+    ],
+    [
+      9600,
+      10020
+    ],
+    [
+      10120,
+      10160
+    ],
+    [
+      10280,
+      10640
+    ],
+    [
+      10920,
+      11280
+    ],
+    [
+      11500,
+      11800
+    ],
+    [
+      11980,
+      12480
+    ]
+  ],
+  "decision_ms": 12800,
+  "speech_end_vad_ms": 12480,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 3284,
+        "end_ms": 3540,
+        "duration_ms": 256
+      },
+      {
+        "start_ms": 5076,
+        "end_ms": 5908,
+        "duration_ms": 832
+      },
+      {
+        "start_ms": 10068,
+        "end_ms": 10292,
+        "duration_ms": 224
+      },
+      {
+        "start_ms": 10708,
+        "end_ms": 10932,
+        "duration_ms": 224
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 12672000,
+    "speech_intervals_ms": [
+      [
+        148,
+        1268
+      ],
+      [
+        1332,
+        2292
+      ],
+      [
+        2452,
+        3284
+      ],
+      [
+        3540,
+        4180
+      ],
+      [
+        4372,
+        5076
+      ],
+      [
+        5908,
+        8372
+      ],
+      [
+        8436,
+        8980
+      ],
+      [
+        9076,
+        9524
+      ],
+      [
+        9620,
+        10068
+      ],
+      [
+        10292,
+        10708
+      ],
+      [
+        10932,
+        11316
+      ],
+      [
+        11508,
+        11860
+      ],
+      [
+        11988,
+        12564
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 120,
+        "end_ms": 2200,
+        "rms_dbfs": -15.41,
+        "k_weighted_dbfs": -16.59,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 2440,
+        "end_ms": 3220,
+        "rms_dbfs": -14.49,
+        "k_weighted_dbfs": -15.28,
+        "compared_to_ms": [
+          120,
+          2200
+        ],
+        "change_db": 1.3,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 3520,
+        "end_ms": 4120,
+        "rms_dbfs": -15.69,
+        "k_weighted_dbfs": -16.83,
+        "compared_to_ms": [
+          2440,
+          3220
+        ],
+        "change_db": -1.54,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 4360,
+        "end_ms": 5020,
+        "rms_dbfs": -15.85,
+        "k_weighted_dbfs": -16.99,
+        "compared_to_ms": [
+          3520,
+          4120
+        ],
+        "change_db": -0.16,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 5880,
+        "end_ms": 10000,
+        "rms_dbfs": -14.15,
+        "k_weighted_dbfs": -15.82,
+        "compared_to_ms": [
+          4360,
+          5020
+        ],
+        "change_db": 1.16,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03",
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 11980,
+        "end_ms": 12480,
+        "rms_dbfs": -19.88,
+        "k_weighted_dbfs": -16.27,
+        "compared_to_ms": [
+          5880,
+          10000
+        ],
+        "change_db": -0.44,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 12800000,
+    "alignment_audio_through_us": 12672000,
+    "vision_through_us": 12700000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -4.512169609604387,
+  "clauses": [
+    {
+      "text": "到交通工具，",
+      "start_ms": 130,
+      "end_ms": 1290,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.9541,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 112
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.59,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          120,
+          2200
+        ],
+        "overlap_ms": 1160,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 5,
+        "duration_ms": 1160,
+        "chars_per_sec": 4.31,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 11,
+        "usable_frames": 11,
+        "ambiguous_frames": 0,
+        "coverage": 0.92,
+        "baseline_pitch_deg": -2.55,
+        "peak_pitch_delta_deg": 3.5,
+        "peak_gaze_down_delta": 0.073,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "如轿子、车旗、船桨、马鞭等。",
+      "start_ms": 1290,
+      "end_ms": 5076,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 1.0676,
+        "change_pct": 11.9,
+        "trend": "similar",
+        "voiced_frames": 312
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.59,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          120,
+          2200
+        ],
+        "overlap_ms": 910,
+        "overlap_ratio": 0.24,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 10,
+        "duration_ms": 3786,
+        "chars_per_sec": 2.64,
+        "baseline_chars_per_sec": 4.31,
+        "rate_change_pct": -38.7,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.83
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 38,
+        "usable_frames": 38,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -5.55,
+        "peak_pitch_delta_deg": 2.8,
+        "peak_gaze_down_delta": 0.078,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "slower"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              1290,
+              5076
+            ],
+            "detail": "语速放缓（2.64 字/秒，-38.7%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "武器类的切磨，",
+      "start_ms": 5908,
+      "end_ms": 6950,
+      "pause_before_ms": 832,
+      "pause_before": {
+        "start_ms": 5076,
+        "end_ms": 5908
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 1.3014,
+        "change_pct": 21.9,
+        "trend": "similar",
+        "voiced_frames": 104
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.82,
+        "change_db": 1.16,
+        "trend": "similar",
+        "compared_to_ms": [
+          4360,
+          5020
+        ],
+        "window_ms": [
+          5880,
+          10000
+        ],
+        "overlap_ms": 1042,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 6,
+        "duration_ms": 1042,
+        "chars_per_sec": 5.76,
+        "baseline_chars_per_sec": 3.47,
+        "rate_change_pct": 66.0,
+        "rate_trend": "faster",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 10,
+        "usable_frames": 10,
+        "ambiguous_frames": 0,
+        "coverage": 0.91,
+        "baseline_pitch_deg": -6.1,
+        "peak_pitch_delta_deg": 2.3,
+        "peak_gaze_down_delta": 0.053,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause",
+          "speech_faster"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              5076,
+              5908
+            ],
+            "detail": "句前停顿 832 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_faster",
+            "time_range_ms": [
+              5908,
+              6950
+            ],
+            "detail": "语速加快（5.76 字/秒，+66.0%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "包括各种刀枪、剑斧、回鞭、棍棒等。",
+      "start_ms": 6950,
+      "end_ms": 12465,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.9481,
+        "change_pct": -27.2,
+        "trend": "quieter",
+        "voiced_frames": 449
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -15.82,
+        "change_db": 1.16,
+        "trend": "similar",
+        "compared_to_ms": [
+          4360,
+          5020
+        ],
+        "window_ms": [
+          5880,
+          10000
+        ],
+        "overlap_ms": 3050,
+        "overlap_ratio": 0.55,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 5515,
+        "chars_per_sec": 2.36,
+        "baseline_chars_per_sec": 4.31,
+        "rate_change_pct": -45.2,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.81
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 55,
+        "usable_frames": 55,
+        "ambiguous_frames": 0,
+        "coverage": 0.98,
+        "baseline_pitch_deg": -4.92,
+        "peak_pitch_delta_deg": 2.8,
+        "peak_gaze_down_delta": 0.072,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "slower"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              6950,
+              12465
+            ],
+            "detail": "语速放缓（2.36 字/秒，-45.2%）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03",
+      "turn-0001-s04"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          1290,
+          5076
+        ],
+        "text": "如轿子、车旗、船桨、马鞭等。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“如轿子、车旗、船桨、马鞭等。”）：语速放缓（2.64 字/秒，-38.7%）"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          5908,
+          6950
+        ],
+        "text": "武器类的切磨，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“武器类的切磨，”）：句前停顿 832 ms；语速加快（5.76 字/秒，+66.0%）"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          6950,
+          12465
+        ],
+        "text": "包括各种刀枪、剑斧、回鞭、棍棒等。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“包括各种刀枪、剑斧、回鞭、棍棒等。”）：语速放缓（2.36 字/秒，-45.2%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 4,
+      "clauses_with_nonverbal_cues": 3,
+      "nonverbal_coverage_ratio": 0.75,
+      "verifiable_cue_count": 4,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 3,
+        "vision": 0
+      }
+    }
+  }
+}

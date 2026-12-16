@@ -1,0 +1,287 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../data/chsims/media/video_0038_0015.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      20,
+      100
+    ],
+    [
+      160,
+      2040
+    ],
+    [
+      2120,
+      2923
+    ]
+  ],
+  "decision_ms": 2923,
+  "speech_end_vad_ms": 2923,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": []
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 2922688,
+    "speech_intervals_ms": [
+      [
+        160,
+        2923
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 160,
+        "end_ms": 1840,
+        "rms_dbfs": -18.32,
+        "k_weighted_dbfs": -19.98,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2220,
+        "end_ms": 2900,
+        "rms_dbfs": -19.16,
+        "k_weighted_dbfs": -20.86,
+        "compared_to_ms": [
+          160,
+          1840
+        ],
+        "change_db": -0.87,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 2922688,
+    "alignment_audio_through_us": 2922688,
+    "vision_through_us": 2875000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 1.1114365173780065,
+  "clauses": [
+    {
+      "text": "你们那个电视台钱没发多少，",
+      "start_ms": 170,
+      "end_ms": 2150,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.7905,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 197
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.98,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          160,
+          1840
+        ],
+        "overlap_ms": 1670,
+        "overlap_ratio": 0.84,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 12,
+        "duration_ms": 1980,
+        "chars_per_sec": 6.06,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 20,
+        "usable_frames": 20,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 2.36,
+        "peak_pitch_delta_deg": 4.3,
+        "peak_gaze_down_delta": 0.744,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "整天就让你加班。",
+      "start_ms": 2150,
+      "end_ms": 2923,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.6245,
+        "change_pct": -21.0,
+        "trend": "similar",
+        "voiced_frames": 74
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.86,
+        "change_db": -0.87,
+        "trend": "similar",
+        "compared_to_ms": [
+          160,
+          1840
+        ],
+        "window_ms": [
+          2220,
+          2900
+        ],
+        "overlap_ms": 680,
+        "overlap_ratio": 0.88,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 773,
+        "chars_per_sec": 9.06,
+        "baseline_chars_per_sec": 6.06,
+        "rate_change_pct": 49.5,
+        "rate_trend": "faster",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "down",
+        "cue_kind": "head_and_gaze_down",
+        "frames": 7,
+        "usable_frames": 7,
+        "ambiguous_frames": 0,
+        "coverage": 0.88,
+        "baseline_pitch_deg": 1.11,
+        "peak_pitch_delta_deg": 11.3,
+        "peak_gaze_down_delta": 0.775,
+        "down_duration_ms": 715,
+        "events": [
+          {
+            "label": "head_and_gaze_down",
+            "start_ms": 2208,
+            "end_ms": 2923,
+            "peak_pitch_delta_deg": 11.3,
+            "peak_gaze_down_delta": 0.775
+          }
+        ],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_faster",
+          "head_and_gaze_down"
+        ],
+        "withdrawal_dimensions": [
+          "vision_down"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_faster",
+            "time_range_ms": [
+              2150,
+              2923
+            ],
+            "detail": "语速加快（9.06 字/秒，+49.5%）",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "video",
+            "dimension": "vision",
+            "cue": "head_and_gaze_down",
+            "time_range_ms": [
+              2208,
+              2923
+            ],
+            "detail": "轻度低头伴视线向下（俯仰 +11.3°，视线 +0.78，持续 715 ms）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          2150,
+          2923
+        ],
+        "text": "整天就让你加班。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“整天就让你加班。”）：语速加快（9.06 字/秒，+49.5%）；轻度低头伴视线向下（俯仰 +11.3°，视线 +0.78，持续 715 ms）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 2,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 0,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 1
+      }
+    }
+  }
+}

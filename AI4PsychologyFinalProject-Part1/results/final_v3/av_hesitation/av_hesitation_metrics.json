@@ -1,0 +1,277 @@
+{
+  "source_utterance": "zh__2407",
+  "part1_smart_turn_p": 0.7924,
+  "pause_window_s": [
+    3.94,
+    5.74
+  ],
+  "runs": {
+    "hesitation_head_down": {
+      "fixed": {
+        "turns": 2,
+        "kept_single_turn": false,
+        "triggers": [
+          "silence",
+          "silence"
+        ],
+        "decision_ms": [
+          5600,
+          10667
+        ],
+        "checks": [
+          [],
+          []
+        ],
+        "resumed_pauses": [
+          [
+            {
+              "start_ms": 3020,
+              "end_ms": 3436,
+              "duration_ms": 416
+            }
+          ],
+          [
+            {
+              "start_ms": 7948,
+              "end_ms": 8364,
+              "duration_ms": 416
+            }
+          ]
+        ]
+      },
+      "smart": {
+        "turns": 2,
+        "kept_single_turn": false,
+        "triggers": [
+          "silence",
+          "silence"
+        ],
+        "decision_ms": [
+          5600,
+          10667
+        ],
+        "checks": [
+          [
+            {
+              "speech_end_ms": 3960,
+              "input_through_us": 5600000,
+              "audio_through_us": 4160000,
+              "probability": 0.7201674580574036,
+              "threshold": 0.5,
+              "visual_hesitation": false
+            }
+          ],
+          [
+            {
+              "speech_end_ms": 8920,
+              "input_through_us": 10666667,
+              "audio_through_us": 9152000,
+              "probability": 0.7580885291099548,
+              "threshold": 0.5,
+              "visual_hesitation": false
+            }
+          ]
+        ],
+        "resumed_pauses": [
+          [
+            {
+              "start_ms": 3020,
+              "end_ms": 3436,
+              "duration_ms": 416
+            }
+          ],
+          [
+            {
+              "start_ms": 7948,
+              "end_ms": 8364,
+              "duration_ms": 416
+            }
+          ]
+        ]
+      },
+      "adaptive": {
+        "turns": 1,
+        "kept_single_turn": true,
+        "triggers": [
+          "silence"
+        ],
+        "decision_ms": [
+          10400
+        ],
+        "checks": [
+          [
+            {
+              "speech_end_ms": 3860,
+              "input_through_us": 5376000,
+              "audio_through_us": 4096000,
+              "probability": 0.643550455570221,
+              "threshold": 0.85,
+              "visual_hesitation": true
+            },
+            {
+              "speech_end_ms": 8800,
+              "input_through_us": 10400000,
+              "audio_through_us": 9024000,
+              "probability": 0.9424859285354614,
+              "threshold": 0.5,
+              "visual_hesitation": false
+            }
+          ]
+        ],
+        "resumed_pauses": [
+          [
+            {
+              "start_ms": 3004,
+              "end_ms": 3420,
+              "duration_ms": 416
+            },
+            {
+              "start_ms": 3932,
+              "end_ms": 6236,
+              "duration_ms": 2304
+            },
+            {
+              "start_ms": 7932,
+              "end_ms": 8380,
+              "duration_ms": 448
+            }
+          ]
+        ]
+      }
+    },
+    "control_neutral": {
+      "fixed": {
+        "turns": 2,
+        "kept_single_turn": false,
+        "triggers": [
+          "silence",
+          "silence"
+        ],
+        "decision_ms": [
+          5560,
+          10440
+        ],
+        "checks": [
+          [],
+          []
+        ],
+        "resumed_pauses": [
+          [
+            {
+              "start_ms": 3020,
+              "end_ms": 3436,
+              "duration_ms": 416
+            }
+          ],
+          [
+            {
+              "start_ms": 7948,
+              "end_ms": 8364,
+              "duration_ms": 416
+            }
+          ]
+        ]
+      },
+      "smart": {
+        "turns": 2,
+        "kept_single_turn": false,
+        "triggers": [
+          "silence",
+          "silence"
+        ],
+        "decision_ms": [
+          5560,
+          10440
+        ],
+        "checks": [
+          [
+            {
+              "speech_end_ms": 3960,
+              "input_through_us": 5560000,
+              "audio_through_us": 4160000,
+              "probability": 0.7201674580574036,
+              "threshold": 0.5,
+              "visual_hesitation": false
+            }
+          ],
+          [
+            {
+              "speech_end_ms": 8920,
+              "input_through_us": 10440000,
+              "audio_through_us": 9152000,
+              "probability": 0.7580885291099548,
+              "threshold": 0.5,
+              "visual_hesitation": false
+            }
+          ]
+        ],
+        "resumed_pauses": [
+          [
+            {
+              "start_ms": 3020,
+              "end_ms": 3436,
+              "duration_ms": 416
+            }
+          ],
+          [
+            {
+              "start_ms": 7948,
+              "end_ms": 8364,
+              "duration_ms": 416
+            }
+          ]
+        ]
+      },
+      "adaptive": {
+        "turns": 2,
+        "kept_single_turn": false,
+        "triggers": [
+          "silence",
+          "silence"
+        ],
+        "decision_ms": [
+          5376,
+          10304
+        ],
+        "checks": [
+          [
+            {
+              "speech_end_ms": 3860,
+              "input_through_us": 5376000,
+              "audio_through_us": 4096000,
+              "probability": 0.643550455570221,
+              "threshold": 0.5,
+              "visual_hesitation": false
+            }
+          ],
+          [
+            {
+              "speech_end_ms": 8800,
+              "input_through_us": 10304000,
+              "audio_through_us": 9024000,
+              "probability": 0.8642676472663879,
+              "threshold": 0.5,
+              "visual_hesitation": false
+            }
+          ]
+        ],
+        "resumed_pauses": [
+          [
+            {
+              "start_ms": 3004,
+              "end_ms": 3420,
+              "duration_ms": 416
+            }
+          ],
+          [
+            {
+              "start_ms": 7944,
+              "end_ms": 8360,
+              "duration_ms": 416
+            }
+          ]
+        ]
+      }
+    }
+  }
+}

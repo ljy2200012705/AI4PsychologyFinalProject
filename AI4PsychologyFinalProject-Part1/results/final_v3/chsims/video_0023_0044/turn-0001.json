@@ -1,0 +1,362 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../data/chsims/media/video_0023_0044.mp4",
+  "trigger": "silence",
+  "vad_intervals_ms": [
+    [
+      20,
+      820
+    ],
+    [
+      1700,
+      2540
+    ]
+  ],
+  "decision_ms": 4375,
+  "speech_end_vad_ms": 2540,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "predicted_end",
+    "checks": [
+      {
+        "speech_end_ms": 2540,
+        "input_through_us": 4375000,
+        "audio_through_us": 2752000,
+        "probability": 0.8642676472663879,
+        "threshold": 0.5,
+        "visual_hesitation": false
+      }
+    ],
+    "resumed_pauses": [
+      {
+        "start_ms": 896,
+        "end_ms": 1696,
+        "duration_ms": 800
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 2709334,
+    "speech_intervals_ms": [
+      [
+        32,
+        896
+      ],
+      [
+        1696,
+        2624
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 20,
+        "end_ms": 800,
+        "rms_dbfs": -27.21,
+        "k_weighted_dbfs": -28.13,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01",
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 1700,
+        "end_ms": 2520,
+        "rms_dbfs": -25.33,
+        "k_weighted_dbfs": -27.65,
+        "compared_to_ms": [
+          20,
+          800
+        ],
+        "change_db": 0.47,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 4375000,
+    "alignment_audio_through_us": 2709334,
+    "vision_through_us": 4375000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": 9.799581516686487,
+  "clauses": [
+    {
+      "text": "女士，",
+      "start_ms": 50,
+      "end_ms": 330,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.4401,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 28
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -28.13,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          20,
+          800
+        ],
+        "overlap_ms": 280,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 2,
+        "duration_ms": 280,
+        "chars_per_sec": 7.14,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 2,
+        "usable_frames": 2,
+        "ambiguous_frames": 0,
+        "coverage": 0.67,
+        "baseline_pitch_deg": 9.8,
+        "peak_pitch_delta_deg": 7.0,
+        "peak_gaze_down_delta": null,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "你看我",
+      "start_ms": 330,
+      "end_ms": 896,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.3439,
+        "change_pct": -21.9,
+        "trend": "similar",
+        "voiced_frames": 57
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -28.13,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          20,
+          800
+        ],
+        "overlap_ms": 470,
+        "overlap_ratio": 0.83,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 3,
+        "duration_ms": 566,
+        "chars_per_sec": 5.3,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 6,
+        "usable_frames": 6,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": 17.55,
+        "peak_pitch_delta_deg": 10.7,
+        "peak_gaze_down_delta": 0.355,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "有没有点虫影啊？",
+      "start_ms": 1696,
+      "end_ms": 2605,
+      "pause_before_ms": 800,
+      "pause_before": {
+        "start_ms": 896,
+        "end_ms": 1696
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.3691,
+        "change_pct": 7.3,
+        "trend": "similar",
+        "voiced_frames": 91
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -27.65,
+        "change_db": 0.47,
+        "trend": "similar",
+        "compared_to_ms": [
+          20,
+          800
+        ],
+        "window_ms": [
+          1700,
+          2520
+        ],
+        "overlap_ms": 820,
+        "overlap_ratio": 0.9,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 909,
+        "chars_per_sec": 7.7,
+        "baseline_chars_per_sec": 5.3,
+        "rate_change_pct": 45.3,
+        "rate_trend": "faster",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 9,
+        "usable_frames": 9,
+        "ambiguous_frames": 0,
+        "coverage": 0.9,
+        "baseline_pitch_deg": 9.8,
+        "peak_pitch_delta_deg": -0.2,
+        "peak_gaze_down_delta": 0.231,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause",
+          "speech_faster"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              896,
+              1696
+            ],
+            "detail": "句前停顿 800 ms",
+            "available": true
+          },
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_faster",
+            "time_range_ms": [
+              1696,
+              2605
+            ],
+            "detail": "语速加快（7.7 字/秒，+45.3%）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "predicted_end",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          1696,
+          2605
+        ],
+        "text": "有没有点虫影啊？",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“有没有点虫影啊？”）：句前停顿 800 ms；语速加快（7.7 字/秒，+45.3%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.33,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/024_29_F_TY_142.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      80,
+      500
+    ],
+    [
+      520,
+      1760
+    ],
+    [
+      1880,
+      2140
+    ],
+    [
+      2160,
+      2800
+    ],
+    [
+      2940,
+      3220
+    ],
+    [
+      3260,
+      4380
+    ],
+    [
+      4420,
+      4960
+    ],
+    [
+      4980,
+      5560
+    ],
+    [
+      5660,
+      6280
+    ],
+    [
+      6340,
+      6520
+    ],
+    [
+      6640,
+      6860
+    ],
+    [
+      6940,
+      7940
+    ],
+    [
+      8040,
+      8680
+    ]
+  ],
+  "decision_ms": 9024,
+  "speech_end_vad_ms": 8680,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": []
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 8896000,
+    "speech_intervals_ms": [
+      [
+        128,
+        1824
+      ],
+      [
+        1888,
+        2880
+      ],
+      [
+        2976,
+        6592
+      ],
+      [
+        6656,
+        6880
+      ],
+      [
+        6944,
+        8000
+      ],
+      [
+        8064,
+        8768
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 100,
+        "end_ms": 1620,
+        "rms_dbfs": -17.33,
+        "k_weighted_dbfs": -18.46,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 1880,
+        "end_ms": 2720,
+        "rms_dbfs": -15.16,
+        "k_weighted_dbfs": -17.31,
+        "compared_to_ms": [
+          100,
+          1620
+        ],
+        "change_db": 1.16,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2960,
+        "end_ms": 6500,
+        "rms_dbfs": -21.02,
+        "k_weighted_dbfs": -20.66,
+        "compared_to_ms": [
+          1880,
+          2720
+        ],
+        "change_db": -3.35,
+        "trend": "quieter",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 6720,
+        "end_ms": 8660,
+        "rms_dbfs": -20.99,
+        "k_weighted_dbfs": -20.57,
+        "compared_to_ms": [
+          2960,
+          6500
+        ],
+        "change_db": 0.08,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 9024000,
+    "alignment_audio_through_us": 8896000,
+    "vision_through_us": 8866667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -7.248829969183593,
+  "clauses": [
+    {
+      "text": "他是中国乒乓球作为国球和中国乒乓球长盛不衰的开路先锋辉煌历史的开创者。",
+      "start_ms": 110,
+      "end_ms": 8665,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.6504,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 818
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.66,
+        "change_db": -3.35,
+        "trend": "quieter",
+        "compared_to_ms": [
+          1880,
+          2720
+        ],
+        "window_ms": [
+          2960,
+          6500
+        ],
+        "overlap_ms": 3540,
+        "overlap_ratio": 0.41,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 34,
+        "duration_ms": 8555,
+        "chars_per_sec": 3.97,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 85,
+        "usable_frames": 85,
+        "ambiguous_frames": 0,
+        "coverage": 0.99,
+        "baseline_pitch_deg": -9.67,
+        "peak_pitch_delta_deg": 5.8,
+        "peak_gaze_down_delta": 0.396,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "voice_quieter"
+        ],
+        "withdrawal_dimensions": [
+          "quieter"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s01",
+            "modality": "audio",
+            "dimension": "loudness",
+            "cue": "voice_quieter",
+            "time_range_ms": [
+              2960,
+              6500
+            ],
+            "detail": "相对前窗音量变轻（-3.35 dB）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s01"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s01",
+        "time_range_ms": [
+          110,
+          8665
+        ],
+        "text": "他是中国乒乓球作为国球和中国乒乓球长盛不衰的开路先锋辉煌历史的开创者。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s01（“他是中国乒乓球作为国球和中国乒乓球长盛不衰的开路先锋辉煌历史的开创者。”）：相对前窗音量变轻（-3.35 dB）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 1,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 1.0,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 0,
+        "loudness": 1,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

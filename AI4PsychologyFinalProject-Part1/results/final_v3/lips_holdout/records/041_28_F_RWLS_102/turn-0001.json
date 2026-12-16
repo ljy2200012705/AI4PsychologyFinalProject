@@ -1,0 +1,435 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/041_28_F_RWLS_102.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      100,
+      3000
+    ],
+    [
+      3100,
+      3280
+    ],
+    [
+      3640,
+      4260
+    ],
+    [
+      4380,
+      5640
+    ],
+    [
+      5720,
+      6040
+    ],
+    [
+      6140,
+      6820
+    ],
+    [
+      7660,
+      9240
+    ],
+    [
+      9380,
+      10800
+    ]
+  ],
+  "decision_ms": 11072,
+  "speech_end_vad_ms": 10800,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 3360,
+        "end_ms": 3648,
+        "duration_ms": 288
+      },
+      {
+        "start_ms": 6912,
+        "end_ms": 7680,
+        "duration_ms": 768
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 11008000,
+    "speech_intervals_ms": [
+      [
+        128,
+        3040
+      ],
+      [
+        3104,
+        3360
+      ],
+      [
+        3648,
+        4352
+      ],
+      [
+        4384,
+        5696
+      ],
+      [
+        5760,
+        6912
+      ],
+      [
+        7680,
+        9312
+      ],
+      [
+        9408,
+        10880
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 120,
+        "end_ms": 3240,
+        "rms_dbfs": -20.07,
+        "k_weighted_dbfs": -19.47,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3700,
+        "end_ms": 6800,
+        "rms_dbfs": -22.51,
+        "k_weighted_dbfs": -21.95,
+        "compared_to_ms": [
+          120,
+          3240
+        ],
+        "change_db": -2.48,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 7660,
+        "end_ms": 10780,
+        "rms_dbfs": -20.87,
+        "k_weighted_dbfs": -19.59,
+        "compared_to_ms": [
+          3700,
+          6800
+        ],
+        "change_db": 2.36,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 11072000,
+    "alignment_audio_through_us": 11008000,
+    "vision_through_us": 10866667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -5.263858988298091,
+  "clauses": [
+    {
+      "text": "在这里举办的各种国际国内大型展会，",
+      "start_ms": 130,
+      "end_ms": 3360,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.715,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 316
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.47,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          120,
+          3240
+        ],
+        "overlap_ms": 3110,
+        "overlap_ratio": 0.96,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 16,
+        "duration_ms": 3230,
+        "chars_per_sec": 4.95,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.98
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 32,
+        "usable_frames": 32,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -8.0,
+        "peak_pitch_delta_deg": 6.0,
+        "peak_gaze_down_delta": 0.258,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "吸引了众多参展商和专业观众，",
+      "start_ms": 3648,
+      "end_ms": 6912,
+      "pause_before_ms": 288,
+      "pause_before": {
+        "start_ms": 3360,
+        "end_ms": 3648
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.6875,
+        "change_pct": -3.8,
+        "trend": "similar",
+        "voiced_frames": 318
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -21.95,
+        "change_db": -2.48,
+        "trend": "similar",
+        "compared_to_ms": [
+          120,
+          3240
+        ],
+        "window_ms": [
+          3700,
+          6800
+        ],
+        "overlap_ms": 3100,
+        "overlap_ratio": 0.95,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 3264,
+        "chars_per_sec": 3.98,
+        "baseline_chars_per_sec": 4.95,
+        "rate_change_pct": -19.6,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 33,
+        "usable_frames": 33,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -5.99,
+        "peak_pitch_delta_deg": 2.9,
+        "peak_gaze_down_delta": 0.294,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              3360,
+              3648
+            ],
+            "detail": "句前停顿 288 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "为南宁市的经济发展注入了强大动力。",
+      "start_ms": 7680,
+      "end_ms": 10825,
+      "pause_before_ms": 768,
+      "pause_before": {
+        "start_ms": 6912,
+        "end_ms": 7680
+      },
+      "pause_grade": "hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.806,
+        "change_pct": 17.2,
+        "trend": "similar",
+        "voiced_frames": 306
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.59,
+        "change_db": 2.36,
+        "trend": "similar",
+        "compared_to_ms": [
+          3700,
+          6800
+        ],
+        "window_ms": [
+          7660,
+          10780
+        ],
+        "overlap_ms": 3100,
+        "overlap_ratio": 0.99,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 16,
+        "duration_ms": 3145,
+        "chars_per_sec": 5.09,
+        "baseline_chars_per_sec": 4.46,
+        "rate_change_pct": 14.1,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 32,
+        "usable_frames": 32,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -5.36,
+        "peak_pitch_delta_deg": 5.3,
+        "peak_gaze_down_delta": 0.303,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "hesitation_pause",
+            "time_range_ms": [
+              6912,
+              7680
+            ],
+            "detail": "句前停顿 768 ms",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s03"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3648,
+          6912
+        ],
+        "text": "吸引了众多参展商和专业观众，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“吸引了众多参展商和专业观众，”）：句前停顿 288 ms"
+      },
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          7680,
+          10825
+        ],
+        "text": "为南宁市的经济发展注入了强大动力。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“为南宁市的经济发展注入了强大动力。”）：句前停顿 768 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 3,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.67,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

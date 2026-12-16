@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "name": "Part1 · 多模态感知",
+      "path": "AI4PsychologyFinalProject-Part1"
+    },
+    {
+      "name": "Part2 · 对话状态",
+      "path": "AI4PsychologyFinalProject-Part2"
+    },
+    {
+      "name": "Part3 · 助人策略与回复",
+      "path": "AI4PsychologyFinalProject-Part3"
+    }
+  ],
+  "settings": {
+    "git.openRepositoryInParentFolders": "always"
+  }
+}

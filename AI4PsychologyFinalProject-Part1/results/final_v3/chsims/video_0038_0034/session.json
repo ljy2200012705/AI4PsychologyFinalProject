@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "media": "../../../../data/chsims/media/video_0038_0034.mp4",
+  "mode": "offline",
+  "timing_origin": null,
+  "turns": [
+    {
+      "turn_id": "turn-0001",
+      "ready_ms": null,
+      "endpoint_to_record_ms": 161.0,
+      "processing_ms": 160.7
+    }
+  ],
+  "video_enabled": true,
+  "audio_blocks": 103,
+  "interrupted": false,
+  "input_through_us": 2048000,
+  "stopped_at_cutoff": false,
+  "endpoint_policy": "adaptive",
+  "acoustics": "refined",
+  "vision_mode": "adaptive"
+}

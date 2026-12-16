@@ -1,0 +1,556 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/197_29_M_RWLS_129.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      120,
+      2160
+    ],
+    [
+      2300,
+      2860
+    ],
+    [
+      3300,
+      6280
+    ],
+    [
+      6560,
+      8860
+    ]
+  ],
+  "decision_ms": 9024,
+  "speech_end_vad_ms": 8860,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 2868,
+        "end_ms": 3316,
+        "duration_ms": 448
+      },
+      {
+        "start_ms": 6324,
+        "end_ms": 6580,
+        "duration_ms": 256
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 9024000,
+    "speech_intervals_ms": [
+      [
+        180,
+        2164
+      ],
+      [
+        2292,
+        2868
+      ],
+      [
+        3316,
+        6324
+      ],
+      [
+        6580,
+        8916
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 140,
+        "end_ms": 2080,
+        "rms_dbfs": -15.09,
+        "k_weighted_dbfs": -16.54,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 2300,
+        "end_ms": 2800,
+        "rms_dbfs": -14.33,
+        "k_weighted_dbfs": -16.0,
+        "compared_to_ms": [
+          140,
+          2080
+        ],
+        "change_db": 0.54,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3320,
+        "end_ms": 6240,
+        "rms_dbfs": -14.65,
+        "k_weighted_dbfs": -16.11,
+        "compared_to_ms": [
+          2300,
+          2800
+        ],
+        "change_db": -0.11,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02",
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 6560,
+        "end_ms": 8820,
+        "rms_dbfs": -16.4,
+        "k_weighted_dbfs": -17.42,
+        "compared_to_ms": [
+          3320,
+          6240
+        ],
+        "change_db": -1.31,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04",
+          "turn-0001-s05"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 9024000,
+    "alignment_audio_through_us": 9024000,
+    "vision_through_us": 8866667
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -11.337435429033393,
+  "clauses": [
+    {
+      "text": "通过粽子的创新、文化的多样化，",
+      "start_ms": 150,
+      "end_ms": 2868,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.9719,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 256
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.54,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          140,
+          2080
+        ],
+        "overlap_ms": 1930,
+        "overlap_ratio": 0.71,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 2718,
+        "chars_per_sec": 4.78,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.94
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 27,
+        "usable_frames": 27,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -14.63,
+        "peak_pitch_delta_deg": 7.0,
+        "peak_gaze_down_delta": 0.468,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "现代科技的应用，",
+      "start_ms": 3316,
+      "end_ms": 4630,
+      "pause_before_ms": 448,
+      "pause_before": {
+        "start_ms": 2868,
+        "end_ms": 3316
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 1.0105,
+        "change_pct": 4.0,
+        "trend": "similar",
+        "voiced_frames": 132
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.11,
+        "change_db": -0.11,
+        "trend": "similar",
+        "compared_to_ms": [
+          2300,
+          2800
+        ],
+        "window_ms": [
+          3320,
+          6240
+        ],
+        "overlap_ms": 1310,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1314,
+        "chars_per_sec": 5.33,
+        "baseline_chars_per_sec": 4.78,
+        "rate_change_pct": 11.5,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 13,
+        "usable_frames": 13,
+        "ambiguous_frames": 0,
+        "coverage": 0.93,
+        "baseline_pitch_deg": -14.73,
+        "peak_pitch_delta_deg": 10.3,
+        "peak_gaze_down_delta": 0.064,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s02",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              2868,
+              3316
+            ],
+            "detail": "句前停顿 448 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "以及端午节的国际化。",
+      "start_ms": 4630,
+      "end_ms": 6324,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.6009,
+        "change_pct": -40.5,
+        "trend": "quieter",
+        "voiced_frames": 169
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.11,
+        "change_db": -0.11,
+        "trend": "similar",
+        "compared_to_ms": [
+          2300,
+          2800
+        ],
+        "window_ms": [
+          3320,
+          6240
+        ],
+        "overlap_ms": 1610,
+        "overlap_ratio": 0.95,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 9,
+        "duration_ms": 1694,
+        "chars_per_sec": 5.31,
+        "baseline_chars_per_sec": 5.05,
+        "rate_change_pct": 5.1,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 17,
+        "usable_frames": 17,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -13.58,
+        "peak_pitch_delta_deg": 5.0,
+        "peak_gaze_down_delta": 0.065,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "这一古老的节日，",
+      "start_ms": 6580,
+      "end_ms": 7650,
+      "pause_before_ms": 256,
+      "pause_before": {
+        "start_ms": 6324,
+        "end_ms": 6580
+      },
+      "pause_grade": "brief_breath",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 1.1005,
+        "change_pct": 83.1,
+        "trend": "louder",
+        "voiced_frames": 107
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.42,
+        "change_db": -1.31,
+        "trend": "similar",
+        "compared_to_ms": [
+          3320,
+          6240
+        ],
+        "window_ms": [
+          6560,
+          8820
+        ],
+        "overlap_ms": 1070,
+        "overlap_ratio": 1.0,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1070,
+        "chars_per_sec": 6.54,
+        "baseline_chars_per_sec": 5.31,
+        "rate_change_pct": 23.2,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 11,
+        "usable_frames": 11,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -12.56,
+        "peak_pitch_delta_deg": 6.2,
+        "peak_gaze_down_delta": 0.093,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "brief_pause"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s04",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "brief_pause",
+            "time_range_ms": [
+              6324,
+              6580
+            ],
+            "detail": "句前停顿 256 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "散发出新的光彩。",
+      "start_ms": 7650,
+      "end_ms": 8865,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 0.6079,
+        "change_pct": -44.8,
+        "trend": "quieter",
+        "voiced_frames": 122
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -17.42,
+        "change_db": -1.31,
+        "trend": "similar",
+        "compared_to_ms": [
+          3320,
+          6240
+        ],
+        "window_ms": [
+          6560,
+          8820
+        ],
+        "overlap_ms": 1170,
+        "overlap_ratio": 0.96,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1215,
+        "chars_per_sec": 5.76,
+        "baseline_chars_per_sec": 5.32,
+        "rate_change_pct": 8.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 1.0
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 12,
+        "usable_frames": 12,
+        "ambiguous_frames": 0,
+        "coverage": 0.92,
+        "baseline_pitch_deg": -11.63,
+        "peak_pitch_delta_deg": 4.2,
+        "peak_gaze_down_delta": 0.123,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s02",
+      "turn-0001-s04"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s02",
+        "time_range_ms": [
+          3316,
+          4630
+        ],
+        "text": "现代科技的应用，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s02（“现代科技的应用，”）：句前停顿 448 ms"
+      },
+      {
+        "segment_id": "turn-0001-s04",
+        "time_range_ms": [
+          6580,
+          7650
+        ],
+        "text": "这一古老的节日，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s04（“这一古老的节日，”）：句前停顿 256 ms"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 5,
+      "clauses_with_nonverbal_cues": 2,
+      "nonverbal_coverage_ratio": 0.4,
+      "verifiable_cue_count": 2,
+      "cues_by_dimension": {
+        "pause": 2,
+        "loudness": 0,
+        "prosody": 0,
+        "vision": 0
+      }
+    }
+  }
+}

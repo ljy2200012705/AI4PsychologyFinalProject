@@ -1,0 +1,736 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/040_25_F_ZX_049.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      0,
+      80
+    ],
+    [
+      180,
+      300
+    ],
+    [
+      340,
+      3280
+    ],
+    [
+      3560,
+      4940
+    ],
+    [
+      5120,
+      5760
+    ],
+    [
+      5840,
+      6000
+    ],
+    [
+      6160,
+      6900
+    ],
+    [
+      6920,
+      7420
+    ],
+    [
+      8580,
+      9120
+    ],
+    [
+      9240,
+      10080
+    ],
+    [
+      10220,
+      11660
+    ],
+    [
+      11780,
+      12860
+    ]
+  ],
+  "decision_ms": 12864,
+  "speech_end_vad_ms": 12860,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": [
+      {
+        "start_ms": 7456,
+        "end_ms": 8576,
+        "duration_ms": 1120
+      }
+    ]
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 12864000,
+    "speech_intervals_ms": [
+      [
+        352,
+        3424
+      ],
+      [
+        3552,
+        4960
+      ],
+      [
+        5120,
+        6048
+      ],
+      [
+        6176,
+        7456
+      ],
+      [
+        8576,
+        9152
+      ],
+      [
+        9248,
+        10080
+      ],
+      [
+        10240,
+        11712
+      ],
+      [
+        11776,
+        12864
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 280,
+        "end_ms": 3240,
+        "rms_dbfs": -15.77,
+        "k_weighted_dbfs": -16.71,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s01"
+        ]
+      },
+      {
+        "start_ms": 3580,
+        "end_ms": 4860,
+        "rms_dbfs": -15.46,
+        "k_weighted_dbfs": -16.65,
+        "compared_to_ms": [
+          280,
+          3240
+        ],
+        "change_db": 0.06,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 5120,
+        "end_ms": 5720,
+        "rms_dbfs": -17.54,
+        "k_weighted_dbfs": -16.79,
+        "compared_to_ms": [
+          3580,
+          4860
+        ],
+        "change_db": -0.14,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 6160,
+        "end_ms": 7380,
+        "rms_dbfs": -15.26,
+        "k_weighted_dbfs": -16.51,
+        "compared_to_ms": [
+          5120,
+          5720
+        ],
+        "change_db": 0.28,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 8580,
+        "end_ms": 9880,
+        "rms_dbfs": -16.92,
+        "k_weighted_dbfs": -16.94,
+        "compared_to_ms": [
+          6160,
+          7380
+        ],
+        "change_db": -0.43,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s05"
+        ]
+      },
+      {
+        "start_ms": 10240,
+        "end_ms": 11600,
+        "rms_dbfs": -13.39,
+        "k_weighted_dbfs": -14.86,
+        "compared_to_ms": [
+          8580,
+          9880
+        ],
+        "change_db": 2.08,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s05"
+        ]
+      },
+      {
+        "start_ms": 11800,
+        "end_ms": 12720,
+        "rms_dbfs": -15.33,
+        "k_weighted_dbfs": -16.05,
+        "compared_to_ms": [
+          10240,
+          11600
+        ],
+        "change_db": -1.19,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s06"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 12864000,
+    "alignment_audio_through_us": 12864000,
+    "vision_through_us": 12700000
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -1.999224141025167,
+  "clauses": [
+    {
+      "text": "首先我们来介绍一下西装的颜色搭配原则。",
+      "start_ms": 230,
+      "end_ms": 3470,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 1.2061,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 307
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.71,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": [
+          280,
+          3240
+        ],
+        "overlap_ms": 2960,
+        "overlap_ratio": 0.91,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 18,
+        "duration_ms": 3240,
+        "chars_per_sec": 5.56,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.95
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 32,
+        "usable_frames": 32,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -1.45,
+        "peak_pitch_delta_deg": 2.6,
+        "peak_gaze_down_delta": 0.408,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "第一是两个单色，",
+      "start_ms": 3470,
+      "end_ms": 5030,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 1.0179,
+        "change_pct": -15.6,
+        "trend": "similar",
+        "voiced_frames": 140
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.65,
+        "change_db": 0.06,
+        "trend": "similar",
+        "compared_to_ms": [
+          280,
+          3240
+        ],
+        "window_ms": [
+          3580,
+          4860
+        ],
+        "overlap_ms": 1280,
+        "overlap_ratio": 0.82,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 7,
+        "duration_ms": 1560,
+        "chars_per_sec": 4.49,
+        "baseline_chars_per_sec": 5.56,
+        "rate_change_pct": -19.2,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.9
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 16,
+        "usable_frames": 16,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -1.75,
+        "peak_pitch_delta_deg": 1.1,
+        "peak_gaze_down_delta": 0.428,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "一个图案，",
+      "start_ms": 5030,
+      "end_ms": 6050,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.7372,
+        "change_pct": -27.6,
+        "trend": "quieter",
+        "voiced_frames": 93
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.79,
+        "change_db": -0.14,
+        "trend": "similar",
+        "compared_to_ms": [
+          3580,
+          4860
+        ],
+        "window_ms": [
+          5120,
+          5720
+        ],
+        "overlap_ms": 600,
+        "overlap_ratio": 0.59,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 4,
+        "duration_ms": 1020,
+        "chars_per_sec": 3.92,
+        "baseline_chars_per_sec": 5.03,
+        "rate_change_pct": -22.1,
+        "rate_trend": "slower",
+        "voiced_ratio": 0.91
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 10,
+        "usable_frames": 10,
+        "ambiguous_frames": 0,
+        "coverage": 0.91,
+        "baseline_pitch_deg": -1.82,
+        "peak_pitch_delta_deg": 0.9,
+        "peak_gaze_down_delta": 0.029,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_slower"
+        ],
+        "withdrawal_dimensions": [
+          "slower"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s03",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_slower",
+            "time_range_ms": [
+              5030,
+              6050
+            ],
+            "detail": "语速放缓（3.92 字/秒，-22.1%）",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "在西服套装",
+      "start_ms": 6070,
+      "end_ms": 7456,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 1.1185,
+        "change_pct": 51.7,
+        "trend": "louder",
+        "voiced_frames": 128
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.51,
+        "change_db": 0.28,
+        "trend": "similar",
+        "compared_to_ms": [
+          5120,
+          5720
+        ],
+        "window_ms": [
+          6160,
+          7380
+        ],
+        "overlap_ms": 1220,
+        "overlap_ratio": 0.88,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 5,
+        "duration_ms": 1386,
+        "chars_per_sec": 3.61,
+        "baseline_chars_per_sec": 4.49,
+        "rate_change_pct": -19.6,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.92
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 14,
+        "usable_frames": 14,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -1.75,
+        "peak_pitch_delta_deg": 1.4,
+        "peak_gaze_down_delta": 0.416,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "衬衫领带中最少要有两个单色，",
+      "start_ms": 8576,
+      "end_ms": 11690,
+      "pause_before_ms": 1120,
+      "pause_before": {
+        "start_ms": 7456,
+        "end_ms": 8576
+      },
+      "pause_grade": "long_hesitation",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 1.1982,
+        "change_pct": 7.1,
+        "trend": "similar",
+        "voiced_frames": 286
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -14.86,
+        "change_db": 2.08,
+        "trend": "similar",
+        "compared_to_ms": [
+          8580,
+          9880
+        ],
+        "window_ms": [
+          10240,
+          11600
+        ],
+        "overlap_ms": 1360,
+        "overlap_ratio": 0.44,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 13,
+        "duration_ms": 3114,
+        "chars_per_sec": 4.17,
+        "baseline_chars_per_sec": 4.21,
+        "rate_change_pct": -1.0,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.92
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 31,
+        "usable_frames": 31,
+        "ambiguous_frames": 0,
+        "coverage": 0.97,
+        "baseline_pitch_deg": -1.78,
+        "peak_pitch_delta_deg": 3.4,
+        "peak_gaze_down_delta": 0.384,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "long_hesitation_pause"
+        ],
+        "withdrawal_dimensions": [
+          "pause"
+        ],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s05",
+            "modality": "audio",
+            "dimension": "pause",
+            "cue": "long_hesitation_pause",
+            "time_range_ms": [
+              7456,
+              8576
+            ],
+            "detail": "句前停顿 1120 ms",
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "最多一个图案。",
+      "start_ms": 11690,
+      "end_ms": 12715,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s06",
+      "loudness": {
+        "egemaps_loudness_median": 1.1976,
+        "change_pct": -0.0,
+        "trend": "similar",
+        "voiced_frames": 97
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -16.05,
+        "change_db": -1.19,
+        "trend": "similar",
+        "compared_to_ms": [
+          10240,
+          11600
+        ],
+        "window_ms": [
+          11800,
+          12720
+        ],
+        "overlap_ms": 915,
+        "overlap_ratio": 0.89,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 6,
+        "duration_ms": 1025,
+        "chars_per_sec": 5.85,
+        "baseline_chars_per_sec": 4.17,
+        "rate_change_pct": 40.3,
+        "rate_trend": "faster",
+        "voiced_ratio": 0.94
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 11,
+        "usable_frames": 11,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -2.0,
+        "peak_pitch_delta_deg": 2.8,
+        "peak_gaze_down_delta": 0.164,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_faster"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s06",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_faster",
+            "time_range_ms": [
+              11690,
+              12715
+            ],
+            "detail": "语速加快（5.85 字/秒，+40.3%）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s03",
+      "turn-0001-s05",
+      "turn-0001-s06"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s03",
+        "time_range_ms": [
+          5030,
+          6050
+        ],
+        "text": "一个图案，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s03（“一个图案，”）：语速放缓（3.92 字/秒，-22.1%）"
+      },
+      {
+        "segment_id": "turn-0001-s05",
+        "time_range_ms": [
+          8576,
+          11690
+        ],
+        "text": "衬衫领带中最少要有两个单色，",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s05（“衬衫领带中最少要有两个单色，”）：句前停顿 1120 ms"
+      },
+      {
+        "segment_id": "turn-0001-s06",
+        "time_range_ms": [
+          11690,
+          12715
+        ],
+        "text": "最多一个图案。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s06（“最多一个图案。”）：语速加快（5.85 字/秒，+40.3%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 6,
+      "clauses_with_nonverbal_cues": 3,
+      "nonverbal_coverage_ratio": 0.5,
+      "verifiable_cue_count": 3,
+      "cues_by_dimension": {
+        "pause": 1,
+        "loudness": 0,
+        "prosody": 2,
+        "vision": 0
+      }
+    }
+  }
+}

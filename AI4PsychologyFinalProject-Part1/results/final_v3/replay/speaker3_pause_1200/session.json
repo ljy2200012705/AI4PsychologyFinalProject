@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "media": "../../../../data/acceptance/media/speaker3_pause_1200.mp4",
+  "mode": "replay",
+  "timing_origin": "scheduled_media_pts_zero",
+  "turns": [
+    {
+      "turn_id": "turn-0001",
+      "ready_ms": 7658.8,
+      "endpoint_to_record_ms": 331.2,
+      "processing_ms": 330.7
+    }
+  ],
+  "video_enabled": true,
+  "audio_blocks": 397,
+  "interrupted": false,
+  "input_through_us": 7936000,
+  "stopped_at_cutoff": false,
+  "endpoint_policy": "adaptive",
+  "acoustics": "refined",
+  "vision_mode": "adaptive"
+}

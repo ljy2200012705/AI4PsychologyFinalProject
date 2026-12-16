@@ -1,0 +1,689 @@
+{
+  "schema_version": 2,
+  "turn_id": "turn-0001",
+  "media": "../../../../../data/chinese_lips/holdout/media/024_29_F_TY_037.mp4",
+  "trigger": "eof",
+  "vad_intervals_ms": [
+    [
+      100,
+      480
+    ],
+    [
+      700,
+      1820
+    ],
+    [
+      1840,
+      2020
+    ],
+    [
+      2060,
+      2080
+    ],
+    [
+      2260,
+      2720
+    ],
+    [
+      2740,
+      4140
+    ],
+    [
+      4260,
+      4440
+    ],
+    [
+      4540,
+      5440
+    ],
+    [
+      5460,
+      5900
+    ],
+    [
+      6180,
+      6360
+    ],
+    [
+      6380,
+      6700
+    ],
+    [
+      6720,
+      7420
+    ],
+    [
+      7440,
+      8000
+    ],
+    [
+      8040,
+      8620
+    ],
+    [
+      8720,
+      9200
+    ],
+    [
+      9260,
+      9480
+    ],
+    [
+      9500,
+      9940
+    ],
+    [
+      9960,
+      10160
+    ],
+    [
+      10320,
+      10340
+    ],
+    [
+      10360,
+      10500
+    ],
+    [
+      10620,
+      11000
+    ],
+    [
+      11020,
+      11220
+    ],
+    [
+      11240,
+      11260
+    ],
+    [
+      11320,
+      11960
+    ],
+    [
+      12020,
+      12960
+    ],
+    [
+      13020,
+      13100
+    ],
+    [
+      13220,
+      13800
+    ],
+    [
+      13840,
+      14420
+    ],
+    [
+      14480,
+      15240
+    ],
+    [
+      15380,
+      15720
+    ],
+    [
+      15740,
+      16280
+    ]
+  ],
+  "decision_ms": 16448,
+  "speech_end_vad_ms": 16280,
+  "endpoint": {
+    "policy": "adaptive",
+    "state": "partial",
+    "checks": [],
+    "resumed_pauses": []
+  },
+  "acoustic": {
+    "speech_source": "silero_v6_2_1",
+    "input_through_us": 16448000,
+    "speech_intervals_ms": [
+      [
+        128,
+        608
+      ],
+      [
+        704,
+        2208
+      ],
+      [
+        2272,
+        4224
+      ],
+      [
+        4256,
+        4448
+      ],
+      [
+        4544,
+        5984
+      ],
+      [
+        6176,
+        8672
+      ],
+      [
+        8736,
+        10240
+      ],
+      [
+        10304,
+        10496
+      ],
+      [
+        10624,
+        13152
+      ],
+      [
+        13216,
+        15328
+      ],
+      [
+        15392,
+        16352
+      ]
+    ],
+    "level_basis": "k_weighted_dbfs",
+    "level_windows": [
+      {
+        "start_ms": 700,
+        "end_ms": 2000,
+        "rms_dbfs": -21.72,
+        "k_weighted_dbfs": -20.13,
+        "compared_to_ms": null,
+        "change_db": null,
+        "trend": "unknown",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 2280,
+        "end_ms": 4100,
+        "rms_dbfs": -19.41,
+        "k_weighted_dbfs": -19.97,
+        "compared_to_ms": [
+          700,
+          2000
+        ],
+        "change_db": 0.17,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s02"
+        ]
+      },
+      {
+        "start_ms": 4540,
+        "end_ms": 5880,
+        "rms_dbfs": -16.54,
+        "k_weighted_dbfs": -17.82,
+        "compared_to_ms": [
+          2280,
+          4100
+        ],
+        "change_db": 2.14,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 6180,
+        "end_ms": 8460,
+        "rms_dbfs": -18.7,
+        "k_weighted_dbfs": -19.61,
+        "compared_to_ms": [
+          4540,
+          5880
+        ],
+        "change_db": -1.79,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 8720,
+        "end_ms": 10140,
+        "rms_dbfs": -19.98,
+        "k_weighted_dbfs": -21.97,
+        "compared_to_ms": [
+          6180,
+          8460
+        ],
+        "change_db": -2.36,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s03"
+        ]
+      },
+      {
+        "start_ms": 10620,
+        "end_ms": 12920,
+        "rms_dbfs": -20.13,
+        "k_weighted_dbfs": -20.26,
+        "compared_to_ms": [
+          8720,
+          10140
+        ],
+        "change_db": 1.72,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s04"
+        ]
+      },
+      {
+        "start_ms": 13220,
+        "end_ms": 16260,
+        "rms_dbfs": -19.87,
+        "k_weighted_dbfs": -20.19,
+        "compared_to_ms": [
+          10620,
+          12920
+        ],
+        "change_db": 0.06,
+        "trend": "similar",
+        "segment_ids": [
+          "turn-0001-s05"
+        ]
+      }
+    ]
+  },
+  "vision_mode": "adaptive",
+  "causal": {
+    "input_through_us": 16448000,
+    "alignment_audio_through_us": 16448000,
+    "vision_through_us": 16333334
+  },
+  "transcript_status": "ok",
+  "head_reference_pitch_deg": -10.051587160662164,
+  "clauses": [
+    {
+      "text": "从此，",
+      "start_ms": 130,
+      "end_ms": 670,
+      "pause_before_ms": null,
+      "pause_before": null,
+      "pause_grade": null,
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s01",
+      "loudness": {
+        "egemaps_loudness_median": 0.4436,
+        "change_pct": null,
+        "trend": "unknown",
+        "voiced_frames": 48
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": null,
+        "change_db": null,
+        "trend": "unknown",
+        "compared_to_ms": null,
+        "window_ms": null,
+        "overlap_ms": 0,
+        "overlap_ratio": 0.0,
+        "source": "unavailable"
+      },
+      "prosody": {
+        "char_count": 2,
+        "duration_ms": 540,
+        "chars_per_sec": 3.7,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.89
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 5,
+        "usable_frames": 5,
+        "ambiguous_frames": 0,
+        "coverage": 0.83,
+        "baseline_pitch_deg": -12.39,
+        "peak_pitch_delta_deg": -0.0,
+        "peak_gaze_down_delta": -0.101,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "我国乒乓球运动就走到了世界的前列，",
+      "start_ms": 670,
+      "end_ms": 4510,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s02",
+      "loudness": {
+        "egemaps_loudness_median": 0.5336,
+        "change_pct": 20.3,
+        "trend": "similar",
+        "voiced_frames": 364
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.97,
+        "change_db": 0.17,
+        "trend": "similar",
+        "compared_to_ms": [
+          700,
+          2000
+        ],
+        "window_ms": [
+          2280,
+          4100
+        ],
+        "overlap_ms": 1820,
+        "overlap_ratio": 0.47,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 16,
+        "duration_ms": 3840,
+        "chars_per_sec": 4.17,
+        "baseline_chars_per_sec": null,
+        "rate_change_pct": null,
+        "rate_trend": "unknown",
+        "voiced_ratio": 0.95
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 39,
+        "usable_frames": 39,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -11.12,
+        "peak_pitch_delta_deg": 2.7,
+        "peak_gaze_down_delta": 0.39,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "尤其是在一九一九六五年第二十八届世界锦标赛中，",
+      "start_ms": 4510,
+      "end_ms": 10490,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s03",
+      "loudness": {
+        "egemaps_loudness_median": 0.6,
+        "change_pct": 12.4,
+        "trend": "similar",
+        "voiced_frames": 562
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -19.61,
+        "change_db": -1.79,
+        "trend": "similar",
+        "compared_to_ms": [
+          4540,
+          5880
+        ],
+        "window_ms": [
+          6180,
+          8460
+        ],
+        "overlap_ms": 2280,
+        "overlap_ratio": 0.38,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 22,
+        "duration_ms": 5980,
+        "chars_per_sec": 3.68,
+        "baseline_chars_per_sec": 4.17,
+        "rate_change_pct": -11.8,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.94
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 59,
+        "usable_frames": 59,
+        "ambiguous_frames": 0,
+        "coverage": 0.98,
+        "baseline_pitch_deg": -9.84,
+        "peak_pitch_delta_deg": 4.1,
+        "peak_gaze_down_delta": 0.467,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "男女队共获得五项冠军，",
+      "start_ms": 10550,
+      "end_ms": 13190,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s04",
+      "loudness": {
+        "egemaps_loudness_median": 0.4425,
+        "change_pct": -26.2,
+        "trend": "quieter",
+        "voiced_frames": 253
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.26,
+        "change_db": 1.72,
+        "trend": "similar",
+        "compared_to_ms": [
+          8720,
+          10140
+        ],
+        "window_ms": [
+          10620,
+          12920
+        ],
+        "overlap_ms": 2300,
+        "overlap_ratio": 0.87,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 10,
+        "duration_ms": 2640,
+        "chars_per_sec": 3.79,
+        "baseline_chars_per_sec": 3.92,
+        "rate_change_pct": -3.3,
+        "rate_trend": "normal",
+        "voiced_ratio": 0.96
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 26,
+        "usable_frames": 26,
+        "ambiguous_frames": 0,
+        "coverage": 0.96,
+        "baseline_pitch_deg": -9.75,
+        "peak_pitch_delta_deg": 2.7,
+        "peak_gaze_down_delta": 0.325,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "neutral",
+        "evidence": []
+      }
+    },
+    {
+      "text": "创造了中国队有史以来最好的成绩。",
+      "start_ms": 13190,
+      "end_ms": 16285,
+      "pause_before_ms": 0,
+      "pause_before": null,
+      "pause_grade": "none",
+      "boundary_source": "paraformer",
+      "segment_id": "turn-0001-s05",
+      "loudness": {
+        "egemaps_loudness_median": 0.6248,
+        "change_pct": 41.2,
+        "trend": "louder",
+        "voiced_frames": 300
+      },
+      "refined_loudness": {
+        "basis": "k_weighted_dbfs",
+        "level_dbfs": -20.19,
+        "change_db": 0.06,
+        "trend": "similar",
+        "compared_to_ms": [
+          10620,
+          12920
+        ],
+        "window_ms": [
+          13220,
+          16260
+        ],
+        "overlap_ms": 3040,
+        "overlap_ratio": 0.98,
+        "source": "acoustic_level_window"
+      },
+      "prosody": {
+        "char_count": 15,
+        "duration_ms": 3095,
+        "chars_per_sec": 4.85,
+        "baseline_chars_per_sec": 3.79,
+        "rate_change_pct": 28.0,
+        "rate_trend": "faster",
+        "voiced_ratio": 0.97
+      },
+      "head": {
+        "state": "no_down_observed",
+        "cue_kind": "none",
+        "frames": 31,
+        "usable_frames": 31,
+        "ambiguous_frames": 0,
+        "coverage": 1.0,
+        "baseline_pitch_deg": -10.33,
+        "peak_pitch_delta_deg": 4.9,
+        "peak_gaze_down_delta": 0.501,
+        "down_duration_ms": 0,
+        "events": [],
+        "reason": null
+      },
+      "available": {
+        "text": true,
+        "audio": true,
+        "video": true
+      },
+      "nonverbal_summary": {
+        "salient_cues": [
+          "speech_faster"
+        ],
+        "withdrawal_dimensions": [],
+        "cooccurrence": "single_modality_cue",
+        "evidence": [
+          {
+            "segment_id": "turn-0001-s05",
+            "modality": "audio",
+            "dimension": "prosody",
+            "cue": "speech_faster",
+            "time_range_ms": [
+              13190,
+              16285
+            ],
+            "detail": "语速加快（4.85 字/秒，+28.0%）",
+            "available": true
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": {
+    "schema": "part1_to_part2_v1",
+    "turn_id": "turn-0001",
+    "endpoint_state": "partial",
+    "modality_availability": {
+      "text_ratio": 1.0,
+      "audio_ratio": 1.0,
+      "video_ratio": 1.0,
+      "unavailable_video_segments": [],
+      "unavailable_audio_segments": []
+    },
+    "salient_segments": [
+      "turn-0001-s05"
+    ],
+    "multimodal_clusters": [],
+    "observations": [
+      {
+        "segment_id": "turn-0001-s05",
+        "time_range_ms": [
+          13190,
+          16285
+        ],
+        "text": "创造了中国队有史以来最好的成绩。",
+        "cooccurrence": "single_modality_cue",
+        "summary": "turn-0001-s05（“创造了中国队有史以来最好的成绩。”）：语速加快（4.85 字/秒，+28.0%）"
+      }
+    ],
+    "information_gain": {
+      "total_clauses": 5,
+      "clauses_with_nonverbal_cues": 1,
+      "nonverbal_coverage_ratio": 0.2,
+      "verifiable_cue_count": 1,
+      "cues_by_dimension": {
+        "pause": 0,
+        "loudness": 0,
+        "prosody": 1,
+        "vision": 0
+      }
+    }
+  }
+}
