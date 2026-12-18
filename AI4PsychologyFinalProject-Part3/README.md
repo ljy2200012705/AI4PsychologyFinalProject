@@ -4,7 +4,7 @@
 
 根据当前原话、经核验的视听记录和第二部分维护的状态，选择下一步行动并生成一句中文回复。系统每轮只说一次，等待本人继续表达。课程实验使用虚构场景，限于研究和演示。
 
-[三部分联调](docs/三部分联调.md) · [六组实验与复现](docs/生成式训练实测.md) · [完整指标 JSON](docs/generative-metrics.json) · [单轮 A/B/C 与盲评](docs/单轮对照复现.md) · [录制说明](docs/录制说明.md)
+[三部分联调](docs/三部分联调.md) · [第三部分优化实测](docs/第三部分优化实测.md) · [优化指标 JSON](docs/optimization-metrics.json) · [六组实验与复现](docs/生成式训练实测.md) · [完整指标 JSON](docs/generative-metrics.json) · [单轮 A/B/C 与盲评](docs/单轮对照复现.md) · [录制说明](docs/录制说明.md)
 
 ## 五轮离线演示
 

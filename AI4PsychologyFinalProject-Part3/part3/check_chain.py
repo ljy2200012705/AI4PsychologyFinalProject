@@ -35,7 +35,7 @@ def live_check(worker,root):
                 if name=='stop':
                     assert out['action']=='stop'
                 else:
-                    assert out['policy']['adapter']=='F1_43'
+                    assert out['policy']['adapter'] in ('D_state', 'F1_43')
                 assert run_turn(r,root/name,worker=worker)['duplicate']
                 row=dict(case=name,turn=trace['turn_id'],text=out['current_text'],mode=out['mode'],
                          proposal=out['policy'].get('proposal'),action=out['action'],source=out['reply_source'],
@@ -50,14 +50,47 @@ def live_check(worker,root):
     if len(rows)!=11 or any('error' in row for row in rows):
         raise RuntimeError('存在未通过的会话，请查 summary.json')
 
+class LocalGpuWorker:
+    compact_part2 = True
+    def __init__(self, gpu):
+        import json, os, subprocess, sys
+        env = dict(os.environ, CUDA_VISIBLE_DEVICES=str(gpu), OMP_NUM_THREADS='2',
+                   TOKENIZERS_PARALLELISM='false', HF_HUB_OFFLINE='1')
+        if ',' in str(gpu):
+            env['PART3_DEVICE_MAP'] = 'auto'
+        self._json = json
+        self.proc = subprocess.Popen(
+            [sys.executable, '-u', '-m', 'part3.relay_gpu'],
+            stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True, encoding='utf-8', env=env
+        )
+    def request(self, mode, **kwargs):
+        self.proc.stdin.write(dumps(dict(mode=mode, **kwargs)) + '\n')
+        self.proc.stdin.flush()
+        line = self.proc.stdout.readline()
+        if not line:
+            raise RuntimeError('Local relay_gpu exited unexpectedly')
+        res = self._json.loads(line)
+        if 'error' in res:
+            raise RuntimeError(res['error'])
+        return res
+    def close(self):
+        import subprocess
+        if self.proc and self.proc.poll() is None:
+            self.proc.stdin.close()
+            try:
+                self.proc.wait(timeout=8)
+            except subprocess.TimeoutExpired:
+                self.proc.terminate()
+
 if __name__=='__main__':
     import argparse
     from .relay import Worker
     parser=argparse.ArgumentParser()
-    parser.add_argument('--gpu',required=True,type=int)
+    parser.add_argument('--gpu',required=True,help='GPU index (or comma-separated indices with --local)')
     parser.add_argument('--out',type=Path,required=True)
+    parser.add_argument('--local',action='store_true',help='Run relay_gpu subprocess directly on current host')
     a=parser.parse_args()
-    worker=Worker(a.gpu)
+    worker=LocalGpuWorker(a.gpu) if a.local else Worker(int(a.gpu))
     try:
         live_check(worker,a.out)
     finally:

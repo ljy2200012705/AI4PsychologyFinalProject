@@ -23,6 +23,7 @@ python -X utf8 check.py
 ## 结果与版本
 
 - [六组实验对比和复现方法](AI4PsychologyFinalProject-Part3/docs/生成式训练实测.md) 及 [机器可读指标](AI4PsychologyFinalProject-Part3/docs/generative-metrics.json)。
+- [第三部分全栈优化与低延迟联调实测](AI4PsychologyFinalProject-Part3/docs/第三部分优化实测.md) 及 [优化汇总指标 JSON](AI4PsychologyFinalProject-Part3/docs/optimization-metrics.json)。
 - 第一部分完整快照来自 [EterHF · 4da015d](https://github.com/EterHF/AI4PsychologyFinalProject-Part1/tree/4da015dc4ca9855b6bacf04ae1f51bf7720c0020)。
 - 第二部分完整快照来自 [wzh-super · 61a3168](https://github.com/wzh-super/AI4PsychologyFinalProject-Part2/tree/61a3168f5d849ae7bc0a9aabe081cde3c3987c8d)。
 - 两个快照均保留上游原文件，含原有演示素材。独立仓库中的安装说明按需参考，整合版已包含相邻依赖。第三部分新增的训练语料、权重、逐轮预测、个人配置和评审记录不进入版本控制。

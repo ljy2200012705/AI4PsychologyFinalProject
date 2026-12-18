@@ -75,7 +75,77 @@ def clean_delta(update,ctx):
         update['keep_active']=keep
     return dropped
 
+COMPACT_P2_SYS = (
+    "你负责中文助人对话的状态增量提取。阅读历史、上轮状态、本轮原话与视听线索。"
+    "动作或停顿不能单独证明情绪；本人明确说明优先。"
+    "只输出单行，严格用 | 分隔 6 项（每项不超过22字，禁止换行、禁止代码块、禁止问句）："
+    "第1项：本轮已知信息类型（fact / feeling / thought / need / denial / none）；"
+    "第2项：本人明确说出的核心内容摘要（若第1项为none填无）；"
+    "第3项：当前关注焦点（无则填无）；"
+    "第4项：一条有依据但待核实的推测（无或本人只想倾诉/商量做法时填无）；"
+    "第5项：方向模式（support / explore / verify / plan / close）；"
+    "第6项：下一步内部目标（简明陈述句）。"
+    "规则：若本人明确说只想倾诉/拒绝建议、刚刚纠正了助人者的猜测、或仅在寒暄致谢，选 support；"
+    "若本人主动请求办法或已同意商量，选 plan；若希望结束对话，选 close；"
+    "若本人提到具体困扰或矛盾但最放不下的具体卡点尚未讲清，优先选 explore（或有待核实推测时选 verify）。"
+)
+
+def compact_qwen_update(worker, ctx, stats):
+    run = upstream()
+    refs = [k for k, v in ctx['current']['evidence'].items() if v['modality'] == 'text']
+    cues = [v['detail'] for v in ctx['current']['evidence'].values() if v['modality'] != 'text']
+    prev_hyps = [h for h in ctx['previous'].get('hypotheses', []) if h.get('status') == 'active']
+    payload = {
+        '最近对话': [m for m in ctx['history'][-4:]],
+        '上轮回复': ctx.get('previous_reply'),
+        '上轮焦点': (ctx['previous'].get('focus') or {}).get('text'),
+        '上轮待核实推测': [h['text'] for h in prev_hyps],
+        '本轮原话': ''.join(ctx['current']['evidence'][r]['detail'] for r in refs),
+        '本轮视听线索': cues,
+    }
+    msgs = [{'role': 'system', 'content': COMPACT_P2_SYS}, {'role': 'user', 'content': dumps(payload)}]
+    res = worker.request('part2_compact', messages=msgs)
+    raw_line = res['text'].strip().split('\n')[0]
+    parts = [x.strip(' \t。，？?!*`"\'') for x in raw_line.replace('｜', '|').split('|')]
+    nulls = {'', '无', 'none', 'null', '暂无', '-'}
+    kind = parts[0].lower() if len(parts) > 0 else 'fact'
+    if kind not in ('fact', 'feeling', 'thought', 'need', 'denial'):
+        kind = 'fact'
+    k_text = parts[1] if len(parts) > 1 and parts[1].lower() not in nulls else ''.join(ctx['current']['evidence'][r]['detail'] for r in refs)[:36]
+    f_text = parts[2] if len(parts) > 2 and parts[2].lower() not in nulls else ''
+    h_text = parts[3] if len(parts) > 3 and parts[3].lower() not in nulls else ''
+    mode = parts[4].lower() if len(parts) > 4 else 'explore'
+    if mode not in ('support', 'explore', 'verify', 'plan', 'close'):
+        mode = 'explore'
+    g_text = parts[5] if len(parts) > 5 and parts[5].lower() not in nulls else '围绕本人本轮表达继续理解具体情况'
+    known = [{'kind': kind, 'text': k_text[:48], 'refs': [refs[-1]]}] if k_text else []
+    focus = {'text': f_text[:42], 'refs': [refs[-1]]} if f_text else None
+    hyps, keep_active, target = [], [], None
+    if mode == 'verify':
+        if h_text:
+            hyps = [{'text': h_text[:48], 'refs': [refs[-1]]}]
+            target = f"{ctx['current']['turn_id']}/hypotheses/1"
+        elif prev_hyps:
+            keep_active = [prev_hyps[0]['id']]
+            target = prev_hyps[0]['id']
+        else:
+            mode = 'explore'
+    direction = {'mode': mode, 'text': g_text[:48], 'refs': [refs[-1]]}
+    if target:
+        direction['target'] = target
+    delta = {'known': known, 'retract': [], 'focus': focus,
+             'hypotheses': hyps, 'keep_active': keep_active, 'direction': direction}
+    histories = {r: {'modality': 'text', 'detail': st} for m in ctx['history'] for r, st in m.get('segments', {}).items()}
+    run.apply_update(ctx['previous'], ctx['current'], delta, history_text=histories)
+    stats.append(dict(tokens=res['tokens'], seconds=res['seconds'], compact_slot=True))
+    return delta
+
 def qwen_update(worker,ctx,stats):
+    if getattr(worker, 'compact_part2', False):
+        try:
+            return compact_qwen_update(worker, ctx, stats)
+        except Exception:
+            pass
     run=upstream()
     refs=[k for k,v in ctx['current']['evidence'].items() if v['modality']=='text']
     instructions=("""
