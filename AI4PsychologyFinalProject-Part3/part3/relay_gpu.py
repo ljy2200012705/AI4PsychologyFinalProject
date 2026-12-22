@@ -1,4 +1,4 @@
-"""Private stdin/stdout worker on lyg. One Qwen3-8B base, D_state (or F1_43 fallback) selector + compact Part2 + Best-of-4 plain-spoken reply."""
+"""Private stdin/stdout worker. One Qwen3-8B base, D_state (or F1_43 fallback) selector + compact Part2 + Best-of-4 plain-spoken reply."""
 import json, re, sys, time
 from contextlib import redirect_stdout
 import numpy as np

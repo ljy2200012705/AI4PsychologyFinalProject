@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>提前起草实验 · 三组同步回看</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f2;font:15px/1.55 "Microsoft YaHei",sans-serif;color:#172e30}
+main{max-width:1140px;margin:auto;padding:24px 28px}h1,h2,h3,p{margin:0}h1{font-size:27px;letter-spacing:-.5px}h3{font-size:15px}
+header,nav,.row,.controls{display:flex;align-items:center;gap:12px;justify-content:space-between}
+header{margin-bottom:18px}nav{background:#e5eae4;padding:4px;border-radius:10px;gap:2px}
+button,select{cursor:pointer;color:inherit;font:inherit;border:0;background:none;border-radius:7px;padding:7px 15px}
+[aria-pressed="true"]{background:white;box-shadow:0 1px 4px #2222;color:#075e4a}
+small,.label{font-size:13px;color:#566e70}a{color:#175f56}b{font-weight:600}
+.panel{display:grid;grid-template-columns:minmax(280px,42%) 1fr;gap:24px;padding:16px;background:#fff;border:1px solid #dee5df;border-radius:16px}
+video{background:#172a2d;width:100%;height:237px;object-fit:contain;border-radius:9px;display:block}
+#quote{font-size:19px;line-height:1.6;min-height:65px;margin:5px 0 10px;max-height:95px;overflow:auto}
+#cues{margin-top:5px;color:#215c4c;font-size:14px;line-height:1.8;min-height:48px}
+#remark{border-top:1px solid #e2e5de;margin-top:12px;padding-top:9px;font-size:13px;color:#516467}
+.controls{justify-content:flex-start;gap:7px;margin:17px 0}
+#play{background:#115145;color:white;width:86px}
+#time{min-width:120px;font:15px Consolas,monospace;color:#345351}
+select,#stop,#mute,#end{font-size:14px;background:#e5eae4;padding:7px 11px}
+#seek{flex:1;min-width:80px;accent-color:#16735e;cursor:pointer}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+article{background:white;border-radius:13px;padding:16px 18px;box-shadow:0 1px 4px #15392a0b;border:1px solid #dfe6df}
+article:nth-child(1){--accent:#5f7486}article:nth-child(2){--accent:#a7631a}article:nth-child(3){--accent:#126e5a}
+article h3{color:var(--accent)}.code{font:bold 15px Consolas,sans-serif}
+.state{font-size:15px;margin:6px 0 10px;color:var(--accent)}
+.answer{min-height:58px;font-size:17px;font-weight:500;line-height:1.55}
+.meter{position:relative;height:8px;border-radius:8px;background:#e6ede8;margin-top:14px;overflow:hidden}
+.meter i{position:absolute;height:100%;display:block;background:var(--accent);border-radius:8px}
+.meter u{position:absolute;height:100%;display:block;background:#bbcec9}
+.timing{font:20px Consolas;margin:8px 0 6px;font-weight:600;letter-spacing:-.4px}
+.count{font-size:13px;color:#556b6d;line-height:1.9;padding-top:9px;border-top:1px solid #e3e8e2}
+footer{margin-top:16px;color:#516467;font-size:13px}#stage{color:#286b57}
+@media(max-width:800px){.panel,.cards{grid-template-columns:1fr}.controls,header{flex-wrap:wrap}main{padding:14px}}
+</style>
+<main>
+<header><div><small>多模态助人对话　/　停顿压力测试　/　历史实测</small><h1>同一段发言，三种接话时机</h1></div>
+<nav><button id="down">低头停顿</button><button id="flat">平视停顿</button></nav></header>
+<div class="panel">
+<video playsinline muted preload="auto" id="vid"></video>
+<div><div class="row"><div class="label">当前可用转写</div><small id="stage"></small></div>
+<p id="quote"></p><div class="label">已到达的视听观察</div><p id="cues"></p><p id="remark"></p></div></div>
+<div class="controls">
+<button id="play">播放</button><span id="time"></span><input type="range" min="0" max="27000" value="0" step="10" id="seek" aria-label="回放进度">
+<button id="stop">跳至停声</button><button id="end">查看结果</button>
+<button id="mute">开启原声</button>
+<select id="rate" aria-label="回看速度"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select>
+</div>
+<div class="cards" id="cards"></div>
+<footer>按同一播放起点对齐三次独立运行。视频结束后，计时继续到回复完整显示。浅色条为等待终稿，深色条为终稿到达后至上屏。<br>
+展示的是保存的时间记录，调节回看速度不会重新推理或改变实验结果。两段使用相同的合成对照音轨，画面原字幕与音轨无关。<span id="meta"></span></footer>
+</main>
+<script>
+const data=__REPLAY_DATA__;
+const $=id=>document.getElementById(id),v=$('vid');
+let clip,playing=false,t=0,until=0,last=0;
+const groups=['S0','S1','S2'], names=['串行处理','每 2 秒起草','语义触发'];
+function card(g,i){
+ const a=document.createElement('article');
+ a.innerHTML='<div class="row"><h3>'+names[i]+'</h3><span class="code">'+g+'</span></div><div class="meter"><u></u><i></i></div><div class="timing"></div><div class="state"></div><div class="answer"></div><div class="count"></div>';
+ $('cards').appendChild(a);
+ return a;
+}
+const cards=groups.map(card);
+function show(){
+ $('time').textContent=(t/1000).toFixed(2)+' / '+(until/1000).toFixed(2)+' s'; $('seek').value=t;
+ const base=clip.runs[0], ev=base.events.filter(x=>x.at<=t), version=ev.filter(x=>x.kind==='version').at(-1);
+ $('stage').textContent=t<3940?'正在说话':t<5740?'句中停顿 · 1.8 秒':t<8800?'继续说话':'已停声 · 8.80 秒';
+ $('quote').textContent=version?.text || '等待第一段转写…';
+ $('cues').textContent=version?.cues.slice(-4).join(' · ') || '暂无可用线索';
+ $('remark').textContent=clip.note;
+ const max=Math.max(...clip.runs.map(x=>x.score.latency_ms),1);
+ clip.runs.forEach((r,i)=>{
+   const c=cards[i], s=r.score, set=(k,val)=>c.querySelector('.'+k).textContent=val;
+   const done=s.visible_ms!=null && t>=s.visible_ms, started=t>=s.ref_clock_ms;
+   const wait=Math.max(0,Math.min(s.visible_ms||t,t)-s.ref_clock_ms);
+   const phase=Math.min(wait,Math.max(0,(s.input_ready_ms||t)-s.ref_clock_ms));
+   c.querySelector('u').style.width=100*phase/max+'%';
+   c.querySelector('i').style.left=100*phase/max+'%';
+   c.querySelector('i').style.width=100*(wait-phase)/max+'%';
+   set('timing',!started?'—':(wait/1000).toFixed(2)+' s');
+   const jobs=r.jobs.filter(x=>x.started<=t);
+   const curr=jobs.at(-1);
+   const log=r.events.filter(x=>x.at<=t);
+   const active=curr&&curr.ended>t;
+   let label=done?(s.reused?'提前启动的结果已核验':'终稿生成完成'):
+      active?(curr.trigger==='final'?'按终稿推理中':'正在提前起草'):
+      log.at(-1)?.kind==='prepared'?'已有草稿，等待终稿':
+      t>=s.input_ready_ms?'终稿已到达':i===0?'等待正式输入':'等待可用输入';
+   set('state',label);
+   set('answer',done?s.reply:(started?'等待首句显示…':'尚未回应'));
+   set('count','启动 '+jobs.length+' 次　作废 '+log.filter(x=>x.kind==='discard').length+' 版'+(done?'　请求 '+s.requests+' 次':''));
+ });
+}
+function pause(){
+ playing=false; v.pause(); $('play').textContent=t>=until?'重播':'播放';
+}
+function jump(to){
+ t=Math.min(until,Math.max(0,to));last=performance.now();
+ if(Number.isFinite(v.duration)) v.currentTime=Math.min(t/1000,v.duration);
+ if(t>=until)pause(); show();
+}
+function select(key){
+ pause();clip=data[key];t=0;
+ v.src='data:video/mp4;base64,'+clip.mp4; v.playbackRate=Number($('rate').value);
+ until=Math.ceil(Math.max(...clip.runs.map(x=>x.score.visible_ms))/100)*100+350;
+ $('seek').max=until; $('play').textContent='播放';
+ ['down','flat'].forEach(id=>$(id).setAttribute('aria-pressed',id===key));
+ $('meta').textContent='　'+clip.runs[0].score.model;
+ show();
+}
+function frame(now){
+ if(playing){
+   t=Math.min(until,t+Math.max(0,now-last)*Number($('rate').value));last=now;
+   if(!v.ended&&Math.abs(v.currentTime-t/1000)>.23&&t/1000<v.duration)v.currentTime=t/1000;
+   if(t===until)pause();show();
+ }
+ requestAnimationFrame(frame);
+}
+$('play').onclick=()=>{if(playing)return pause();if(t>=until)jump(0);
+ playing=true;last=performance.now();$('play').textContent='暂停';if(!v.ended)v.play().catch(pause)};
+$('down').onclick=()=>select('down');$('flat').onclick=()=>select('flat');
+$('rate').onchange=()=>v.playbackRate=Number($('rate').value);
+$('mute').onclick=()=>{v.muted=!v.muted;$('mute').textContent=v.muted?'开启原声':'静音'};
+$('seek').oninput=()=>{pause();jump(Number($('seek').value))};
+$('stop').onclick=()=>{pause();jump(8800)};
+$('end').onclick=()=>{pause();jump(until)};
+select('down');requestAnimationFrame(frame);
+</script>
+</html>

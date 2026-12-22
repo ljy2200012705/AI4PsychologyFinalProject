@@ -24,6 +24,7 @@ Thumbs.db
 # Local settings and credentials
 .env*
 !.env.example
+!.env.agents.example
 *.pem
 *.key
 *.p12
@@ -47,6 +48,8 @@ datasets/
 results/
 runs/
 logs/
+screenshots/
+kafka-data/
 wandb/
 models/
 checkpoints/

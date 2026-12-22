@@ -1,4 +1,4 @@
-"""Local Gradio viewer, with optional SSH inference. Default is offline."""
+"""Local Gradio viewer. SSH and OpenAI inference require explicit opt-in."""
 import os, html, json, subprocess, threading, atexit, argparse
 os.environ['GRADIO_ANALYTICS_ENABLED']='False'
 os.environ['HF_HUB_OFFLINE']='1'
@@ -91,8 +91,10 @@ def library():
             store[key]=(x,r)
     return store
 
-def build(gpu=None,chain_gpu=None):
+def build(gpu=None,chain_gpu=None,openai_worker=None):
     import gradio as gr
+    if openai_worker and (gpu is not None or chain_gpu is not None):
+        raise ValueError('请只选择一种推理方式')
     worker=Worker(gpu) if gpu is not None else None
     bank=library()
     def show(key):
@@ -124,9 +126,9 @@ def build(gpu=None,chain_gpu=None):
     with gr.Blocks(title='下一句怎么接 · 课程演示') as app:
         gr.HTML('<div id="hero"><small>人工智能与心理健康　 /　 多轮助人对话</small><h1>下一句怎么接？</h1><p>从原话和视听线索，到会谈方向与回应，再回到下一轮。仅供虚构情境教学。</p></div>')
         from .chain_ui import render_tab as chain_tab
-        chain_tab(gr,chain_gpu)
+        chain_tab(gr,chain_gpu,openai_worker)
         from .loop_ui import render_tab
-        render_tab(gr,worker)
+        render_tab(gr,openai_worker or worker)
         with gr.Tab('单轮对照'):
             if first:
                 case=gr.Dropdown(choices=list(bank),value=first,label='对话片段')
@@ -137,6 +139,8 @@ def build(gpu=None,chain_gpu=None):
             else:
                 gr.Markdown('暂未找到回放文件，请先运行评测。')
         with gr.Tab('导入第一部分'):
+            if openai_worker:
+                gr.Markdown('这里保留本地 A/B/C 对照。要用 OpenAI 处理新的 JSON，请在“三部分联调”页上传。')
             gr.Markdown('仅处理经同意的虚构发言。'+('推理通过 SSH 使用 psych-gpu，默认不发送。' if worker else '离线模式在本机解析，可回放已有结果。'))
             file=gr.File(label='Part1 · turn-*.json',file_types=['.json'],type='filepath')
             meta=gr.Textbox(label='Part2 · 可选 JSON，含 history、understanding 等字段',value='{}',lines=3)
@@ -150,11 +154,18 @@ def build(gpu=None,chain_gpu=None):
     return app
 
 if __name__=='__main__':
+    from .openai_backend import add_openai, openai_from_args
     ap=argparse.ArgumentParser()
     mode=ap.add_mutually_exclusive_group()
     mode.add_argument('--live-gpu',type=int,default=None)
     mode.add_argument('--chain-gpu',type=int,default=None)
+    add_openai(ap,mode)
     ap.add_argument('--port',type=int,default=7863)
     ap.add_argument('--open',action='store_true')
     a=ap.parse_args()
-    build(a.live_gpu,a.chain_gpu).launch(server_name='127.0.0.1',server_port=a.port,share=False,inbrowser=a.open,css=CSS,show_error=False)
+    api_worker=openai_from_args(ap,a)
+    try:
+        build(a.live_gpu,a.chain_gpu,api_worker).launch(server_name='127.0.0.1',server_port=a.port,share=False,inbrowser=a.open,css=CSS,show_error=False)
+    finally:
+        if api_worker:
+            api_worker.close()

@@ -46,6 +46,8 @@ def render(traces):
         mode=MODES.get(d.get('mode'),'本轮不更新方向')
         proposal=TITLES.get(out.get('policy',{}).get('proposal'))
         source=SOURCES.get(out.get('reply_source'),'等待中')
+        if t.get('engine')=='openai' and out.get('reply_source')=='model':
+            source='OpenAI · '+t['openai_model']
         badge=('策略模型提议 '+proposal+'　·　' if proposal else '')+source
         feedback='上轮回传　'+esc(t['previous_reply']) if t.get('previous_reply') else '本轮没有上次回复'
         refs=' / '.join(out.get('evidence_ids',[]))
@@ -68,7 +70,7 @@ def render(traces):
 
 def submit_turn(worker,sid,utterance,f,previous,allow):
     if not allow:
-        raise ValueError('需要确认本轮可发送给 psych-gpu。请仅使用虚构对话或获授权的材料。')
+        raise ValueError('请确认本轮允许发送到所选服务。请仅使用虚构对话或获授权的材料。')
     if not re.fullmatch('[0-9a-f]{32}',sid):
         raise ValueError('请新建会话')
     root=Path('private/chain')/sid
@@ -89,7 +91,7 @@ def submit_turn(worker,sid,utterance,f,previous,allow):
     return render(turns),trace,reply,'',None,False
 
 
-def render_tab(gr,gpu=None):
+def render_tab(gr,gpu=None,openai_worker=None):
     examples=bank()
     with gr.Tab('三部分联调'):
         if examples:
@@ -103,11 +105,17 @@ def render_tab(gr,gpu=None):
             with gr.Accordion('逐轮原始交接包、推理耗时和回复来源',open=False):
                 details=gr.JSON(show(first)[1])
             key.change(show,key,[panel,details],api_visibility='private')
-        if gpu is None:
-            gr.Markdown('当前为离线回放。若要导入新的 Part1 记录或手动对话，请用 python -m part3.demo --chain-gpu 卡号 启动。')
+        if gpu is None and not openai_worker:
+            gr.Markdown('当前为离线回放。可用 `python -m part3.demo --openai --open` 启用 OpenAI，或用 `--chain-gpu 卡号` 启用远程 Qwen。')
             return
-        from .relay import Worker
-        worker=Worker(gpu)
+        if openai_worker:
+            worker=openai_worker
+            destination='OpenAI API（可能产生费用）'
+            gr.Markdown(f'**OpenAI · {worker.model}**　状态更新、策略提议和回复生成使用 API。仅发送文字和结构化线索。')
+        else:
+            from .relay import Worker
+            worker=Worker(gpu)
+            destination='SSH 服务器 '+getattr(worker,'host','psych-gpu')
         with gr.Accordion('新建模型对话 · Part1 → Part2 → Part3',open=True):
             gr.Markdown('按顺序上传同一段录音的 JSON，或一直使用手工文字。两种输入之间切换时请新建会话。会话记录保存在本机 private/chain。')
             sid=gr.State(lambda: uuid4().hex)
@@ -115,7 +123,7 @@ def render_tab(gr,gpu=None):
             with gr.Row():
                 entry=gr.Textbox(label='本轮虚构发言',lines=3)
                 file=gr.File(label='或上传 Part1 的 turn-*.json（优先使用）',file_types=['.json'],type='filepath')
-            consent=gr.Checkbox(label='本轮同意将对话历史、文字与结构化线索通过 SSH 发送至 psych-gpu 推理')
+            consent=gr.Checkbox(label='本轮同意将对话历史、文字与结构化线索发送至 '+destination,value=False)
             with gr.Row():
                 run=gr.Button('处理本轮',variant='primary')
                 reset=gr.Button('另起会话')

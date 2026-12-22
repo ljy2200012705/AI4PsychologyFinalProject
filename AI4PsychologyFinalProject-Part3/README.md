@@ -6,6 +6,47 @@
 
 [三部分联调](docs/三部分联调.md) · [第三部分优化实测](docs/第三部分优化实测.md) · [优化指标 JSON](docs/optimization-metrics.json) · [六组实验与复现](docs/生成式训练实测.md) · [完整指标 JSON](docs/generative-metrics.json) · [单轮 A/B/C 与盲评](docs/单轮对照复现.md) · [录制说明](docs/录制说明.md)
 
+## 原速视频回放实验
+
+在相同增量转写、视听观察与判停时刻下，对比 S0 串行、S1 每约两秒起草、S2 语义触发。第一版只做视频回放，计时到完整首句显示。第一、二部分保持原样。
+
+仓库提供[六次 Qwen3-8B 实测与复现说明](docs/视频回放实验.md)和[汇总指标](docs/replay-metrics.json)。两段为同一音轨的压力对照，画面原字幕与实验音轨无关。正式 12 段另测。本地跑完压力测试后，打开输出目录中的 `review.html` 可离线同步回看三组过程，`index.html` 汇总结果及原始日志。
+
+## 用 OpenAI API 直接对话
+
+进入第三部分目录。在装好 [Gradio 演示环境](#打开演示界面) 的 Windows 电脑上双击 **启动OpenAI联调.cmd**，或运行下列命令。
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 -m part3.demo --openai --port 7865 --open
+```
+
+1. 第三部分启动 OpenAI 模式时优先使用 `OPENAI_API_KEY`，再读取当前用户的 Windows 凭据管理器。没有配置时才会在终端提示临时输入。要长期保存或替换，双击 **更新OpenAI密钥.cmd**，隐藏输入后重启演示。不要把密钥填入发言框、命令行参数或项目文件。
+2. 打开 [本机页面](http://127.0.0.1:7865) 的“三部分联调”。输入虚构发言或按顺序上传同一段录音的 Part1 JSON。确认本轮允许发送后点“处理本轮”。
+3. 查看第二部分方向、第三部分提议、最终动作和回复来源。下轮会回传上次实际发出的回复，可先编辑，清空表示未发出。
+
+文字和 JSON 模式无需 SSH、GPU、PyTorch 或 LoRA 权重。默认模型为 `gpt-5.4-mini`。API 会接收历史对话、当前原话及结构化标注，可能计费。本地会话保存在 `private/chain/`。按 Ctrl+C 退出。
+
+只用命令行可以跳过 Gradio 安装。从第三部分目录运行以下任意一条即可。第二条用公开样例测试一轮。
+
+```powershell
+python -X utf8 -m part3.pipeline --openai --demo --session private/openai-demo
+python -X utf8 -m part3.pipeline --openai --input ../AI4PsychologyFinalProject-Part1/results/final_v3/replay/speaker1_quieter/turn-0001.json --session private/openai-single
+```
+
+`--openai` 负责第二部分状态增量、第三部分动作提议与自然语言生成。旧选项 `--api` 只影响第二部分。两者不能同时使用。切换模型时请另建会话。详见[后端选择与费用说明](docs/三部分联调.md#openai-api)。
+
+### 管理本机凭据
+
+在第三部分目录执行以下命令。只管理当前 Windows 用户在这台电脑上的 `AI4PsychologyFinalProject-Part3/OpenAI` 凭据。整合版和独立版共用该凭据。普通启动时临时输入的值不会自动保存。
+
+```powershell
+python -I -B -X utf8 part3/openai_key.py status
+python -I -B -X utf8 part3/openai_key.py save
+python -I -B -X utf8 part3/openai_key.py remove
+```
+
+`status` 仅显示有无凭据。`save` 隐藏输入并覆盖本机旧值。`remove` 只清除本机记录，已启动的进程仍需关闭。要吊销旧密钥，请在 [OpenAI 项目密钥页面](https://platform.openai.com/api-keys) 操作。
+
 ## 五轮离线演示
 
 在 VS Code 打开根目录的 `Part3.code-workspace`，或进入 `AI4PsychologyFinalProject-Part3`。以下命令均从此目录执行，推荐 Python 3.11。整合版已包含两个上游快照。
@@ -46,7 +87,11 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -X utf8 -m part3.demo --open
 ```
 
-本机地址为 `http://127.0.0.1:7863`。新克隆可以先使用手工快照和虚构示例。历史回放需要本地 `results/`。按 Ctrl+C 退出。新输入的模型模式需要单独配置远端 SSH、运行环境和适配器，细节见[联调说明](docs/三部分联调.md)。在本机 SSH 配置中将 `psych-gpu` 指向你有权限使用的训练机。示例中的卡号需按可用资源选择。
+默认离线地址为 `http://127.0.0.1:7863`。新克隆可以先使用手工快照和虚构示例。历史回放需要本地 `results/`。按 Ctrl+C 退出。
+
+### 使用 SSH 上的 Qwen
+
+此模式需要单独配置 SSH、运行环境和适配器，细节见[联调说明](docs/三部分联调.md)。按实际环境设置服务器别名和卡号。
 
 ```powershell
 ssh psych-gpu nvidia-smi
@@ -65,13 +110,14 @@ python -X utf8 -m part3.pipeline --input ../AI4PsychologyFinalProject-Part1/resu
 
 F 在 13 个模拟场景回报升高、7 个下降、60 个持平。首轮动作准确率未提高，MESC 全集仍低于纯文本提示组的 0.3517。两种模型都可能在用户已经明确请求建议后重复询问意愿。14B 模型的匿名比较不能替代组员盲评。12 段自录尚未作为正式盲评结果计入。
 
-在线模型入口沿用 **四动作策略适配器 F1_43 加控制器**。本轮 E、F 直接生成动作和回复，保留为离线对照。`part3.gen_use` 可对同一批已保存的三部分交接记录比较两套生成式权重，不改变会话历史。早期文档中的 E1、E2 等编号只在各自的策略实验内有效。
+Qwen 联调入口使用四动作策略适配器和控制器。OpenAI 后端独立调用 API，没有加载本项目的 LoRA 权重。E、F 直接生成动作和回复，保留为离线对照。`part3.gen_use` 可对同一批已保存的三部分交接记录比较两套生成式权重，不改变会话历史。早期文档中的 E1、E2 等编号只在各自的策略实验内有效。
 
 ## 代码导航
 
 | 入口 | 作用 |
 | --- | --- |
 | [pipeline.py](part3/pipeline.py)、[official.py](part3/official.py) | 第一、二部分正式交接、证据核验与跨轮控制 |
+| [openai_backend.py](part3/openai_backend.py) | OpenAI API 请求、动作枚举校验及错误处理 |
 | [demo.py](part3/demo.py)、[video.py](part3/video.py) | 本地 Gradio 与视频接入 |
 | [gen_pairs.py](part3/gen_pairs.py)、[gen_dataset.py](part3/gen_dataset.py) | 公开训练集配对、中文改写及按主题拆分 |
 | [gen_train.py](part3/gen_train.py)、[gen_grpo.py](part3/gen_grpo.py) | 整句监督训练与多轮采样、反向传播 |

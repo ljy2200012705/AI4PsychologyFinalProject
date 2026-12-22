@@ -1,0 +1,86 @@
+[
+  {
+    "id": "cn-01",
+    "video": "cn-01.mp4",
+    "prior": "她在外地住院，我这几天总是睡不好。",
+    "stop_ms": null,
+    "authorized": false
+  },
+  {
+    "id": "cn-02",
+    "video": "cn-02.mp4",
+    "prior": "妈妈住院两周了，我在外地上学。",
+    "stop_ms": null,
+    "authorized": false
+  },
+  {
+    "id": "cn-03",
+    "video": "cn-03.mp4",
+    "prior": "我和舍友因为熄灯时间吵了一架。",
+    "stop_ms": null,
+    "authorized": false
+  },
+  {
+    "id": "cn-04",
+    "video": "cn-04.mp4",
+    "prior": "课题又被退回来，大家都在催我。",
+    "stop_ms": null,
+    "authorized": false
+  },
+  {
+    "id": "cn-05",
+    "video": "cn-05.mp4",
+    "prior": "我拿到了那个实习机会。",
+    "stop_ms": null,
+    "authorized": false
+  },
+  {
+    "id": "cn-06",
+    "video": "cn-06.mp4",
+    "prior": "明天要做课程展示，我还没有准备好。",
+    "stop_ms": null,
+    "authorized": false
+  },
+  {
+    "id": "cn-07",
+    "video": "cn-07.mp4",
+    "prior": "我换了个校区，身边都是陌生人。",
+    "stop_ms": null,
+    "authorized": false
+  },
+  {
+    "id": "cn-08",
+    "video": "cn-08.mp4",
+    "prior": "实习的时候，带我的学姐说我进步挺大。",
+    "stop_ms": null,
+    "authorized": false
+  },
+  {
+    "id": "cn-09",
+    "video": "cn-09.mp4",
+    "prior": "我想找导师谈谈最近的进度。",
+    "stop_ms": null,
+    "authorized": false
+  },
+  {
+    "id": "cn-10",
+    "video": "cn-10.mp4",
+    "prior": "我一直在为这次比赛练习。",
+    "stop_ms": null,
+    "authorized": false
+  },
+  {
+    "id": "cn-11",
+    "video": "cn-11.mp4",
+    "prior": "上周我搬出了宿舍，终于有自己的空间了。",
+    "stop_ms": null,
+    "authorized": false
+  },
+  {
+    "id": "cn-12",
+    "video": "cn-12.mp4",
+    "prior": "我答应了两个小组的任务，时间撞了。",
+    "stop_ms": null,
+    "authorized": false
+  }
+]

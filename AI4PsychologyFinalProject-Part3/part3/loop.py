@@ -203,15 +203,22 @@ if __name__=='__main__':
     ap.add_argument('--part1',required=True)
     ap.add_argument('--part2',required=True)
     ap.add_argument('--out',required=True)
-    ap.add_argument('--live-gpu',type=int)
+    from .openai_backend import add_openai,openai_from_args
+    mode=ap.add_mutually_exclusive_group()
+    mode.add_argument('--live-gpu',type=int)
+    add_openai(ap,mode)
     args=ap.parse_args()
     meta=read(args.part2)
     x=from_part1(read(args.part1),meta)
-    backend=None
+    backend=openai_from_args(ap,args)
     if args.live_gpu is not None:
         from .demo import Worker
         backend=Worker(args.live_gpu)
-    st,result=respond(read(args.state) if Path(args.state).exists() else {},x,meta,backend)
+    try:
+        st,result=respond(read(args.state) if Path(args.state).exists() else {},x,meta,backend)
+    finally:
+        if backend:
+            backend.close()
     save(args.state,st)
     save(args.out,result)
     print(dumps(result))

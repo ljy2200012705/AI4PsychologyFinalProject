@@ -1,16 +1,31 @@
 """One private SSH connection for a Part2 model callback and Part3 decisions."""
 import atexit
 import json
+import os
+from pathlib import Path
+import re
 import subprocess
 import threading
 from .common import dumps
 
+
+def ssh_host():
+    """Use the local alias for the integrated Qwen worker and replay collector."""
+    setting = Path(__file__).resolve().parents[1] / 'private' / 'ssh_host.txt'
+    host = os.getenv('PART3_SSH_HOST') or (
+        setting.read_text(encoding='utf-8-sig').strip() if setting.is_file() else 'psych-gpu'
+    )
+    if not re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9_.-]*', host):
+        raise ValueError('请指定有效的 SSH 主机别名')
+    return host
+
+
 class Worker:
     compact_part2 = True
 
-    def __init__(self, gpu, host='lyg'):
+    def __init__(self, gpu, host=None):
         self.gpu = int(gpu)
-        self.host = host
+        self.host = host or ssh_host()
         self.lock = threading.RLock()
         self.proc = None
         atexit.register(self.close)

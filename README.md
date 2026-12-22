@@ -22,6 +22,7 @@ python -X utf8 check.py
 
 ## 结果与版本
 
+- [第三部分 OpenAI 接入与本地密钥配置](AI4PsychologyFinalProject-Part3/README.md)以及[原速视频回放实验](AI4PsychologyFinalProject-Part3/docs/视频回放实验.md)和[汇总指标](AI4PsychologyFinalProject-Part3/docs/replay-metrics.json)。
 - [六组实验对比和复现方法](AI4PsychologyFinalProject-Part3/docs/生成式训练实测.md) 及 [机器可读指标](AI4PsychologyFinalProject-Part3/docs/generative-metrics.json)。
 - [第三部分全栈优化与低延迟联调实测](AI4PsychologyFinalProject-Part3/docs/第三部分优化实测.md) 及 [优化汇总指标 JSON](AI4PsychologyFinalProject-Part3/docs/optimization-metrics.json)。
 - 第一部分完整快照来自 [EterHF · 4da015d](https://github.com/EterHF/AI4PsychologyFinalProject-Part1/tree/4da015dc4ca9855b6bacf04ae1f51bf7720c0020)。

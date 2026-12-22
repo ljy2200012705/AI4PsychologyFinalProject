@@ -38,7 +38,9 @@ def render_tab(gr,worker):
             detail=gr.JSON(show(names[0])[1])
         case.change(show,case,[view,detail])
     with gr.Tab('手工快照演练'):
-        gr.Markdown('这里使用早期的 understanding 模拟输入。正式链路请打开“三部分联调”。'+(' 启用推理后将通过 SSH 发送当前会话文字与结构化信息。' if worker else ' 当前使用本地规则模板，可离线检查状态变化。'))
+        cloud=getattr(worker,'engine',None)=='openai'
+        destination='OpenAI API（可能产生费用）' if cloud else 'SSH 服务器 psych-gpu'
+        gr.Markdown('这里使用早期的 understanding 模拟输入。正式链路请打开“三部分联调”。'+(' 勾选后本轮使用'+destination+'，未勾选时使用本地规则模板。' if worker else ' 当前使用本地规则模板，可离线检查状态变化。'))
         state=gr.State({})
         turns=gr.State([])
         with gr.Row():
@@ -46,7 +48,7 @@ def render_tab(gr,worker):
                 text=gr.Textbox(label='求助者发言',lines=3,value='妈妈住院两周了，我总觉得我该在医院。')
                 file=gr.File(label='或选择 Part1 轮次文件（优先）',type='filepath',file_types=['.json'])
                 meta=gr.Textbox(label='第二部分 · 本轮快照',lines=5,value='{"focus":"我该在医院","uncertain_points":["最放不下的是哪件事"]}')
-                consent=gr.Checkbox(label='允许通过 psych-gpu 使用本会话文字和结构化信息',visible=bool(worker))
+                consent=gr.Checkbox(label='本轮允许将本会话文字和结构化信息发送至 '+destination,value=False,visible=bool(worker))
                 with gr.Row():
                     go=gr.Button('处理本轮',variant='primary')
                     reset=gr.Button('新会话')

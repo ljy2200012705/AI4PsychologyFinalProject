@@ -42,11 +42,14 @@ def process(root,backend=None):
 if __name__=='__main__':
     ap=argparse.ArgumentParser()
     ap.add_argument('inbox',type=Path)
-    ap.add_argument('--live-gpu',type=int)
+    from .openai_backend import add_openai,openai_from_args
+    mode=ap.add_mutually_exclusive_group()
+    mode.add_argument('--live-gpu',type=int)
+    add_openai(ap,mode)
     ap.add_argument('--once',action='store_true')
     args=ap.parse_args()
     args.inbox.mkdir(parents=True,exist_ok=True)
-    backend=None
+    backend=openai_from_args(ap,args)
     if args.live_gpu is not None:
         from .demo import Worker
         backend=Worker(args.live_gpu)

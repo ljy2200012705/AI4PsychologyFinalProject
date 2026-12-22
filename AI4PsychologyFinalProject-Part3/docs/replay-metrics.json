@@ -1,0 +1,63 @@
+{
+  "formal": false,
+  "groups": {
+    "S0": {
+      "total": 2,
+      "valid": 2,
+      "p50_ms": 16860.7,
+      "p90_ms": 17823.2,
+      "quicker": 0,
+      "paired": 2,
+      "early_cut": 1,
+      "early": 0,
+      "stale": 0,
+      "missing": 0,
+      "reused": 0,
+      "within_2s": 0,
+      "requests": 6,
+      "discarded": 0,
+      "api_usd": 0,
+      "passed": null
+    },
+    "S1": {
+      "total": 2,
+      "valid": 2,
+      "p50_ms": 16329.8,
+      "p90_ms": 17536.8,
+      "quicker": 2,
+      "paired": 2,
+      "early_cut": 1,
+      "early": 0,
+      "stale": 0,
+      "missing": 0,
+      "reused": 1,
+      "within_2s": 0,
+      "requests": 21,
+      "discarded": 13,
+      "api_usd": 0,
+      "passed": null
+    },
+    "S2": {
+      "total": 2,
+      "valid": 2,
+      "p50_ms": 16392.8,
+      "p90_ms": 18620.6,
+      "quicker": 1,
+      "paired": 2,
+      "early_cut": 1,
+      "early": 0,
+      "stale": 0,
+      "missing": 0,
+      "reused": 1,
+      "within_2s": 0,
+      "requests": 24,
+      "discarded": 13,
+      "api_usd": 0,
+      "passed": null
+    }
+  },
+  "clips": [
+    "exact1800_head_down",
+    "exact1800_neutral"
+  ]
+}

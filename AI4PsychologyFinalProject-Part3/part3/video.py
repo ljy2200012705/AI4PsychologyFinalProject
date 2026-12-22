@@ -90,9 +90,12 @@ def main():
     parser=argparse.ArgumentParser(description='将指定 MP4 经 SSH 交给 psych-gpu 执行第一部分，再运行第二、三部分')
     parser.add_argument('--input',type=Path,required=True)
     parser.add_argument('--session',type=Path,required=True)
-    parser.add_argument('--gpu',type=int,required=True)
+    from .openai_backend import add_openai,openai_from_args
+    backend=parser.add_mutually_exclusive_group(required=True)
+    backend.add_argument('--gpu',type=int)
+    add_openai(parser,backend)
     args=parser.parse_args()
-    worker=Worker(args.gpu)
+    worker=openai_from_args(parser,args) or Worker(args.gpu)
     try:
         process_video(args.input,args.session,worker)
     finally:
