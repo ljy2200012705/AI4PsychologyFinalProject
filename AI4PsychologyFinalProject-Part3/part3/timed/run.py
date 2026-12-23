@@ -11,7 +11,7 @@ import time
 from pathlib import Path
 
 from ..common import read, save
-from ..openai_backend import openai_from_args, add_openai
+from ..openai_backend import openai_from_args, add_openai, add_part3_openai, Part3OpenAI
 from ..pipeline import text_record, upstream
 from .capture import SAMPLES
 from .engine import Trial, GROUPS
@@ -99,9 +99,10 @@ def score(engine, stream, result, clock, stop, rates=None):
     latency = round(clock['after'] - ref, 1) if displayed else None
     calls = [call for job in engine.jobs for call in job['calls']]
     cost = 0 if isinstance(engine.worker, ReplayWorker) else None
-    if rates and all(c.get('input_tokens') is not None and c.get('tokens') is not None for c in calls):
+    billed = [c for c in calls if c['kind'] in ('policy','reply')] if isinstance(engine.worker,Part3OpenAI) else calls
+    if rates and all(c.get('input_tokens') is not None and c.get('tokens') is not None for c in billed):
         cost = round(sum((c['input_tokens']-c.get('cached_tokens',0))*rates[0]+c.get('cached_tokens',0)*rates[1]
-                         + c['tokens']*rates[2] for c in calls)/1e6, 7)
+                         + c['tokens']*rates[2] for c in billed)/1e6, 7)
     ready = [e for e in engine.log if e['kind']=='verified_input']
     first = next((e for e in stream if e.kind == 'final'), None)
     return dict(group=engine.group, model=engine.worker.model, valid=valid, error=engine.failure,
@@ -125,9 +126,12 @@ def run_one(browser, worker, group, video, stream, prior, name, stop, out, args)
         with ThreadPoolExecutor(max_workers=1) as pool:
             trial = Trial(group, worker, pool, prior)
             title = {'exact1800_head_down': '停顿对照 · 低头', 'exact1800_neutral': '停顿对照 · 平视'}.get(name, name)
+            if getattr(args, 'synced', None):
+                from .showcase import CASES
+                title = next(label for key,label,_ in CASES if key==name)
             result, clock = play(page, video, stream, trial, args.timeout, title)
         row = score(trial, stream, result, clock, stop, args.usd_per_million)
-        row.update(clip=name, kind='stress' if args.stress else 'recording')
+        row.update(clip=name, kind='synced' if getattr(args, 'synced', None) else ('stress' if args.stress else 'recording'))
         note = f"{row['latency_ms']/1000:.3f} s" if row['valid'] else '未通过'
         page.evaluate('o=>update(o)', dict(latency=note))
         page.screenshot(path=str(out / f'{name}-{group}.png'))
@@ -139,7 +143,30 @@ def run_one(browser, worker, group, video, stream, prior, name, stop, out, args)
         page.close()
 
 
+def original_cases(root, inputs):
+    """Use the original recording's last Silero interval only for offline scoring."""
+    from .showcase import CASES
+    cases = []
+    for key, _, _ in CASES:
+        source = root/'inputs'/(key+'.json')
+        initial, replay = read(source), read(inputs/source.name)
+        if (replay.get('tail_ms') != 3000 or replay.get('prefix_trace_sha256') != sha256(source.read_bytes()).hexdigest()
+                or replay['sha256'] != initial['sha256'] or replay['levels'] != initial['levels']
+                or replay['duration_ms'] != initial['duration_ms']
+                or replay['passes'][:-1] != [x for x in initial['passes'] if x['cut_ms'] is not None]):
+            raise ValueError(key+' 原片或增量依据已变更')
+        full, = [x for x in initial['passes'] if x['cut_ms'] is None]
+        acoustic = full['records'][-1]['record']['acoustic']
+        if not acoustic['speech_source'].startswith('silero'):
+            raise ValueError(key+' 无法估计最后发声时间')
+        stop = min(initial['duration_ms'], acoustic['speech_intervals_ms'][-1][-1])
+        cases.append((key,root/'media'/(key+'.mp4'),stop,''))
+    return cases
+
+
 def samples(args):
+    if getattr(args, 'synced', None):
+        return original_cases(args.synced, args.inputs)
     if args.stress:
         # Reference for this pair only, estimated from the last 20ms voiced PCM
         # frame. It is not passed to the input scheduler or to any model.
@@ -165,24 +192,29 @@ def main():
     g = p.add_mutually_exclusive_group(required=True)
     g.add_argument('--stress', action='store_true')
     g.add_argument('--manifest', type=Path)
+    g.add_argument('--synced', type=Path, help='五段原片目录，使用原始末次语音区间计分，片尾模拟静默')
     h = p.add_mutually_exclusive_group(required=True)
     h.add_argument('--gpu', type=int)
     add_openai(p, h)
-    p.add_argument('--inputs', type=Path, default=Path('private/timed/inputs'))
+    add_part3_openai(p)
+    p.add_argument('--inputs', type=Path)
     p.add_argument('--out', type=Path, default=Path('private/timed') / datetime.now().strftime('run-%Y%m%d-%H%M%S'))
     p.add_argument('--timeout', type=int, default=150, help='每轮在视频时长外的等待秒数')
     p.add_argument('--show', action='store_true', help='让浏览器显示回放过程')
     p.add_argument('--browser', default='msedge' if sys.platform == 'win32' else 'chromium')
     p.add_argument('--usd-per-million', nargs=3, type=float, help='每百万普通输入、缓存输入、输出的美元单价')
     args = p.parse_args()
-    if args.usd_per_million and not args.openai:
+    if not args.inputs:
+        args.inputs = args.synced/'stream' if args.synced else Path('private/timed/inputs')
+    if args.usd_per_million and not (args.openai or args.part3_openai):
         p.error('单价仅供 OpenAI 估算使用')
     from playwright.sync_api import sync_playwright
     cases = []
     for name,video,stop,prior in samples(args):
         path = args.inputs / (video.stem+'.json')
         obj = read(path)
-        if sha256(video.read_bytes()).hexdigest()!=obj['sha256'] or not 0 < stop < obj['duration_ms']:
+        if (sha256(video.read_bytes()).hexdigest()!=obj['sha256'] or not 0 < stop <= obj['duration_ms']
+                or (stop == obj['duration_ms'] and not args.synced)):
             raise ValueError('视频与采集记录不一致，或标注时间无效')
         stream = events(obj)
         if not stream:
@@ -190,7 +222,8 @@ def main():
         cases.append((name, video, stop, prior, stream, obj['sha256'], sha256(path.read_bytes()).hexdigest()))
     if len({case[-2] for case in cases}) != len(cases):
         p.error('同一视频不可重复计入配对实验')
-    worker = openai_from_args(p,args) or ReplayWorker(args.gpu)
+    api = openai_from_args(p,args)
+    worker = Part3OpenAI(ReplayWorker(args.gpu),api) if args.part3_openai else (api or ReplayWorker(args.gpu))
     args.out.mkdir(exist_ok=False, parents=True)
     print('结果目录',args.out, '预热', worker.model, flush=True)
     rows = []
@@ -202,6 +235,16 @@ def main():
                 config = dict(model=worker.model, gpu=args.gpu, browser=browser.version, headless=not args.show,
                               replay_speed=1, price=args.usd_per_million, warmup=warmup(worker),
                               clips={n:dict(video_sha256=v,trace_sha256=t) for n,_,_,_,_,v,t in cases})
+                if args.synced:
+                    config.update(protocol='synced', tail_ms=3000, stop_reference='original_silero_last_end_capped_at_duration',
+                                  stop_ms={n:s for n,_,s,*_ in cases}, seed=None if api else 42)
+                    for name, video, *_ in cases:
+                        cfg = config['clips'][name]
+                        cfg['media_path'] = str(video.resolve().relative_to(args.synced.resolve()))
+                        cfg['source_sha256'] = sha256((args.synced/'inputs'/(name+'.json')).read_bytes()).hexdigest()
+                if args.part3_openai:
+                    config.update(engine='qwen_openai', part2_model='Qwen3-8B',part3_model=worker.model,
+                                  persistent_http=api._client is not None)
                 save(args.out/'config.json',config)
                 for i,(name,video,stop,prior,stream,_,_) in enumerate(cases):
                     k = i % 3

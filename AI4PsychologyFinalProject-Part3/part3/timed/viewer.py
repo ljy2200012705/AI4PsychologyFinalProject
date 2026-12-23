@@ -38,18 +38,70 @@ def replay_file(folder, cfg):
     return True
 
 
+def synced_file(folder, cfg):
+    """The five fixed CH-SIMS sources only. Never follow a media path from a log."""
+    from .showcase import CASES
+    if cfg.get('protocol') != 'synced' or set(cfg['clips']) != {k for k,_,_ in CASES}:
+        return False
+    items = []
+    for key,title,note in CASES:
+        path = folder.parent / 'media' / (key+'.mp4')
+        if not path.is_file():
+            return False
+        raw = path.read_bytes()
+        if sha256(raw).hexdigest() != cfg['clips'][key]['video_sha256']:
+            raise ValueError('回放原片与实验视频不符')
+        runs = []
+        for g in TITLES:
+            trial = read(folder / f'{key}-{g}.json')
+            if trial['score']['group'] != g or trial['score']['clip'] != key:
+                raise ValueError('片段或方案标识不一致')
+            runs.append({k:trial[k] for k in ('score','events','jobs','published','sources')})
+        items.append(dict(id=key,title=title,note=note,mp4=b64encode(raw).decode('ascii'),runs=runs))
+    template = Path(__file__).with_name('synced_review.html').read_text(encoding='utf8')
+    convo = feedback_path(cfg)
+    link = (f'<a href="../{convo}/index.html">五轮对话回传 ↗</a>　'
+            if convo and (folder.parent/convo/'index.html').is_file() else '')
+    if cfg.get('engine')=='qwen_openai' and (folder/'compare.html').is_file():
+        link = '<a href="compare.html">与 Qwen 对比 ↗</a>　'+link
+    if folder.name=='experiment' and (folder.parent/'astra/review.html').is_file():
+        link = '<a href="../astra/review.html">切换到 Astra ↗</a>　'+link
+    model = ('第二部分 Qwen3-8B　/　第三部分 '+esc(cfg['model']) if cfg.get('engine')=='qwen_openai'
+             else esc(cfg['model']))
+    template = template.replace('__FEEDBACK_LINK__',link).replace('__BACKEND__',model)
+    safe = dumps(items).replace('<', r'\u003c')
+    (folder/'review.html').write_text(template.replace('__REPLAY_DATA__',safe),encoding='utf8')
+    return True
+
+
+def feedback_path(cfg):
+    if cfg.get('engine') == 'qwen_openai':
+        return 'astra-conversation' if cfg['model']=='gpt-6.3-astra' else None
+    return 'conversation' if cfg['model']=='Qwen3-8B' else None
+
+
 def write_html(folder, rows, summary):
     cfg = read(folder/'config.json')
     model = esc(cfg['model'])
     adapter = next((c.get('adapter') for c in cfg['warmup'] if c.get('adapter')), None)
     if adapter:
         model += ' · ' + esc(adapter)
+    if cfg.get('engine')=='qwen_openai':
+        model = '第二部分 Qwen3-8B　/　第三部分 '+model
     max_ms = max([1] + [r['latency_ms'] for r in rows if r['valid']])
     n = len(summary['clips'])
     stress = rows[0]['kind'] == 'stress'
     title = '停顿压力测试' if stress else ('正式配对实验' if summary['formal'] else '自录片段试跑')
     subtitle = ('同一音轨，两个画面条件。停声参照取音轨最后一个达到 −50 dBFS 的 20 毫秒帧末尾（8.80 秒）。'
                 '这两段只验证管线，不能代替 12 段正式样本。' if stress else '停声参照使用每段单独标注的最后发声时刻。')
+    synced = rows[0]['kind'] == 'synced'
+    names = dict(CLIP)
+    if synced:
+        from .showcase import CASES
+        title = 'CH-SIMS 原声片段联调'
+        names.update({key:label for key,label,_ in CASES})
+        subtitle = ('停声取原片最后一段 Silero 语音的末端，最多取片长。片尾另向感知程序输入 3 秒模拟静默，'
+                    '由第一部分自动判停。五段分别独立处理，仅作联调。')
     parts = [f"""<!doctype html><html lang="zh-CN"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>提前推理实验 · {title}</title>
@@ -69,13 +121,32 @@ summary{{cursor:pointer;color:#285c50}}a{{color:#156750}}.leg{{display:inline-bl
 @media(max-width:680px){{main{{padding:20px 10px}}article{{padding:14px}}.line{{grid-template-columns:76px 1fr 60px 72px;gap:5px;font-size:12px}}h1{{font-size:25px}}}}
 </style><main><header><span>多模态助人对话　/　{title}</span><span>{model}</span></header>
 <h1>提前起草，能让首句更快出现吗？</h1>
-<p>原速回放 · {n} 段视频 · {len(rows)} 次运行　{subtitle}</p>
-<h2>从停声到首句显示</h2>
+<p>原速回放 · {n} 段视频 · {len(rows)} 次运行　{subtitle}</p>""",
+"""<h2>从停声到首句显示</h2>
 <p><i class="leg"></i>等待终稿可用 <b class="leg"></b>终稿就绪至首句显示　右侧为总耗时及相对 S0 节省的秒数。负数表示更慢。</p>"""]
     if stress and all(r['valid'] for r in rows) and replay_file(folder, cfg):
         parts.insert(1, '<p><a href="review.html">▶ 打开三组同步视频回放</a></p>')
+    if synced and synced_file(folder,cfg):
+        parts.insert(1,'<p><a href="review.html">▶ 打开原声视频，回看感知、理解与接话</a></p>')
+        convo = feedback_path(cfg)
+        if convo and (folder.parent/convo/'index.html').is_file():
+            parts.insert(2,f'<p><a href="../{convo}/index.html">查看独立五轮对话的四次回传</a></p>')
+        if cfg.get('engine')=='qwen_openai' and (folder/'compare.html').is_file():
+            parts.insert(2,'<p><a href="compare.html">对比两次实测的回复与分段耗时</a></p>')
+        baseline = [read(folder/(r['clip']+'-S0.json')) for r in rows if r['group']=='S0' and r['valid']]
+        if baseline:
+            from statistics import median
+            early = sum(any(e['kind']=='version' and e['at']<t['score']['ref_clock_ms']
+                            for e in t['events']) for t in baseline)
+            waited = median(t['score']['input_ready_ms']-t['score']['ref_clock_ms'] for t in baseline)
+            n_reuse = sum(r['reused'] for r in rows if r['group']!='S0')
+            n_model = sum(r['origin']=='model' for r in rows)
+            n_template = sum(r['origin']=='template' for r in rows)
+            parts.insert(-1,f'<article><h3>原话什么时候可用？</h3><p>串行组有 {early}/{len(baseline)} 段在停声前收到过转写。'
+                            f'停声后等到终稿的中位时间为 {seconds(waited)} 秒。两种提前起草方案共复用 {n_reuse} 次。'
+                            f'全部运行中，{n_model} 条回复由模型生成，{n_template} 条来自模板。时序有效只表示上屏符合要求，仍须核对理解与回复内容。</p></article>')
     for clip in summary['clips']:
-        parts.append(f'<article><h3>{esc(CLIP.get(clip,clip))}</h3>')
+        parts.append(f'<article><h3>{esc(names.get(clip,clip))}</h3>')
         details = []
         for r in sorted((x for x in rows if x['clip']==clip), key=lambda x:x['group']):
             g = r['group']

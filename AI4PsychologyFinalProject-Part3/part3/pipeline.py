@@ -184,9 +184,10 @@ focus 只能是 null 或仅有 text、refs 两个键的对象。hypotheses 中�
 
 def run_turn(record,session,*,engine=None,worker=None,model=None,previous_reply=...):
     """Override previous_reply with edited text or None for an unsent reply."""
-    uses_openai = getattr(worker, 'engine', None) == 'openai'
-    engine = engine or ('openai' if uses_openai else 'qwen')
-    if uses_openai != (engine == 'openai'):
+    backend = getattr(worker, 'engine', None)
+    uses_openai = backend in ('openai', 'qwen_openai')
+    engine = engine or (backend if uses_openai else 'qwen')
+    if (uses_openai and engine != backend) or (not uses_openai and engine in ('openai', 'qwen_openai')):
         raise ValueError('OpenAI 引擎和推理后端不匹配')
     with _LOCK:
         return _turn(record,Path(session),engine,worker,model,previous_reply)
@@ -206,15 +207,17 @@ def _turn(record,root,engine,worker,model,previous):
     archive=root/'turns'/f'{tid}.json'
     if raw['endpoint'] not in ('partial','manual','fixed_silence_end','predicted_end','uncertain_timeout'):
         raise ValueError('未识别的 Part1 结束状态')
-    api_model = worker.model if engine == 'openai' else None
+    api_model = worker.model if engine in ('openai', 'qwen_openai') else None
     gpu_mode = bool(worker) and engine != 'openai'
     if state and (state['media']!=record['media'] or state['engine']!=engine or state['gpu_mode']!=gpu_mode
                   or state.get('openai_model') != api_model):
         raise ValueError('音视频来源或模型配置改变，请新建会话')
     # Part2 publishes before Part3. Also guard retries after a failed first reply.
     binding = root/'openai.json'
-    if binding.exists() and read(binding).get('model') != api_model:
-        raise ValueError('模型配置改变，请新建会话')
+    if binding.exists():
+        saved = read(binding)
+        if saved.get('model') != api_model or saved.get('engine','openai') != engine:
+            raise ValueError('模型配置改变，请新建会话')
     if api_model and not binding.exists() and (root/'part2'/f'{tid}.json').exists():
         raise ValueError('已有其他模型的第二部分存档，请新建会话')
     if previous is ...:
@@ -247,7 +250,7 @@ def _turn(record,root,engine,worker,model,previous):
                  current_text=text,reply_source='safety',reason='优先确认安全')
     else:
         if model is None:
-            if engine in ('qwen','openai') and worker:
+            if engine in ('qwen','openai','qwen_openai') and worker:
                 model=lambda ctx:validated_update(worker,ctx,calls)
             elif engine=='api':
                 model=run.call_model
@@ -259,7 +262,7 @@ def _turn(record,root,engine,worker,model,previous):
             else:
                 raise ValueError('请配置第二部分模型，或使用离线示范')
         if api_model and not binding.exists():
-            save(binding,dict(model=api_model))
+            save(binding,dict(model=api_model,engine=engine) if engine=='qwen_openai' else dict(model=api_model))
         packet=run.update_turn(record,root/'part2',previous_reply=previous,model=model)
         if packet is None:
             out=dict(action='wait',reply='',next='part1',reason='no_transcript')
@@ -306,10 +309,11 @@ def main():
     parser.add_argument('--session',required=True,type=Path)
     parser.add_argument('--watch',action='store_true',help='顺序读取 Part1 写出的新文件，见到 session.json 后结束')
     parser.add_argument('--previous-reply',help='仅单文件，覆盖上轮实际发出的文字，空串表示未发出')
-    from .openai_backend import add_openai, openai_from_args
+    from .openai_backend import add_openai, add_part3_openai, openai_from_args, Part3OpenAI
     backend=parser.add_mutually_exclusive_group()
     backend.add_argument('--gpu',type=int,help='通过 SSH 发送会话文字及标注至 psych-gpu，在指定卡运行 Qwen3 和策略模型')
     add_openai(parser,backend)
+    add_part3_openai(parser)
     parser.add_argument('--api',action='store_true',help='旧版选项，仅 Part2 走已配置的 API，可能计费。两部分均用 OpenAI 请选 --openai')
     a=parser.parse_args()
     if a.api and a.openai:
@@ -329,7 +333,7 @@ def main():
     from .relay import Worker
     worker=openai_from_args(parser,a)
     if a.gpu is not None:
-        worker=Worker(a.gpu)
+        worker=Part3OpenAI(Worker(a.gpu),worker) if a.part3_openai else Worker(a.gpu)
     engine='api' if a.api else ('example' if worker is None else None)
     if engine=='example' and not a.demo:
         parser.error('处理新的 Part1 记录需要 --openai、--gpu 或 --api')
@@ -344,8 +348,8 @@ def main():
             out=trace['part3']
             result=dict(turn_id=trace['turn_id'],mode=out.get('mode'),action=out['action'],
                         reply=out['reply'],duplicate=trace.get('duplicate',False))
-            if a.openai:
-                result.update(engine='openai',model=worker.model,reply_source=out.get('reply_source'))
+            if a.openai or a.part3_openai:
+                result.update(engine=worker.engine,model=worker.model,reply_source=out.get('reply_source'))
             print(dumps(result),flush=True)
             if out['next']=='end' or out.get('reason')=='partial':
                 break

@@ -16,6 +16,7 @@ from .rl_env import ACTIONS
 
 ENDPOINT = 'https://api.openai.com/v1/chat/completions'
 DEFAULT_MODEL = 'gpt-5.4-mini'
+ASTRA_MODEL = 'gpt-6.3-astra'
 POLICY = (
     '选择下一步支持动作。只输出一个 JSON 对象，action 取下列英文值之一。'
     'listen 表示倾听，尊重只想倾诉、拒绝建议、纠正误解或已被连续追问的人。'
@@ -36,32 +37,67 @@ def add_openai(parser, group):
     group.add_argument('--openai', action='store_true',
                        help='通过 OpenAI API 推理，发送对话历史、文字和结构化线索，可能计费')
     parser.add_argument('--openai-model', metavar='MODEL',
-                        help=f'搭配 --openai 使用，默认 {DEFAULT_MODEL}，也可设置 PART3_OPENAI_MODEL')
+                        help=f'指定 OpenAI 模型。全 API 模式默认 {DEFAULT_MODEL}，也可设置 PART3_OPENAI_MODEL')
 
 
 def _configured_key():
     return os.getenv('OPENAI_API_KEY', '').strip() or read_local_key() or ''
 
 
+def add_part3_openai(parser):
+    parser.add_argument('--part3-openai', action='store_true',
+                        help='搭配 --gpu 使用，Part2 仍用 Qwen，只有策略和回复调用 OpenAI，默认 gpt-6.3-astra，可能计费')
+
+
 def openai_from_args(parser, args):
-    if not args.openai:
+    split = getattr(args, 'part3_openai', False)
+    if split and (args.openai or getattr(args,'api',False) or args.gpu is None):
+        parser.error('--part3-openai 需搭配 --gpu，不能与 --openai 或 --api 混用')
+    if not args.openai and not split:
         if args.openai_model is not None:
-            parser.error('--openai-model 需要同时指定 --openai')
+            parser.error('--openai-model 需要同时指定 OpenAI 推理模式')
         return None
     try:
         key = _configured_key()
         if not key and sys.stdin.isatty() and sys.stderr.isatty():
             key = getpass.getpass('OpenAI API Key（输入隐藏，仅本次进程使用）: ').strip()
-        return OpenAIWorker(key, args.openai_model)
+        return OpenAIWorker(key, args.openai_model or (ASTRA_MODEL if split else None), persistent=split)
     except (ValueError, RuntimeError) as exc:
         parser.error(str(exc))
+
+
+class Part3OpenAI:
+    """A separate transport per stage. Never relay API credentials or media."""
+    engine = 'qwen_openai'
+    compact_part2 = True
+
+    def __init__(self, part2, api):
+        self.part2 = part2
+        self.api = api
+        self.model = api.model
+
+    def request(self, mode, **kwargs):
+        if mode in ('part2_compact', 'part2'):
+            return self.part2.request(mode, **kwargs)
+        if mode not in ('policy', 'reply'):
+            raise ValueError('不支持的混合推理步骤')
+        answer = self.api.request(mode, **kwargs)
+        if self.model == ASTRA_MODEL and answer.get('served_model') != ASTRA_MODEL:
+            raise RuntimeError('服务端返回的模型与所选 Astra 不一致')
+        return answer
+
+    def close(self):
+        try:
+            self.api.close()
+        finally:
+            self.part2.close()
 
 
 class OpenAIWorker:
     engine = 'openai'
     compact_part2 = False
 
-    def __init__(self, key=None, model=None):
+    def __init__(self, key=None, model=None, *, persistent=False):
         key = (key if key is not None else _configured_key()).strip()
         if not key or not re.fullmatch(r'[!-~]+', key):
             raise ValueError('请设置 OPENAI_API_KEY 或在交互终端启动时输入单行密钥。')
@@ -71,9 +107,34 @@ class OpenAIWorker:
             raise ValueError('OpenAI 模型名称无效，请只填写模型 ID。')
         self._key = key
         self._http = build_opener(_NoRedirect())
+        self._client = None
+        if persistent:
+            try:
+                import httpx
+            except ImportError:
+                pass  # The stdlib transport remains available on minimal installs.
+            else:
+                self._client = httpx.Client(follow_redirects=False, timeout=60,
+                                            limits=httpx.Limits(max_connections=1, keepalive_expiry=90))
 
     def close(self):
         self._key = None
+        if self._client is not None:
+            self._client.close()
+            self._client = None
+
+    def _send(self, request):
+        if self._client is None:
+            with self._http.open(request, timeout=60) as response:
+                return json.load(response)
+        import httpx
+        try:
+            response = self._client.post(ENDPOINT, content=request.data, headers=dict(request.header_items()))
+        except httpx.HTTPError:
+            raise OSError('OpenAI network error') from None
+        if response.status_code != 200:
+            raise HTTPError(ENDPOINT, response.status_code, '', {}, None)
+        return response.json()
 
     def _chat(self, messages, limit, response_format=None):
         if not self._key:
@@ -89,8 +150,7 @@ class OpenAIWorker:
         request.add_unredirected_header('Authorization', 'Bearer ' + self._key)
         start = time.monotonic()
         try:
-            with self._http.open(request, timeout=60) as response:
-                result = json.load(response)
+            result = self._send(request)
             choice = result['choices'][0]
             message = choice['message']
             text = message.get('content')
@@ -101,9 +161,14 @@ class OpenAIWorker:
             tokens = usage.get('completion_tokens')
             input_tokens = usage.get('prompt_tokens')
             cached = (usage.get('prompt_tokens_details') or {}).get('cached_tokens')
+            served = result.get('model')
+            if not isinstance(served, str) or not re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9._-]{0,99}',served) or 'sk-' in served:
+                served = None
+            reasoning = (usage.get('completion_tokens_details') or {}).get('reasoning_tokens')
             return dict(text=text.strip(), tokens=tokens if isinstance(tokens, int) else None,
                         input_tokens=input_tokens if isinstance(input_tokens, int) else None,
                         cached_tokens=cached if isinstance(cached, int) else 0,
+                        served_model=served, reasoning_tokens=reasoning if isinstance(reasoning,int) else None,
                         seconds=round(time.monotonic() - start, 3), model=self.model)
         except HTTPError as exc:
             exc.close()
@@ -140,7 +205,7 @@ class OpenAIWorker:
             return self._select([dict(role='system', content=POLICY),
                                  dict(role='user', content=dumps(context))], ACTIONS)
         if mode == 'reply':
-            return self._chat(messages, 256)
+            return dict(provider='openai', **self._chat(messages, 256))
         raise ValueError('不支持的 OpenAI 任务')
 
     # Compatibility with the separate, three-strategy manual snapshot exercise.

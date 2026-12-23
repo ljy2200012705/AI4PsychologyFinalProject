@@ -46,7 +46,7 @@ def render(traces):
         mode=MODES.get(d.get('mode'),'本轮不更新方向')
         proposal=TITLES.get(out.get('policy',{}).get('proposal'))
         source=SOURCES.get(out.get('reply_source'),'等待中')
-        if t.get('engine')=='openai' and out.get('reply_source')=='model':
+        if t.get('engine') in ('openai','qwen_openai') and out.get('reply_source')=='model':
             source='OpenAI · '+t['openai_model']
         badge=('策略模型提议 '+proposal+'　·　' if proposal else '')+source
         feedback='上轮回传　'+esc(t['previous_reply']) if t.get('previous_reply') else '本轮没有上次回复'
@@ -110,8 +110,12 @@ def render_tab(gr,gpu=None,openai_worker=None):
             return
         if openai_worker:
             worker=openai_worker
-            destination='OpenAI API（可能产生费用）'
-            gr.Markdown(f'**OpenAI · {worker.model}**　状态更新、策略提议和回复生成使用 API。仅发送文字和结构化线索。')
+            if worker.engine=='qwen_openai':
+                destination='SSH 服务器与 OpenAI API（可能产生费用）'
+                gr.Markdown(f'**第二部分 · Qwen3-8B　第三部分 · {worker.model}**　API 负责策略提议和回复生成，只发送文字和结构化线索。')
+            else:
+                destination='OpenAI API（可能产生费用）'
+                gr.Markdown(f'**OpenAI · {worker.model}**　状态更新、策略提议和回复生成使用 API。仅发送文字和结构化线索。')
         else:
             from .relay import Worker
             worker=Worker(gpu)

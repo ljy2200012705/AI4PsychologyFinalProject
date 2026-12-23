@@ -22,7 +22,8 @@ class Meter:
         self.calls.append(info)
         try:
             response = self.worker.request(mode, **kwargs)
-            for k in ('tokens', 'input_tokens', 'cached_tokens', 'adapter', 'sha256', 'seconds'):
+            for k in ('tokens', 'input_tokens', 'cached_tokens', 'adapter', 'sha256', 'seconds',
+                      'provider', 'model', 'served_model', 'reasoning_tokens'):
                 if k in response:
                     info[k] = response[k]
         except Exception as exc:
@@ -48,10 +49,13 @@ def infer(worker, current, prior, cancel, calls):
     proxy = Meter(worker, calls, cancel)
     history = [dict(role='user', content=prior)] if prior else []
     ctx = dict(history=history, previous={}, previous_reply=None, current=current)
+    begin = perf_counter()
     update = validated_update(proxy, ctx, [])
     packet = run.for_part3(run.apply_update({}, current, update))
+    handoff = perf_counter()
     decision = respond_packet(packet, current['turn_id'], 'timed', dict(history=history), proxy, current)
-    return dict(key=key, packet=packet, decision=decision)
+    return dict(key=key, packet=packet, decision=decision, stage_ms=dict(
+        part2=round((handoff-begin)*1000, 1), part3=round((perf_counter()-handoff)*1000, 1)))
 
 
 def validate(result, current):

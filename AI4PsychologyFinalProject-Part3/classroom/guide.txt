@@ -1,0 +1,34 @@
+下一句，你会怎么接？　｜　课堂演示
+
+解压后用 Edge 或 Chrome 打开 index.html。音画、字幕和实测结果已内嵌，教室没有网络也可以演示。页面里写下的接话只保留到刷新或关闭为止。
+
+如果只有一分钟
+把 demo-1.mp4 插入 PPT。开场可以说“刚才有人把来访者的感受理解成了生气。听完她自己的说法，请想一想，下一句该怎么接？”
+32 秒左右画面切换到提问。如果想请同学先回答，可以在这里暂停。随后播放 Astra 原始回复。
+可以追问“这句回复做了哪两件事？如果删去开头的道歉，听起来会有什么不同？”
+
+如果有两到三分钟
+直接播放 classroom.mp4（1 分 57 秒），或在互动页挑第 1 和第 3 段。
+第 1 段　Maria 纠正对方。留意她亲口说出的感受。
+第 2 段　Simone 质疑对方能否理解她的工作。可以讨论只承认不了解是否足够。
+第 3 段　中文同伴对话。互动页会在左侧说话人说完后自动暂停。先展示模型回复，再点“听同伴怎么接”。原同伴的接话只供比较，不作为标准答案。
+demo-1.mp4、demo-2.mp4、demo-3.mp4 可分别插入幻灯片。
+
+如何说明实验
+第一部分分析原声画面，提取语音文字、停顿、响度、头部动作等可用线索。两段英文的自动识别有误，后续分析使用按原声校对的中文译文，保留原片段编号和可用视听线索。中文片段仅分析左侧说话人的本轮发言，沿用自动识别文本。
+第二部分由 Qwen3-8B 整理关注点。第三部分每段调用两次 GPT-6.3 Astra，第一次提出策略，程序核验后由第二次生成回复。展开互动页下方的实测记录可以核对输入与输出。
+现场回放的是预先保存的实际结果。三个模拟案例用于展示接话过程，不能用来证明临床效果、模型优劣或视听线索的因果贡献。
+
+录像出处
+Sentio University，FIS Batch #2 第 5、7 段。两段均为模拟来访者向镜头倾诉的教学练习，原片留白供学生回应。节选并配中文字幕。
+https://sentio.org/fis2
+Maria　https://www.youtube.com/watch?v=BMDB6DRXqMw
+Simone　https://www.youtube.com/watch?v=6NgFcIcY95M
+
+EmoDialogCN，项目提供的中文双人模拟对话样片 test.mp4。节选工作延期的讨论，配同语字幕。
+https://github.com/EmoDialogCN/EmoDialog
+
+本包供课程演示。原录像权利归原作者，外发或公开展示前请核对来源方使用条件。
+
+EmoDialogCN · LICENSE
+Copyright (c) 2025 Kuaishou Technology All rights reserved. This dataset and code is made available by Kuaishou Technology for non-commercial, research purposes only. Non-commercial means not primarily intended for or directed towards commercial advantage or monetary compensation. Research purposes mean solely for study, instruction, or non-commercial research, testing or validation. No commercial license, whether implied or otherwise, is granted in or to this dataset and code, unless you have entered into a separate agreement with Kuaishou Technology for such rights. This dataset and code is provided as-is, without warranty of any kind, express or implied, including any warranties of merchantability, title, fitness for a particular purpose, non-infringement, or that the code is free of defects, errors or viruses. In no event will Kuaishou Technology be liable for any damages or losses of any kind arising from this dataset and code or your use thereof. Any redistribution of this dataset and code must retain or reproduce the above copyright notice, conditions and disclaimer.

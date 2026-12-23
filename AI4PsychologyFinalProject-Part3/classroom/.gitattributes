@@ -1,0 +1,4 @@
+# Standalone player contains inline movie data.
+index.html text eol=lf -diff
+*.mp4 binary
+*.txt text eol=lf

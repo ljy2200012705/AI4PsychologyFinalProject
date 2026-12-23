@@ -1,0 +1,5 @@
+# Only reviewed classroom exports. Keep raw recordings ignored.
+!/classroom.mp4
+!/demo-1.mp4
+!/demo-2.mp4
+!/demo-3.mp4

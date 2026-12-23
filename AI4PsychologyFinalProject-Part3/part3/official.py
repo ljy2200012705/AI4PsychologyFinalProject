@@ -208,6 +208,9 @@ def respond_packet(p, tid, sid, state, worker=None, raw=None):
         ]
         prev_replies = [m['content'] for m in history if m['role'] == 'assistant']
         answer = worker.request('reply', messages=messages, prev_replies=prev_replies)
+        if answer.get('provider') == 'openai':
+            base['reply_api'] = {k: answer.get(k) for k in (
+                'model', 'served_model', 'seconds', 'input_tokens', 'cached_tokens', 'tokens', 'reasoning_tokens')}
         raw_cands = answer.get('candidates') or [answer['text']]
         for cand in [answer['text'], *raw_cands]:
             candidate = cand.strip()

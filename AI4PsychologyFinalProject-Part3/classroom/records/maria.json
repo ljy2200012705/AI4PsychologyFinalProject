@@ -1,0 +1,747 @@
+{
+  "sha256": "21772519e826903438b70816a8e9badd323272cfba893d6459ec573d558f9d9f",
+  "raw": {
+    "turn_id": "turn-0001",
+    "evidence": {
+      "turn-0001-s01": {
+        "modality": "text",
+        "time_ms": [
+          390,
+          3130
+        ],
+        "detail": "that is not what i just said，"
+      },
+      "turn-0001-s02": {
+        "modality": "text",
+        "time_ms": [
+          3710,
+          6872
+        ],
+        "detail": "you're not understanding how i'm feeling right now。"
+      },
+      "turn-0001-s02#pause": {
+        "modality": "audio",
+        "time_ms": [
+          3160,
+          3640
+        ],
+        "detail": "句前停顿 480 ms"
+      },
+      "turn-0001-s02#prosody": {
+        "modality": "audio",
+        "time_ms": [
+          3710,
+          6872
+        ],
+        "detail": "语速加快（12.97 字/秒，+61.5%）"
+      },
+      "turn-0001-s03": {
+        "modality": "text",
+        "time_ms": [
+          7192,
+          7710
+        ],
+        "detail": "no，"
+      },
+      "turn-0001-s03#pause": {
+        "modality": "audio",
+        "time_ms": [
+          6872,
+          7192
+        ],
+        "detail": "句前停顿 320 ms"
+      },
+      "turn-0001-s03#loudness": {
+        "modality": "audio",
+        "time_ms": [
+          7180,
+          8440
+        ],
+        "detail": "相对前窗音量变响（+3.01 dB）"
+      },
+      "turn-0001-s04": {
+        "modality": "text",
+        "time_ms": [
+          7710,
+          9710
+        ],
+        "detail": "i am not angry。"
+      },
+      "turn-0001-s04#loudness": {
+        "modality": "audio",
+        "time_ms": [
+          7180,
+          8440
+        ],
+        "detail": "相对前窗音量变响（+3.01 dB）"
+      },
+      "turn-0001-s04#prosody": {
+        "modality": "audio",
+        "time_ms": [
+          7710,
+          9710
+        ],
+        "detail": "语速放缓（5.5 字/秒，-47.6%）"
+      },
+      "turn-0001-s05": {
+        "modality": "text",
+        "time_ms": [
+          10350,
+          12728
+        ],
+        "detail": "i'm so funny that you even think i'm angry。"
+      },
+      "turn-0001-s05#prosody": {
+        "modality": "audio",
+        "time_ms": [
+          10350,
+          12728
+        ],
+        "detail": "语速加快（13.46 字/秒，+67.6%）"
+      },
+      "turn-0001-s06": {
+        "modality": "text",
+        "time_ms": [
+          13630,
+          14230
+        ],
+        "detail": "no，"
+      },
+      "turn-0001-s06#pause": {
+        "modality": "audio",
+        "time_ms": [
+          12728,
+          13624
+        ],
+        "detail": "句前停顿 896 ms"
+      },
+      "turn-0001-s07": {
+        "modality": "text",
+        "time_ms": [
+          15352,
+          18290
+        ],
+        "detail": "i told you that i'm's said。"
+      },
+      "turn-0001-s07#pause": {
+        "modality": "audio",
+        "time_ms": [
+          14360,
+          15352
+        ],
+        "detail": "句前停顿 992 ms"
+      },
+      "turn-0001-s07#prosody": {
+        "modality": "audio",
+        "time_ms": [
+          15352,
+          18290
+        ],
+        "detail": "语速放缓（6.47 字/秒，-38.4%）"
+      },
+      "turn-0001-s08": {
+        "modality": "text",
+        "time_ms": [
+          19160,
+          23490
+        ],
+        "detail": "i'm sad that i don't even know who my husband is anymore。"
+      },
+      "turn-0001-s08#pause": {
+        "modality": "audio",
+        "time_ms": [
+          18680,
+          19160
+        ],
+        "detail": "句前停顿 480 ms"
+      },
+      "turn-0001-s09": {
+        "modality": "text",
+        "time_ms": [
+          23690,
+          25176
+        ],
+        "detail": "he's changed。"
+      },
+      "turn-0001-s09#prosody": {
+        "modality": "audio",
+        "time_ms": [
+          23690,
+          25176
+        ],
+        "detail": "语速放缓（6.73 字/秒，-25.1%）"
+      },
+      "turn-0001-s10": {
+        "modality": "text",
+        "time_ms": [
+          25560,
+          27730
+        ],
+        "detail": "i'm feeling sad and upset，"
+      },
+      "turn-0001-s10#pause": {
+        "modality": "audio",
+        "time_ms": [
+          25176,
+          25560
+        ],
+        "detail": "句前停顿 384 ms"
+      },
+      "turn-0001-s11": {
+        "modality": "text",
+        "time_ms": [
+          27830,
+          29464
+        ],
+        "detail": "not angry。"
+      },
+      "turn-0001-s11#prosody": {
+        "modality": "audio",
+        "time_ms": [
+          27830,
+          29464
+        ],
+        "detail": "语速放缓（4.9 字/秒，-43.2%）"
+      },
+      "turn-0001-s12": {
+        "modality": "text",
+        "time_ms": [
+          29976,
+          31925
+        ],
+        "detail": "you got that completely wrong。"
+      },
+      "turn-0001-s12#pause": {
+        "modality": "audio",
+        "time_ms": [
+          29464,
+          29976
+        ],
+        "detail": "句前停顿 512 ms"
+      },
+      "turn-0001-s12#prosody": {
+        "modality": "audio",
+        "time_ms": [
+          29976,
+          31925
+        ],
+        "detail": "语速加快（12.83 字/秒，+59.8%）"
+      }
+    }
+  },
+  "input": {
+    "turn_id": "turn-0001",
+    "evidence": {
+      "turn-0001-s01": {
+        "modality": "text",
+        "time_ms": [
+          390,
+          3130
+        ],
+        "detail": "我刚刚说的不是这个意思。"
+      },
+      "turn-0001-s02": {
+        "modality": "text",
+        "time_ms": [
+          3710,
+          6872
+        ],
+        "detail": "你没明白我现在的感受。"
+      },
+      "turn-0001-s02#pause": {
+        "modality": "audio",
+        "time_ms": [
+          3160,
+          3640
+        ],
+        "detail": "句前停顿 480 ms"
+      },
+      "turn-0001-s03": {
+        "modality": "text",
+        "time_ms": [
+          7192,
+          7710
+        ],
+        "detail": "不，"
+      },
+      "turn-0001-s03#pause": {
+        "modality": "audio",
+        "time_ms": [
+          6872,
+          7192
+        ],
+        "detail": "句前停顿 320 ms"
+      },
+      "turn-0001-s03#loudness": {
+        "modality": "audio",
+        "time_ms": [
+          7180,
+          8440
+        ],
+        "detail": "相对前窗音量变响（+3.01 dB）"
+      },
+      "turn-0001-s04": {
+        "modality": "text",
+        "time_ms": [
+          7710,
+          9710
+        ],
+        "detail": "我没有生气。"
+      },
+      "turn-0001-s04#loudness": {
+        "modality": "audio",
+        "time_ms": [
+          7180,
+          8440
+        ],
+        "detail": "相对前窗音量变响（+3.01 dB）"
+      },
+      "turn-0001-s05": {
+        "modality": "text",
+        "time_ms": [
+          10350,
+          12728
+        ],
+        "detail": "你居然觉得我生气了，真可笑。"
+      },
+      "turn-0001-s06": {
+        "modality": "text",
+        "time_ms": [
+          13630,
+          14230
+        ],
+        "detail": "不是的。"
+      },
+      "turn-0001-s06#pause": {
+        "modality": "audio",
+        "time_ms": [
+          12728,
+          13624
+        ],
+        "detail": "句前停顿 896 ms"
+      },
+      "turn-0001-s07": {
+        "modality": "text",
+        "time_ms": [
+          15352,
+          18290
+        ],
+        "detail": "我告诉过你，我很难受。"
+      },
+      "turn-0001-s07#pause": {
+        "modality": "audio",
+        "time_ms": [
+          14360,
+          15352
+        ],
+        "detail": "句前停顿 992 ms"
+      },
+      "turn-0001-s08": {
+        "modality": "text",
+        "time_ms": [
+          19160,
+          23490
+        ],
+        "detail": "我很伤心，我甚至不知道我丈夫现在是个什么样的人了。"
+      },
+      "turn-0001-s08#pause": {
+        "modality": "audio",
+        "time_ms": [
+          18680,
+          19160
+        ],
+        "detail": "句前停顿 480 ms"
+      },
+      "turn-0001-s09": {
+        "modality": "text",
+        "time_ms": [
+          23690,
+          25176
+        ],
+        "detail": "他变了。"
+      },
+      "turn-0001-s10": {
+        "modality": "text",
+        "time_ms": [
+          25560,
+          27730
+        ],
+        "detail": "我感到伤心、难受，"
+      },
+      "turn-0001-s10#pause": {
+        "modality": "audio",
+        "time_ms": [
+          25176,
+          25560
+        ],
+        "detail": "句前停顿 384 ms"
+      },
+      "turn-0001-s11": {
+        "modality": "text",
+        "time_ms": [
+          27830,
+          29464
+        ],
+        "detail": "不是生气。"
+      },
+      "turn-0001-s12": {
+        "modality": "text",
+        "time_ms": [
+          29976,
+          31925
+        ],
+        "detail": "你完全理解错了。"
+      },
+      "turn-0001-s12#pause": {
+        "modality": "audio",
+        "time_ms": [
+          29464,
+          29976
+        ],
+        "detail": "句前停顿 512 ms"
+      }
+    }
+  },
+  "prior": "",
+  "result": {
+    "key": "1cf98e4cf74919a12f1ba0723b3851e4b1f05c0ae1d06c1f627d15d3f48fced1",
+    "packet": {
+      "known": [
+        {
+          "id": "turn-0001/known/1",
+          "kind": "fact",
+          "text": "我感到伤心难受不是生气",
+          "refs": [
+            "turn-0001-s12"
+          ]
+        }
+      ],
+      "focus": {
+        "text": "丈夫的变化",
+        "refs": [
+          "turn-0001-s12"
+        ]
+      },
+      "observations": [
+        {
+          "segment_id": "turn-0001-s01",
+          "current": true,
+          "text": "我刚刚说的不是这个意思。",
+          "time_ms": [
+            390,
+            3130
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s02",
+          "current": true,
+          "text": "你没明白我现在的感受。",
+          "time_ms": [
+            3710,
+            6872
+          ],
+          "cues": [
+            {
+              "id": "turn-0001-s02#pause",
+              "modality": "audio",
+              "time_ms": [
+                3160,
+                3640
+              ],
+              "detail": "句前停顿 480 ms"
+            }
+          ],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s03",
+          "current": true,
+          "text": "不，",
+          "time_ms": [
+            7192,
+            7710
+          ],
+          "cues": [
+            {
+              "id": "turn-0001-s03#pause",
+              "modality": "audio",
+              "time_ms": [
+                6872,
+                7192
+              ],
+              "detail": "句前停顿 320 ms"
+            },
+            {
+              "id": "turn-0001-s03#loudness",
+              "modality": "audio",
+              "time_ms": [
+                7180,
+                8440
+              ],
+              "detail": "相对前窗音量变响（+3.01 dB）"
+            }
+          ],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s04",
+          "current": true,
+          "text": "我没有生气。",
+          "time_ms": [
+            7710,
+            9710
+          ],
+          "cues": [
+            {
+              "id": "turn-0001-s04#loudness",
+              "modality": "audio",
+              "time_ms": [
+                7180,
+                8440
+              ],
+              "detail": "相对前窗音量变响（+3.01 dB）"
+            }
+          ],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s05",
+          "current": true,
+          "text": "你居然觉得我生气了，真可笑。",
+          "time_ms": [
+            10350,
+            12728
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s06",
+          "current": true,
+          "text": "不是的。",
+          "time_ms": [
+            13630,
+            14230
+          ],
+          "cues": [
+            {
+              "id": "turn-0001-s06#pause",
+              "modality": "audio",
+              "time_ms": [
+                12728,
+                13624
+              ],
+              "detail": "句前停顿 896 ms"
+            }
+          ],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s07",
+          "current": true,
+          "text": "我告诉过你，我很难受。",
+          "time_ms": [
+            15352,
+            18290
+          ],
+          "cues": [
+            {
+              "id": "turn-0001-s07#pause",
+              "modality": "audio",
+              "time_ms": [
+                14360,
+                15352
+              ],
+              "detail": "句前停顿 992 ms"
+            }
+          ],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s08",
+          "current": true,
+          "text": "我很伤心，我甚至不知道我丈夫现在是个什么样的人了。",
+          "time_ms": [
+            19160,
+            23490
+          ],
+          "cues": [
+            {
+              "id": "turn-0001-s08#pause",
+              "modality": "audio",
+              "time_ms": [
+                18680,
+                19160
+              ],
+              "detail": "句前停顿 480 ms"
+            }
+          ],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s09",
+          "current": true,
+          "text": "他变了。",
+          "time_ms": [
+            23690,
+            25176
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s10",
+          "current": true,
+          "text": "我感到伤心、难受，",
+          "time_ms": [
+            25560,
+            27730
+          ],
+          "cues": [
+            {
+              "id": "turn-0001-s10#pause",
+              "modality": "audio",
+              "time_ms": [
+                25176,
+                25560
+              ],
+              "detail": "句前停顿 384 ms"
+            }
+          ],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s11",
+          "current": true,
+          "text": "不是生气。",
+          "time_ms": [
+            27830,
+            29464
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s12",
+          "current": true,
+          "text": "你完全理解错了。",
+          "time_ms": [
+            29976,
+            31925
+          ],
+          "cues": [
+            {
+              "id": "turn-0001-s12#pause",
+              "modality": "audio",
+              "time_ms": [
+                29464,
+                29976
+              ],
+              "detail": "句前停顿 512 ms"
+            }
+          ],
+          "reported_feelings": []
+        }
+      ],
+      "hypotheses": [],
+      "direction": {
+        "mode": "explore",
+        "text": "了解丈夫变化的具体表现",
+        "refs": [
+          "turn-0001-s12"
+        ]
+      }
+    },
+    "decision": {
+      "session_id": "timed",
+      "turn_id": "turn-0001",
+      "current_text": "我刚刚说的不是这个意思。你没明白我现在的感受。不，我没有生气。你居然觉得我生气了，真可笑。不是的。我告诉过你，我很难受。我很伤心，我甚至不知道我丈夫现在是个什么样的人了。他变了。我感到伤心、难受，不是生气。你完全理解错了。",
+      "mode": "explore",
+      "reply_api": {
+        "model": "gpt-6.3-astra",
+        "served_model": "gpt-6.3-astra",
+        "seconds": 2.616,
+        "input_tokens": 333,
+        "cached_tokens": 0,
+        "tokens": 38,
+        "reasoning_tokens": 0
+      },
+      "action": "listen",
+      "strategy": "REFLECT",
+      "policy": {
+        "proposal": "listen",
+        "provider": "openai",
+        "tokens": 12,
+        "input_tokens": 540,
+        "cached_tokens": 0,
+        "served_model": "gpt-6.3-astra",
+        "reasoning_tokens": 0,
+        "seconds": 4.836,
+        "model": "gpt-6.3-astra"
+      },
+      "reason": "优先回应本人刚说清的感受或倾诉意愿。",
+      "reply": "对不起，刚才我理解错了。你丈夫变了，你都不知道他现在是个什么样的人了，你真的很伤心、很难受。",
+      "reply_source": "model",
+      "question_target": "",
+      "memory": {
+        "intent": "explore",
+        "goal": "",
+        "focus": "丈夫的变化",
+        "missing": [],
+        "known_facts": [
+          "我感到伤心难受不是生气"
+        ],
+        "confirmed_needs": [],
+        "rejected": false,
+        "verify_id": null
+      },
+      "evidence_ids": [
+        "turn-0001-s12"
+      ],
+      "next": "part1",
+      "to_part2": {
+        "based_on_turn": "turn-0001",
+        "assistant_reply": "对不起，刚才我理解错了。你丈夫变了，你都不知道他现在是个什么样的人了，你真的很伤心、很难受。",
+        "last_action": "listen"
+      }
+    },
+    "stage_ms": {
+      "part2": 19840.9,
+      "part3": 7458.9
+    }
+  },
+  "calls": [
+    {
+      "kind": "part2_compact",
+      "tokens": 33,
+      "seconds": 1.989,
+      "elapsed_ms": 19839.2
+    },
+    {
+      "kind": "policy",
+      "tokens": 12,
+      "input_tokens": 540,
+      "cached_tokens": 0,
+      "seconds": 4.836,
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "served_model": "gpt-6.3-astra",
+      "reasoning_tokens": 0,
+      "elapsed_ms": 4836.5
+    },
+    {
+      "kind": "reply",
+      "tokens": 38,
+      "input_tokens": 333,
+      "cached_tokens": 0,
+      "seconds": 2.616,
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "served_model": "gpt-6.3-astra",
+      "reasoning_tokens": 0,
+      "elapsed_ms": 2616.1
+    }
+  ]
+}

@@ -6,7 +6,21 @@
 
 [三部分联调](docs/三部分联调.md) · [第三部分优化实测](docs/第三部分优化实测.md) · [优化指标 JSON](docs/optimization-metrics.json) · [六组实验与复现](docs/生成式训练实测.md) · [完整指标 JSON](docs/generative-metrics.json) · [单轮 A/B/C 与盲评](docs/单轮对照复现.md) · [录制说明](docs/录制说明.md)
 
+## 课堂演示和三段实测
+
+[离线互动页、四个 MP4 和完整结果](classroom/) · [实测汇总 JSON](classroom/presentation.json) · [逐段记录](classroom/records/) · [课堂讲解提纲](classroom/guide.txt)
+
+用浏览器打开下载后的 `classroom/index.html`。前两段为 Sentio University 的模拟咨询练习，第三段为 EmoDialogCN 的同伴对话。可直接播放 `classroom/classroom.mp4`，也可用 `python -B -X utf8 -m classroom.replay` 离线核对记录。模型使用的文本、录制条件和素材许可见[演示说明](classroom/README.md)。
+
+## 只让第三部分使用 GPT-6.3 Astra
+
+双击 [启动Astra第三部分.cmd](启动Astra第三部分.cmd)，在“三部分联调”页输入虚构发言或上传第一部分 JSON。第二部分通过 SSH 使用 Qwen3-8B，第三部分使用 `gpt-6.3-astra` 选择策略和生成回复，控制器继续核验。勾选发送并提交后，OpenAI 会接收对话文字、历史和结构化线索，请留意费用。会话和密钥沿用本机配置，不需要手填密钥。可通过 `PART3_GPU` 修改第二部分的默认 GPU 0。
+
+另有[五段原声回放的实测说明与复现](docs/五段原声联调.md#第三部分使用-astra)。按步骤运行后，在本机打开 `private/synced/astra/review.html`、`private/synced/astra/compare.html` 和 `private/synced/astra-conversation/index.html` 查看回放、对比和五轮反馈。本地回看无需联网，也不会发起 API 请求。
+
 ## 原速视频回放实验
+
+[五段原声视频与五轮反馈实测](docs/五段原声联调.md)记录了 15 次原速回放、逐段延迟和独立的跨轮交接验证。本机可打开 `private/synced/experiment/review.html`、`private/synced/experiment/index.html` 和 `private/synced/conversation/index.html`。这组原速实验的原片与回放页面未随 Git 分发。
 
 在相同增量转写、视听观察与判停时刻下，对比 S0 串行、S1 每约两秒起草、S2 语义触发。第一版只做视频回放，计时到完整首句显示。第一、二部分保持原样。
 

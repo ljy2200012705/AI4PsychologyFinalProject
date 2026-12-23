@@ -1,0 +1,243 @@
+{
+  "sha256": "41fb6de81f74a62d3819a88f9f182915969442eec85c9928e9ab96b92055adbf",
+  "raw": {
+    "turn_id": "turn-0001",
+    "evidence": {
+      "turn-0001-s01": {
+        "modality": "text",
+        "time_ms": [
+          690,
+          3030
+        ],
+        "detail": "每次都是说再等等，"
+      },
+      "turn-0001-s02": {
+        "modality": "text",
+        "time_ms": [
+          3030,
+          5350
+        ],
+        "detail": "但结果就是大家一直在等，"
+      },
+      "turn-0001-s02#prosody": {
+        "modality": "audio",
+        "time_ms": [
+          3030,
+          5350
+        ],
+        "detail": "语速加快（4.74 字/秒，+38.6%）"
+      },
+      "turn-0001-s03": {
+        "modality": "text",
+        "time_ms": [
+          5350,
+          6205
+        ],
+        "detail": "没完没了。"
+      }
+    }
+  },
+  "input": {
+    "turn_id": "turn-0001",
+    "evidence": {
+      "turn-0001-s01": {
+        "modality": "text",
+        "time_ms": [
+          690,
+          3030
+        ],
+        "detail": "每次都是说再等等，"
+      },
+      "turn-0001-s02": {
+        "modality": "text",
+        "time_ms": [
+          3030,
+          5350
+        ],
+        "detail": "但结果就是大家一直在等，"
+      },
+      "turn-0001-s02#prosody": {
+        "modality": "audio",
+        "time_ms": [
+          3030,
+          5350
+        ],
+        "detail": "语速加快（4.74 字/秒，+38.6%）"
+      },
+      "turn-0001-s03": {
+        "modality": "text",
+        "time_ms": [
+          5350,
+          6205
+        ],
+        "detail": "没完没了。"
+      }
+    }
+  },
+  "prior": "",
+  "result": {
+    "key": "ef11e8c1093233429573bcf3925937faee03e8e53c63b865f59eb46bb157f0d2",
+    "packet": {
+      "known": [
+        {
+          "id": "turn-0001/known/1",
+          "kind": "fact",
+          "text": "feeling",
+          "refs": [
+            "turn-0001-s03"
+          ]
+        }
+      ],
+      "focus": {
+        "text": "感到被拖延和无奈",
+        "refs": [
+          "turn-0001-s03"
+        ]
+      },
+      "observations": [
+        {
+          "segment_id": "turn-0001-s01",
+          "current": true,
+          "text": "每次都是说再等等，",
+          "time_ms": [
+            690,
+            3030
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s02",
+          "current": true,
+          "text": "但结果就是大家一直在等，",
+          "time_ms": [
+            3030,
+            5350
+          ],
+          "cues": [
+            {
+              "id": "turn-0001-s02#prosody",
+              "modality": "audio",
+              "time_ms": [
+                3030,
+                5350
+              ],
+              "detail": "语速加快（4.74 字/秒，+38.6%）"
+            }
+          ],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s03",
+          "current": true,
+          "text": "没完没了。",
+          "time_ms": [
+            5350,
+            6205
+          ],
+          "cues": [],
+          "reported_feelings": []
+        }
+      ],
+      "hypotheses": [],
+      "direction": {
+        "mode": "explore",
+        "text": "explore",
+        "refs": [
+          "turn-0001-s03"
+        ]
+      }
+    },
+    "decision": {
+      "session_id": "timed",
+      "turn_id": "turn-0001",
+      "current_text": "每次都是说再等等，但结果就是大家一直在等，没完没了。",
+      "mode": "explore",
+      "reply_api": {
+        "model": "gpt-6.3-astra",
+        "served_model": "gpt-6.3-astra",
+        "seconds": 2.444,
+        "input_tokens": 250,
+        "cached_tokens": 0,
+        "tokens": 21,
+        "reasoning_tokens": 0
+      },
+      "action": "explore",
+      "strategy": "CLARIFY",
+      "policy": {
+        "proposal": "explore",
+        "provider": "openai",
+        "tokens": 13,
+        "input_tokens": 329,
+        "cached_tokens": 0,
+        "served_model": "gpt-6.3-astra",
+        "reasoning_tokens": 0,
+        "seconds": 2.809,
+        "model": "gpt-6.3-astra"
+      },
+      "reason": "还有具体经历没有说清，邀请本人补充。",
+      "reply": "你说大家一直在等，没完没了的，你自己是什么感受？",
+      "reply_source": "model",
+      "question_target": "explore",
+      "memory": {
+        "intent": "explore",
+        "goal": "",
+        "focus": "感到被拖延和无奈",
+        "missing": [
+          "explore"
+        ],
+        "known_facts": [
+          "feeling"
+        ],
+        "confirmed_needs": [],
+        "rejected": false,
+        "verify_id": null
+      },
+      "evidence_ids": [
+        "turn-0001-s03"
+      ],
+      "next": "part1",
+      "to_part2": {
+        "based_on_turn": "turn-0001",
+        "assistant_reply": "你说大家一直在等，没完没了的，你自己是什么感受？",
+        "last_action": "explore"
+      }
+    },
+    "stage_ms": {
+      "part2": 1358.0,
+      "part3": 5255.3
+    }
+  },
+  "calls": [
+    {
+      "kind": "part2_compact",
+      "tokens": 38,
+      "seconds": 1.308,
+      "elapsed_ms": 1356.6
+    },
+    {
+      "kind": "policy",
+      "tokens": 13,
+      "input_tokens": 329,
+      "cached_tokens": 0,
+      "seconds": 2.809,
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "served_model": "gpt-6.3-astra",
+      "reasoning_tokens": 0,
+      "elapsed_ms": 2809.6
+    },
+    {
+      "kind": "reply",
+      "tokens": 21,
+      "input_tokens": 250,
+      "cached_tokens": 0,
+      "seconds": 2.444,
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "served_model": "gpt-6.3-astra",
+      "reasoning_tokens": 0,
+      "elapsed_ms": 2444.4
+    }
+  ]
+}

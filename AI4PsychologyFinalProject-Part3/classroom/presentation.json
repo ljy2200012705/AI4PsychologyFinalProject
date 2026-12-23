@@ -1,0 +1,252 @@
+[
+  {
+    "key": "maria",
+    "person": "Maria",
+    "short": "被误解的感受",
+    "title": "「你听错了我的感受」",
+    "label": "模拟咨询",
+    "source": "Sentio University · FIS 2 / 05",
+    "link": "https://sentio.org/fis2",
+    "original": "https://www.youtube.com/watch?v=BMDB6DRXqMw",
+    "end": 32.2,
+    "question": "当对方说你理解错了，你的第一句会怎么接？",
+    "check": "先承认误解，再回应她明确说出的伤心。注意她已经纠正了对方，继续追问丈夫发生了什么，可能让这次纠正被忽略。",
+    "guide": "她在纠正什么？",
+    "cue": "她停顿了约 1 秒，接着再次说明自己的感受。",
+    "hint": "先留意她为自己的感受选了哪些词。",
+    "captions": [
+      [
+        0.25,
+        3.45,
+        "我刚刚说的不是这个意思。"
+      ],
+      [
+        3.55,
+        6.98,
+        "你没明白我现在的感受。"
+      ],
+      [
+        7.1,
+        9.82,
+        "不，我没有生气。"
+      ],
+      [
+        9.94,
+        13.15,
+        "你居然觉得我生气了，真可笑。"
+      ],
+      [
+        13.47,
+        14.75,
+        "不是的。"
+      ],
+      [
+        15.24,
+        18.89,
+        "我告诉过你，我很难受。"
+      ],
+      [
+        19.0,
+        23.6,
+        "我很伤心。我甚至不知道我丈夫现在是个什么样的人了。"
+      ],
+      [
+        23.65,
+        25.42,
+        "他变了。"
+      ],
+      [
+        25.46,
+        29.7,
+        "我感到伤心、难受，不是生气。"
+      ],
+      [
+        29.81,
+        32.2,
+        "你完全理解错了。"
+      ]
+    ],
+    "movie": "maria.mp4",
+    "sha": "21772519e826903438b70816a8e9badd323272cfba893d6459ec573d558f9d9f",
+    "raw": "that is not what i just said，you're not understanding how i'm feeling right now。no，i am not angry。i'm so funny that you even think i'm angry。no，i told you that i'm's said。i'm sad that i don't even know who my husband is anymore。he's changed。i'm feeling sad and upset，not angry。you got that completely wrong。",
+    "focus": "丈夫的变化",
+    "reply": "对不起，刚才我理解错了。你丈夫变了，你都不知道他现在是个什么样的人了，你真的很伤心、很难受。",
+    "reason": "优先回应本人刚说清的感受或倾诉意愿。",
+    "proposal": "listen",
+    "action": "倾听与反映",
+    "mode": "explore",
+    "cues": [
+      "句前停顿 480 ms",
+      "句前停顿 320 ms",
+      "相对前窗音量变响（+3.01 dB）",
+      "句前停顿 896 ms",
+      "句前停顿 992 ms",
+      "句前停顿 384 ms",
+      "句前停顿 512 ms"
+    ],
+    "endpoint": "uncertain_timeout",
+    "text": "我刚刚说的不是这个意思。你没明白我现在的感受。不，我没有生气。你居然觉得我生气了，真可笑。不是的。我告诉过你，我很难受。我很伤心，我甚至不知道我丈夫现在是个什么样的人了。他变了。我感到伤心、难受，不是生气。你完全理解错了。",
+    "audioLang": "英文原声"
+  },
+  {
+    "key": "simone",
+    "person": "Simone",
+    "short": "职场中的压力",
+    "title": "「你不了解我的处境」",
+    "label": "模拟咨询",
+    "source": "Sentio University · FIS 2 / 07",
+    "link": "https://sentio.org/fis2",
+    "original": "https://www.youtube.com/watch?v=6NgFcIcY95M",
+    "end": 36.56,
+    "question": "当对方觉得你不了解她的工作，你会先回应哪一点？",
+    "check": "Astra 承认了理解上的局限。还可以讨论它有没有充分回应她想被认真对待的需要。说话时低头不能证明她缺乏信心。",
+    "guide": "怎样回应对方的质疑？",
+    "cue": "她说到自己的职位时有低头动作，末句声音变轻。",
+    "hint": "留意她重复的表达和结尾的停顿。",
+    "captions": [
+      [
+        0.8,
+        3.16,
+        "你看，你显然受过很好的教育，"
+      ],
+      [
+        3.16,
+        6.82,
+        "我也无意冒犯你。可是，"
+      ],
+      [
+        6.9,
+        10.77,
+        "你不了解我这个行业的情况。"
+      ],
+      [
+        10.77,
+        13.23,
+        "你不了解竞争有多残酷。"
+      ],
+      [
+        13.23,
+        17.7,
+        "你不知道有人会故意给你使绊子。"
+      ],
+      [
+        17.7,
+        20.95,
+        "你不明白，我并不是多疑。"
+      ],
+      [
+        20.95,
+        24.88,
+        "我说的是，有人试图绕过我手里的职权。"
+      ],
+      [
+        25.1,
+        28.93,
+        "我知道这听起来可能很荒唐，或者很极端。"
+      ],
+      [
+        28.93,
+        32.97,
+        "但你真的不了解我的工作，"
+      ],
+      [
+        33.1,
+        36.56,
+        "不了解我在这个职位上的处境。"
+      ]
+    ],
+    "movie": "simone.mp4",
+    "sha": "54a38beb845399a21cfa80e5d0cade01f499cf9e849ed7ef7e9d41872a170446",
+    "raw": "look，you're obviously a very educated person，and i'm not trying to depute is respectful，butyou don't understand what it's like in my individual industry。you don't understand how cut throat it is。you don't understand that people will intentionally try to undermine you。you don't understand that。i'm not being paranoid when i tell you that people are trying to circumthat my authority。i know that that sounds ridiculous or extreme，but you just don't understand my individualprofession at my level。",
+    "focus": "工作环境与竞争",
+    "reply": "我确实不了解你这个行业的竞争有多激烈，也不了解你在这个位置上遇到的那些阻碍。",
+    "reason": "围绕当前关注点先反映已说出的经历。",
+    "proposal": "listen",
+    "action": "倾听与反映",
+    "mode": "explore",
+    "cues": [
+      "句前停顿 768 ms",
+      "句前停顿 608 ms",
+      "明显低头（俯仰 +15.3°，视线 +0.17，持续 500 ms）",
+      "句前停顿 512 ms",
+      "相对前窗音量变轻（-4.45 dB）",
+      "明显低头（俯仰 +23.7°，视线 +0.20，持续 780 ms）"
+    ],
+    "endpoint": "predicted_end",
+    "text": "你看，你显然受过很好的教育，我也无意冒犯你，可是，你不了解我这个行业的情况。你不了解竞争有多残酷。你不知道有人会故意给你使绊子。你不明白，我说有人想绕过我手里的职权，并不是我多疑。我知道这听起来可能很荒唐，或者很极端，但你真的不了解我的工作，不了解我在这个职位上的处境。",
+    "audioLang": "英文原声"
+  },
+  {
+    "key": "peer_turn",
+    "person": "同伴对话",
+    "short": "一直等不到结果",
+    "title": "「每次都说再等等」",
+    "label": "中文同伴模拟",
+    "source": "EmoDialogCN · 双人中文样片",
+    "link": "https://github.com/EmoDialogCN/EmoDialog",
+    "original": "https://github.com/EmoDialogCN/EmoDialog",
+    "end": 12.5,
+    "question": "同伴说等得没完没了，你会怎么回应她？",
+    "check": "Astra 选择询问感受。听完右侧同伴的实际回应，可以比较两种接法分别会把话题引向哪里。模型只接收左侧说话人的这一轮。",
+    "guide": "先听她说完，再接一句。",
+    "cue": "左侧说话人在后半句语速加快。",
+    "hint": "先听右侧同伴，再听左侧说话人。片段将在她说完时暂停。",
+    "captions": [
+      [
+        0,
+        1.96,
+        "我猜他们觉得，拖了，"
+      ],
+      [
+        1.96,
+        4.46,
+        "就有理由说，我们努力了吧。"
+      ],
+      [
+        4.46,
+        6.25,
+        "真是耍弄人。"
+      ],
+      [
+        6.49,
+        9.02,
+        "每次都是说再等等，"
+      ],
+      [
+        9.02,
+        11.35,
+        "但结果就是大家一直在等，"
+      ],
+      [
+        11.35,
+        12.52,
+        "没完没了。"
+      ],
+      [
+        12.94,
+        15.72,
+        "项目延期，大家都在烦，"
+      ],
+      [
+        15.73,
+        18.62,
+        "结果他们居然还能找到理由解释。"
+      ]
+    ],
+    "movie": "peer_full.mp4",
+    "sha": "65b9110117de9c08c2c16a9d8aa86740656f0585a13d68aa86816ef9e2988f57",
+    "raw": "每次都是说再等等，但结果就是大家一直在等，没完没了。",
+    "focus": "感到被拖延和无奈",
+    "reply": "你说大家一直在等，没完没了的，你自己是什么感受？",
+    "reason": "还有具体经历没有说清，邀请本人补充。",
+    "proposal": "explore",
+    "action": "开放式澄清",
+    "mode": "explore",
+    "cues": [
+      "语速加快（4.74 字/秒，+38.6%）"
+    ],
+    "endpoint": "predicted_end",
+    "text": "每次都是说再等等，但结果就是大家一直在等，没完没了。",
+    "audioLang": "普通话"
+  }
+]

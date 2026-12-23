@@ -128,7 +128,7 @@ def build(gpu=None,chain_gpu=None,openai_worker=None):
         from .chain_ui import render_tab as chain_tab
         chain_tab(gr,chain_gpu,openai_worker)
         from .loop_ui import render_tab
-        render_tab(gr,openai_worker or worker)
+        render_tab(gr,None if getattr(openai_worker,'engine',None)=='qwen_openai' else openai_worker or worker)
         with gr.Tab('单轮对照'):
             if first:
                 case=gr.Dropdown(choices=list(bank),value=first,label='对话片段')
@@ -154,16 +154,24 @@ def build(gpu=None,chain_gpu=None,openai_worker=None):
     return app
 
 if __name__=='__main__':
-    from .openai_backend import add_openai, openai_from_args
+    from .openai_backend import add_openai, add_part3_openai, openai_from_args, Part3OpenAI
     ap=argparse.ArgumentParser()
     mode=ap.add_mutually_exclusive_group()
     mode.add_argument('--live-gpu',type=int,default=None)
     mode.add_argument('--chain-gpu',type=int,default=None)
     add_openai(ap,mode)
+    add_part3_openai(ap)
     ap.add_argument('--port',type=int,default=7863)
     ap.add_argument('--open',action='store_true')
     a=ap.parse_args()
+    a.gpu=a.chain_gpu
+    if a.part3_openai and a.gpu is None:
+        ap.error('--part3-openai 需要搭配 --chain-gpu 卡号')
     api_worker=openai_from_args(ap,a)
+    if a.part3_openai:
+        from .relay import Worker as StateWorker
+        api_worker=Part3OpenAI(StateWorker(a.chain_gpu),api_worker)
+        a.chain_gpu=None
     try:
         build(a.live_gpu,a.chain_gpu,api_worker).launch(server_name='127.0.0.1',server_port=a.port,share=False,inbrowser=a.open,css=CSS,show_error=False)
     finally:

@@ -6,12 +6,27 @@ import tempfile
 from pathlib import Path
 
 import av
+import media as source_media
+import numpy as np
 from align import Aligner
-from endpoint import AudioBlock, block_dbfs
+from endpoint import AudioBlock, block_dbfs, HOP, RATE
 from media import read_media
 
 
-def collect(media, root, interval):
+def _after_eof(*args, **kwargs):
+    """Paced quiet input after the final decoded packet, never extra pictures or words."""
+    end = None
+    for item in read_media(*args, **kwargs):
+        if isinstance(item, AudioBlock):
+            end = item.end_sample
+        yield item
+    if end is None:
+        raise ValueError('No audio blocks')
+    for i in range(3 * RATE // HOP):
+        yield AudioBlock(end + i * HOP, np.zeros(HOP, dtype='<i2'))
+
+
+def collect(media, root, interval, tail_only=False):
     with av.open(str(media)) as container:
         duration = int(container.duration / 1000)
     if duration <= 0 or duration > 120_000:
@@ -20,9 +35,17 @@ def collect(media, root, interval):
     result = dict(duration_ms=duration, interval_ms=interval, passes=[])
     # Independent 1x prefix runs. Never assign a transcript the timestamp of
     # its last word. Each run's measured ready_ms includes ASR and processing.
-    for cut in [*range(interval, duration, interval), None]:
+    for cut in ([None] if tail_only else [*range(interval, duration, interval), None]):
         out = root / str(cut)
-        session = aligner.run(str(media), media, out, mode='replay', until_ms=cut)
+        # The source adapter exists only in this short-lived SSH process. The
+        # original Part1 endpoint policy, clock and handoff code run unmodified.
+        if tail_only:
+            source_media.read_media = _after_eof
+            result['tail_ms'] = 3000
+        try:
+            session = aligner.run(str(media), media, out, mode='replay', until_ms=cut)
+        finally:
+            source_media.read_media = read_media
         batch = dict(cut_ms=cut, through_us=session['input_through_us'], records=[])
         if cut and batch['through_us'] > cut * 1000:
             raise ValueError('Future input')
@@ -45,5 +68,5 @@ with tempfile.TemporaryDirectory(prefix='p3_replay_') as work:
         import shutil
         shutil.copyfileobj(sys.stdin.buffer, target)
     with contextlib.redirect_stdout(sys.stderr):
-        data = collect(media, root, int(sys.argv[1]))
+        data = collect(media, root, int(sys.argv[1]), sys.argv[2:] == ['tail'])
     print(json.dumps(data, ensure_ascii=False), flush=True)

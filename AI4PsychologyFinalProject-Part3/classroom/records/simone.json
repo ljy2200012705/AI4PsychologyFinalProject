@@ -1,0 +1,643 @@
+{
+  "sha256": "54a38beb845399a21cfa80e5d0cade01f499cf9e849ed7ef7e9d41872a170446",
+  "raw": {
+    "turn_id": "turn-0001",
+    "evidence": {
+      "turn-0001-s01": {
+        "modality": "text",
+        "time_ms": [
+          870,
+          1110
+        ],
+        "detail": "look，"
+      },
+      "turn-0001-s02": {
+        "modality": "text",
+        "time_ms": [
+          1110,
+          3230
+        ],
+        "detail": "you're obviously a very educated person，"
+      },
+      "turn-0001-s03": {
+        "modality": "text",
+        "time_ms": [
+          3230,
+          5650
+        ],
+        "detail": "and i'm not trying to depute is respectful，"
+      },
+      "turn-0001-s04": {
+        "modality": "text",
+        "time_ms": [
+          5650,
+          6244
+        ],
+        "detail": "but"
+      },
+      "turn-0001-s04#prosody": {
+        "modality": "audio",
+        "time_ms": [
+          5650,
+          6244
+        ],
+        "detail": "语速放缓（5.05 字/秒，-65.9%）"
+      },
+      "turn-0001-s05": {
+        "modality": "text",
+        "time_ms": [
+          7012,
+          10770
+        ],
+        "detail": "you don't understand what it's like in my individual industry。"
+      },
+      "turn-0001-s05#pause": {
+        "modality": "audio",
+        "time_ms": [
+          6244,
+          7012
+        ],
+        "detail": "句前停顿 768 ms"
+      },
+      "turn-0001-s06": {
+        "modality": "text",
+        "time_ms": [
+          10770,
+          13190
+        ],
+        "detail": "you don't understand how cut throat it is。"
+      },
+      "turn-0001-s07": {
+        "modality": "text",
+        "time_ms": [
+          13190,
+          17690
+        ],
+        "detail": "you don't understand that people will intentionally try to undermine you。"
+      },
+      "turn-0001-s08": {
+        "modality": "text",
+        "time_ms": [
+          17730,
+          19130
+        ],
+        "detail": "you don't understand that。"
+      },
+      "turn-0001-s09": {
+        "modality": "text",
+        "time_ms": [
+          19130,
+          24676
+        ],
+        "detail": "i'm not being paranoid when i tell you that people are trying to circumthat my authority。"
+      },
+      "turn-0001-s10": {
+        "modality": "text",
+        "time_ms": [
+          25284,
+          28930
+        ],
+        "detail": "i know that that sounds ridiculous or extreme，"
+      },
+      "turn-0001-s10#pause": {
+        "modality": "audio",
+        "time_ms": [
+          24676,
+          25284
+        ],
+        "detail": "句前停顿 608 ms"
+      },
+      "turn-0001-s10#prosody": {
+        "modality": "audio",
+        "time_ms": [
+          25284,
+          28930
+        ],
+        "detail": "语速放缓（10.42 字/秒，-23.4%）"
+      },
+      "turn-0001-s10#vision": {
+        "modality": "video",
+        "time_ms": [
+          28200,
+          28700
+        ],
+        "detail": "明显低头（俯仰 +15.3°，视线 +0.17，持续 500 ms）"
+      },
+      "turn-0001-s11": {
+        "modality": "text",
+        "time_ms": [
+          28930,
+          32708
+        ],
+        "detail": "but you just don't understand my individual"
+      },
+      "turn-0001-s11#prosody": {
+        "modality": "audio",
+        "time_ms": [
+          28930,
+          32708
+        ],
+        "detail": "语速放缓（9.53 字/秒，-29.7%）"
+      },
+      "turn-0001-s12": {
+        "modality": "text",
+        "time_ms": [
+          33220,
+          35835
+        ],
+        "detail": "profession at my level。"
+      },
+      "turn-0001-s12#pause": {
+        "modality": "audio",
+        "time_ms": [
+          32708,
+          33220
+        ],
+        "detail": "句前停顿 512 ms"
+      },
+      "turn-0001-s12#loudness": {
+        "modality": "audio",
+        "time_ms": [
+          34580,
+          35720
+        ],
+        "detail": "相对前窗音量变轻（-4.45 dB）"
+      },
+      "turn-0001-s12#prosody": {
+        "modality": "audio",
+        "time_ms": [
+          33220,
+          35835
+        ],
+        "detail": "语速放缓（7.27 字/秒，-45.9%）"
+      },
+      "turn-0001-s12#vision": {
+        "modality": "video",
+        "time_ms": [
+          33320,
+          34100
+        ],
+        "detail": "明显低头（俯仰 +23.7°，视线 +0.20，持续 780 ms）"
+      }
+    }
+  },
+  "input": {
+    "turn_id": "turn-0001",
+    "evidence": {
+      "turn-0001-s01": {
+        "modality": "text",
+        "time_ms": [
+          870,
+          1110
+        ],
+        "detail": "你看，"
+      },
+      "turn-0001-s02": {
+        "modality": "text",
+        "time_ms": [
+          1110,
+          3230
+        ],
+        "detail": "你显然受过很好的教育，"
+      },
+      "turn-0001-s03": {
+        "modality": "text",
+        "time_ms": [
+          3230,
+          5650
+        ],
+        "detail": "我也无意冒犯你，"
+      },
+      "turn-0001-s04": {
+        "modality": "text",
+        "time_ms": [
+          5650,
+          6244
+        ],
+        "detail": "可是，"
+      },
+      "turn-0001-s05": {
+        "modality": "text",
+        "time_ms": [
+          7012,
+          10770
+        ],
+        "detail": "你不了解我这个行业的情况。"
+      },
+      "turn-0001-s05#pause": {
+        "modality": "audio",
+        "time_ms": [
+          6244,
+          7012
+        ],
+        "detail": "句前停顿 768 ms"
+      },
+      "turn-0001-s06": {
+        "modality": "text",
+        "time_ms": [
+          10770,
+          13190
+        ],
+        "detail": "你不了解竞争有多残酷。"
+      },
+      "turn-0001-s07": {
+        "modality": "text",
+        "time_ms": [
+          13190,
+          17690
+        ],
+        "detail": "你不知道有人会故意给你使绊子。"
+      },
+      "turn-0001-s08": {
+        "modality": "text",
+        "time_ms": [
+          17730,
+          19130
+        ],
+        "detail": "你不明白，"
+      },
+      "turn-0001-s09": {
+        "modality": "text",
+        "time_ms": [
+          19130,
+          24676
+        ],
+        "detail": "我说有人想绕过我手里的职权，并不是我多疑。"
+      },
+      "turn-0001-s10": {
+        "modality": "text",
+        "time_ms": [
+          25284,
+          28930
+        ],
+        "detail": "我知道这听起来可能很荒唐，或者很极端，"
+      },
+      "turn-0001-s10#pause": {
+        "modality": "audio",
+        "time_ms": [
+          24676,
+          25284
+        ],
+        "detail": "句前停顿 608 ms"
+      },
+      "turn-0001-s10#vision": {
+        "modality": "video",
+        "time_ms": [
+          28200,
+          28700
+        ],
+        "detail": "明显低头（俯仰 +15.3°，视线 +0.17，持续 500 ms）"
+      },
+      "turn-0001-s11": {
+        "modality": "text",
+        "time_ms": [
+          28930,
+          32708
+        ],
+        "detail": "但你真的不了解我的工作，"
+      },
+      "turn-0001-s12": {
+        "modality": "text",
+        "time_ms": [
+          33220,
+          35835
+        ],
+        "detail": "不了解我在这个职位上的处境。"
+      },
+      "turn-0001-s12#pause": {
+        "modality": "audio",
+        "time_ms": [
+          32708,
+          33220
+        ],
+        "detail": "句前停顿 512 ms"
+      },
+      "turn-0001-s12#loudness": {
+        "modality": "audio",
+        "time_ms": [
+          34580,
+          35720
+        ],
+        "detail": "相对前窗音量变轻（-4.45 dB）"
+      },
+      "turn-0001-s12#vision": {
+        "modality": "video",
+        "time_ms": [
+          33320,
+          34100
+        ],
+        "detail": "明显低头（俯仰 +23.7°，视线 +0.20，持续 780 ms）"
+      }
+    }
+  },
+  "prior": "",
+  "result": {
+    "key": "03c806dbf97b5377cacac1feb5e2f7a2b72995987770bdfce6dcd8fef34859a0",
+    "packet": {
+      "known": [
+        {
+          "id": "turn-0001/known/1",
+          "kind": "fact",
+          "text": "他强调工作环境竞争激烈且存在阻碍",
+          "refs": [
+            "turn-0001-s12"
+          ]
+        }
+      ],
+      "focus": {
+        "text": "工作环境与竞争",
+        "refs": [
+          "turn-0001-s12"
+        ]
+      },
+      "observations": [
+        {
+          "segment_id": "turn-0001-s01",
+          "current": true,
+          "text": "你看，",
+          "time_ms": [
+            870,
+            1110
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s02",
+          "current": true,
+          "text": "你显然受过很好的教育，",
+          "time_ms": [
+            1110,
+            3230
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s03",
+          "current": true,
+          "text": "我也无意冒犯你，",
+          "time_ms": [
+            3230,
+            5650
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s04",
+          "current": true,
+          "text": "可是，",
+          "time_ms": [
+            5650,
+            6244
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s05",
+          "current": true,
+          "text": "你不了解我这个行业的情况。",
+          "time_ms": [
+            7012,
+            10770
+          ],
+          "cues": [
+            {
+              "id": "turn-0001-s05#pause",
+              "modality": "audio",
+              "time_ms": [
+                6244,
+                7012
+              ],
+              "detail": "句前停顿 768 ms"
+            }
+          ],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s06",
+          "current": true,
+          "text": "你不了解竞争有多残酷。",
+          "time_ms": [
+            10770,
+            13190
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s07",
+          "current": true,
+          "text": "你不知道有人会故意给你使绊子。",
+          "time_ms": [
+            13190,
+            17690
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s08",
+          "current": true,
+          "text": "你不明白，",
+          "time_ms": [
+            17730,
+            19130
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s09",
+          "current": true,
+          "text": "我说有人想绕过我手里的职权，并不是我多疑。",
+          "time_ms": [
+            19130,
+            24676
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s10",
+          "current": true,
+          "text": "我知道这听起来可能很荒唐，或者很极端，",
+          "time_ms": [
+            25284,
+            28930
+          ],
+          "cues": [
+            {
+              "id": "turn-0001-s10#pause",
+              "modality": "audio",
+              "time_ms": [
+                24676,
+                25284
+              ],
+              "detail": "句前停顿 608 ms"
+            },
+            {
+              "id": "turn-0001-s10#vision",
+              "modality": "video",
+              "time_ms": [
+                28200,
+                28700
+              ],
+              "detail": "明显低头（俯仰 +15.3°，视线 +0.17，持续 500 ms）"
+            }
+          ],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s11",
+          "current": true,
+          "text": "但你真的不了解我的工作，",
+          "time_ms": [
+            28930,
+            32708
+          ],
+          "cues": [],
+          "reported_feelings": []
+        },
+        {
+          "segment_id": "turn-0001-s12",
+          "current": true,
+          "text": "不了解我在这个职位上的处境。",
+          "time_ms": [
+            33220,
+            35835
+          ],
+          "cues": [
+            {
+              "id": "turn-0001-s12#pause",
+              "modality": "audio",
+              "time_ms": [
+                32708,
+                33220
+              ],
+              "detail": "句前停顿 512 ms"
+            },
+            {
+              "id": "turn-0001-s12#loudness",
+              "modality": "audio",
+              "time_ms": [
+                34580,
+                35720
+              ],
+              "detail": "相对前窗音量变轻（-4.45 dB）"
+            },
+            {
+              "id": "turn-0001-s12#vision",
+              "modality": "video",
+              "time_ms": [
+                33320,
+                34100
+              ],
+              "detail": "明显低头（俯仰 +23.7°，视线 +0.20，持续 780 ms）"
+            }
+          ],
+          "reported_feelings": []
+        }
+      ],
+      "hypotheses": [],
+      "direction": {
+        "mode": "explore",
+        "text": "了解他具体遭遇的阻碍与感受",
+        "refs": [
+          "turn-0001-s12"
+        ]
+      }
+    },
+    "decision": {
+      "session_id": "timed",
+      "turn_id": "turn-0001",
+      "current_text": "你看，你显然受过很好的教育，我也无意冒犯你，可是，你不了解我这个行业的情况。你不了解竞争有多残酷。你不知道有人会故意给你使绊子。你不明白，我说有人想绕过我手里的职权，并不是我多疑。我知道这听起来可能很荒唐，或者很极端，但你真的不了解我的工作，不了解我在这个职位上的处境。",
+      "mode": "explore",
+      "reply_api": {
+        "model": "gpt-6.3-astra",
+        "served_model": "gpt-6.3-astra",
+        "seconds": 4.188,
+        "input_tokens": 360,
+        "cached_tokens": 0,
+        "tokens": 98,
+        "reasoning_tokens": 60
+      },
+      "action": "listen",
+      "strategy": "REFLECT",
+      "policy": {
+        "proposal": "listen",
+        "provider": "openai",
+        "tokens": 12,
+        "input_tokens": 573,
+        "cached_tokens": 0,
+        "served_model": "gpt-6.3-astra",
+        "reasoning_tokens": 0,
+        "seconds": 2.273,
+        "model": "gpt-6.3-astra"
+      },
+      "reason": "围绕当前关注点先反映已说出的经历。",
+      "reply": "我确实不了解你这个行业的竞争有多激烈，也不了解你在这个位置上遇到的那些阻碍。",
+      "reply_source": "model",
+      "question_target": "",
+      "memory": {
+        "intent": "explore",
+        "goal": "",
+        "focus": "工作环境与竞争",
+        "missing": [],
+        "known_facts": [
+          "他强调工作环境竞争激烈且存在阻碍"
+        ],
+        "confirmed_needs": [],
+        "rejected": false,
+        "verify_id": null
+      },
+      "evidence_ids": [
+        "turn-0001-s12"
+      ],
+      "next": "part1",
+      "to_part2": {
+        "based_on_turn": "turn-0001",
+        "assistant_reply": "我确实不了解你这个行业的竞争有多激烈，也不了解你在这个位置上遇到的那些阻碍。",
+        "last_action": "listen"
+      }
+    },
+    "stage_ms": {
+      "part2": 1693.9,
+      "part3": 6462.4
+    }
+  },
+  "calls": [
+    {
+      "kind": "part2_compact",
+      "tokens": 43,
+      "seconds": 1.572,
+      "elapsed_ms": 1688.6
+    },
+    {
+      "kind": "policy",
+      "tokens": 12,
+      "input_tokens": 573,
+      "cached_tokens": 0,
+      "seconds": 2.273,
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "served_model": "gpt-6.3-astra",
+      "reasoning_tokens": 0,
+      "elapsed_ms": 2273.1
+    },
+    {
+      "kind": "reply",
+      "tokens": 98,
+      "input_tokens": 360,
+      "cached_tokens": 0,
+      "seconds": 4.188,
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "served_model": "gpt-6.3-astra",
+      "reasoning_tokens": 60,
+      "elapsed_ms": 4187.8
+    }
+  ]
+}

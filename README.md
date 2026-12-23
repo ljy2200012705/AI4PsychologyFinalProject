@@ -2,6 +2,14 @@
 
 人工智能与心理健康课程项目。系统逐轮核对语音和动作线索，更新对话状态，再决定倾听、继续探索、征询意愿或一起想办法。用于虚构场景下的课堂演示与研究。
 
+## 课堂演示 · 下一句，你会怎么接？
+
+[下载离线互动页](https://github.com/ljy2200012705/AI4PsychologyFinalProject/raw/refs/heads/main/AI4PsychologyFinalProject-Part3/classroom/index.html) · [下载三段视频合辑（1 分 57 秒）](https://github.com/ljy2200012705/AI4PsychologyFinalProject/raw/refs/heads/main/AI4PsychologyFinalProject-Part3/classroom/classroom.mp4) · [分段视频、实测结果与素材出处](AI4PsychologyFinalProject-Part3/classroom/) · [结果 JSON](AI4PsychologyFinalProject-Part3/classroom/presentation.json)
+
+把互动页保存为 `index.html`，用 Edge 或 Chrome 打开即可。先听完模拟来访者的原声，再揭晓 Astra 的接话。第三段可以继续播放中文同伴的回应。互动页包含三次实测的记录，无需模型、密钥或联网。英文片段的模型输入采用按原声校对的中文译文。
+
+## 三个工作区
+
 | 独立工作区 | 代码与说明 | 职责 |
 | --- | --- | --- |
 | [Part1.code-workspace](Part1.code-workspace) | [第一部分](AI4PsychologyFinalProject-Part1/) | 叶茂 · 语音、停顿、响度和头部动作 |
